@@ -3,7 +3,7 @@
 Cada linha é um assunto em andamento: leia o snapshot do assunto que for continuar. Gravado por handoff-grava.py.
 
 <!-- handoff-indice:inicio -->
-- `filme-blender-claude` · handoffs/history/2026-11-28T190939Z-filme-blender-claude.md · 28/11 16:09
+- `filme-blender-claude` · handoffs/history/2026-11-28T194425Z-filme-blender-claude.md · 28/11 16:44
 - `placar-ia-2027` · handoffs/history/2026-11-28T085955Z-placar-ia-2027.md · 28/11 05:59
 - `rede-inema-parceiros` · handoffs/history/2026-11-28T082425Z-rede-inema-parceiros.md · 28/11 05:24
 - `rtex-google-agentes` · handoffs/history/2026-11-28T074022Z-rtex-google-agentes.md · 28/11 04:40
@@ -44,6 +44,6 @@ Fora dos abertos: o /prime não lista. Gravar um handoff com o mesmo slug volta 
 
 ---
 
-Mais recente: `handoffs/history/2026-11-28T190939Z-filme-blender-claude.md` — 2026-11-28 — filme-blender-claude: correções do Nei (rodas sem eixo; estilos sem vídeo)
+Mais recente: `handoffs/history/2026-11-28T194425Z-filme-blender-claude.md` — 2026-11-28 — filme-blender-claude 0.2.0 publicado (eixo + clipes dos 14 estilos)
 
 O conteúdo de cada trabalho fica no snapshot citado: abra o do assunto que for continuar (o /prime faz isso).
