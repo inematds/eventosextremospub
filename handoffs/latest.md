@@ -3,6 +3,7 @@
 Cada linha é um assunto em andamento: leia o snapshot do assunto que for continuar. Gravado por handoff-grava.py.
 
 <!-- handoff-indice:inicio -->
+- `painel-semanal` · handoffs/history/2026-11-29T073935Z-painel-semanal.md · 29/11 04:39
 - `filme-blender-claude` · handoffs/history/2026-11-28T194425Z-filme-blender-claude.md · 28/11 16:44
 - `placar-ia-2027` · handoffs/history/2026-11-28T085955Z-placar-ia-2027.md · 28/11 05:59
 - `rede-inema-parceiros` · handoffs/history/2026-11-28T082425Z-rede-inema-parceiros.md · 28/11 05:24
@@ -44,6 +45,6 @@ Fora dos abertos: o /prime não lista. Gravar um handoff com o mesmo slug volta 
 
 ---
 
-Mais recente: `handoffs/history/2026-11-28T194425Z-filme-blender-claude.md` — 2026-11-28 — filme-blender-claude 0.2.0 publicado (eixo + clipes dos 14 estilos)
+Mais recente: `handoffs/history/2026-11-29T073935Z-painel-semanal.md` — 2026-11-29 — Proposta de painel semanal (falhas, lições, recusas, o que foi criado)
 
 O conteúdo de cada trabalho fica no snapshot citado: abra o do assunto que for continuar (o /prime faz isso).
