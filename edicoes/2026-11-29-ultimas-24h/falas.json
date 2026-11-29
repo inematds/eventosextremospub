@@ -1,0 +1,62 @@
+[
+  {
+    "id": "f1",
+    "fala": "Domingo, vinte e nove de novembro. Campestre passou de cento e onze milímetros, o rio Uruguai superou a cota crítica e o Sudeste tem aviso laranja.",
+    "legenda": "Domingo, 29 de novembro. Campestre passou de 111 milímetros, o rio Uruguai superou a cota crítica e o Sudeste tem aviso laranja."
+  },
+  {
+    "id": "f2",
+    "fala": "Em Campestre, Minas Gerais, um pluviômetro marcou cento e onze vírgula oito milímetros em vinte e quatro horas.",
+    "legenda": "Em Campestre, Minas Gerais, um pluviômetro marcou 111,8 milímetros em 24 horas."
+  },
+  {
+    "id": "f3",
+    "fala": "Em Rochedo, Mato Grosso do Sul, foram oitenta e oito vírgula oito milímetros.",
+    "legenda": "Em Rochedo, Mato Grosso do Sul, foram 88,8 milímetros."
+  },
+  {
+    "id": "f4",
+    "fala": "No Pará, foram trezentos e cinquenta e nove focos de calor no sábado. No Brasil, seiscentos e setenta e sete focos.",
+    "legenda": "No Pará, foram 359 focos de calor no sábado. No Brasil, 677 focos."
+  },
+  {
+    "id": "f5",
+    "fala": "O aeroporto de Teresina registrou trinta e oito graus no sábado.",
+    "legenda": "O aeroporto de Teresina registrou 38 graus no sábado."
+  },
+  {
+    "id": "f6",
+    "fala": "No Sul, duas cidades estavam acima da cota crítica do rio Uruguai: São Borja e Uruguaiana.",
+    "legenda": "No Sul, 2 cidades estavam acima da cota crítica do rio Uruguai: São Borja e Uruguaiana."
+  },
+  {
+    "id": "f7",
+    "fala": "E hoje? Aviso laranja do INMET para quatrocentos e noventa e nove municípios em Minas, São Paulo e Rio de Janeiro. Risco de alagamentos.",
+    "legenda": "E hoje? Aviso laranja do INMET para 499 municípios em Minas, São Paulo e Rio de Janeiro. Risco de alagamentos."
+  },
+  {
+    "id": "f8",
+    "fala": "Amanhã, o aviso amarelo de tempestade abrange mil quinhentos e cinquenta e cinco municípios.",
+    "legenda": "Amanhã, o aviso amarelo de tempestade abrange 1.555 municípios."
+  },
+  {
+    "id": "f9",
+    "fala": "Nos próximos sete dias, sábado deve somar mais chuva nas capitais. O Norte lidera, e Teresina pode ter trinta e nove vírgula seis graus.",
+    "legenda": "Nos próximos 7 dias, sábado deve somar mais chuva nas capitais. O Norte lidera, e Teresina pode ter 39,6 graus."
+  },
+  {
+    "id": "f10",
+    "fala": "Volumes somados. Quatorze mil setecentos e cinquenta e um milímetros nos pluviômetros em vinte e quatro horas. Nas capitais, oitocentos e noventa e dois milímetros previstos na semana.",
+    "legenda": "Volumes somados. 14.751 milímetros nos pluviômetros em 24 horas. Nas capitais, 892 milímetros previstos na semana."
+  },
+  {
+    "id": "f11",
+    "fala": "De que região e de que cidade você é? Comenta aqui.",
+    "legenda": "De que região e de que cidade você é? Comenta aqui."
+  },
+  {
+    "id": "f12",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]
