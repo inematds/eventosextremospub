@@ -1,0 +1,12 @@
+# Previsões consultadas em 29/11/2026
+
+| Fonte e data | O que foi apurado |
+| --- | --- |
+| [Climatempo, 26/11/2026](https://www.climatempo.com.br/noticia/temporal/primeira-zcas-do-periodo-chuvoso-2026-2027-se-forma-no-inicio-de-dezembro) | Prevê formação da ZCAS e chuva persistente de 29/11 a 05/12 no Norte, Centro-Oeste e Sudeste. Estima 100 a 150 mm no oeste e sul de SP e 200 a 300 mm no Sul de Minas, na Zona da Mata Mineira e na Região Serrana do RJ, em outro intervalo e com outra resolução. |
+| [MetSul, 26/11/2026](https://metsul.com/2026-11-26-tempo-brasil-chuva/) | Na projeção de 10 dias, prevê canal de umidade e volumes acima de 100 mm em pontos do Centro-Oeste e do Sudeste, com maior risco de chuva intensa em São Paulo, parte de Minas e no Rio. No Norte, destaca Amazonas, Acre e Rondônia. |
+| [INMET, 23/11/2026](https://portal.inmet.gov.br/noticias/inmet-divulga-previs%C3%A3o-para-semana-de-23-a-30-de-novembro-de-2026) | O boletim encontrado termina em 30/11. Prevê chuva na faixa entre a Amazônia, o Centro-Oeste, o Sudeste e o norte do RS. Dá contexto à abertura da semana, sem confirmar o acumulado do Open-Meteo até 06/12. |
+| [INMET, coleta de 29/11/2026 às 14h BRT](https://alertas2.inmet.gov.br/) | Aviso laranja de acumulado de chuva em MG e RJ até 09h de segunda (56536). Aviso laranja já emitido para tempestade na terça em áreas de PR, SC, RS e MS (56546). Datas, códigos e municípios no bruto local. |
+| [Meteored, 27/11/2026](https://www.meteored.com.br/noticias/previsao/como-sera-o-clima-em-dezembro-primeira-tendencia-para-o-natal.html) | Para 07–14/12, a análise do ECMWF aponta chuva ligeiramente acima da média em áreas do oeste amazônico, do extremo Sul e do litoral norte, e redução relativa em parte da faixa chuvosa anterior. Trata de anomalias regionais, enquanto a projeção das capitais no vídeo trata de acumulados em pontos específicos. |
+| [Prognóstico conjunto INMET/CPTEC/Funceme, novembro de 2026](https://portal.inmet.gov.br/uploads/boletinsAgroclimatologicos/Boletim_AGRO_Novembro_2026.pdf) | Para dezembro, indica possibilidade de excedente hídrico em Rondônia, Acre, sul do Pará e grande parte do Amazonas. O prognóstico mensal serve só como contexto. |
+
+O total de 266,1 mm é de um único ponto do Open-Meteo e concentra boa parte do volume no fim de semana. Os boletins externos convergem sobre o risco de chuva na região em parte do intervalo, com valores, escalas e períodos próprios. Nenhum deles foi usado como confirmação do total pontual.

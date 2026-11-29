@@ -1,0 +1,62 @@
+[
+  {
+    "id": "f1",
+    "fala": "Até duzentos e sessenta e seis vírgula um milímetros de chuva previstos no oeste paulista até domingo. Sua rua alaga? Atenção. Hoje é domingo, vinte e nove de novembro.",
+    "legenda": "Até 266,1 mm de chuva previstos no oeste paulista até domingo. Sua rua alaga? Atenção. Hoje é domingo, 29 de novembro."
+  },
+  {
+    "id": "f2",
+    "fala": "Segundo o Open Meteo, nesse ponto do oeste paulista, só no domingo podem cair cento e trinta e nove vírgula quatro milímetros. Confira os avisos antes de sair.",
+    "legenda": "Segundo o Open-Meteo, nesse ponto do oeste paulista, só no domingo podem cair 139,4 mm. Confira os avisos antes de sair."
+  },
+  {
+    "id": "f3",
+    "fala": "No sudoeste de Mato Grosso do Sul, pode acumular cento e setenta e dois vírgula três milímetros até domingo, com pico no sábado.",
+    "legenda": "No sudoeste de Mato Grosso do Sul, pode acumular 172,3 mm até domingo, com pico no sábado."
+  },
+  {
+    "id": "f4",
+    "fala": "Perto de Itacoatiara, no Amazonas, quinta pode ter noventa e nove vírgula seis milímetros de chuva.",
+    "legenda": "Perto de Itacoatiara, no Amazonas, quinta pode ter 99,6 mm de chuva."
+  },
+  {
+    "id": "f5",
+    "fala": "No interior do Piauí, o calor pode atingir quarenta e um vírgula oito graus no domingo.",
+    "legenda": "No interior do Piauí, o calor pode atingir 41,8 °C no domingo."
+  },
+  {
+    "id": "f6",
+    "fala": "No sul gaúcho, quinta pode amanhecer com onze vírgula oito graus em pontos isolados.",
+    "legenda": "No sul gaúcho, quinta pode amanhecer com 11,8 °C em pontos isolados."
+  },
+  {
+    "id": "f7",
+    "fala": "No interior do Rio de Janeiro, domingo pode ter rajada de setenta vírgula nove quilômetros por hora.",
+    "legenda": "No interior do Rio de Janeiro, domingo pode ter rajada de 70,9 km/h."
+  },
+  {
+    "id": "f8",
+    "fala": "O INMET mantém alerta laranja em Minas e no Rio até segunda de manhã. Na terça, há aviso de tempestade em partes do Sul e de Mato Grosso do Sul.",
+    "legenda": "O INMET mantém alerta laranja em Minas e no Rio até segunda de manhã. Na terça, há aviso de tempestade em partes do Sul e de Mato Grosso do Sul."
+  },
+  {
+    "id": "f9",
+    "fala": "E nos próximos quinze dias? De sete a quatorze de dezembro, é tendência. Pode mudar.",
+    "legenda": "E nos próximos 15 dias? De 7 a 14 de dezembro, é tendência. Pode mudar."
+  },
+  {
+    "id": "f10",
+    "fala": "A chuva pode ganhar força em Porto Velho e em Belo Horizonte.",
+    "legenda": "A chuva pode ganhar força em Porto Velho e em Belo Horizonte."
+  },
+  {
+    "id": "f11",
+    "fala": "De que região e de que cidade você é? Comenta aqui como está o tempo aí.",
+    "legenda": "De que região e de que cidade você é? Comenta aqui como está o tempo aí."
+  },
+  {
+    "id": "f12",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]
