@@ -1,0 +1,52 @@
+[
+  {
+    "id": "f1",
+    "fala": "Duas mil oitocentas e sessenta e seis cidades em alerta de tempestade hoje no Brasil. É a previsão desta segunda, trinta de novembro.",
+    "legenda": "2.866 cidades em alerta de tempestade hoje no Brasil. É a previsão desta segunda, 30 de novembro."
+  },
+  {
+    "id": "f2",
+    "fala": "Calor e umidade alimentam nuvens carregadas. O aviso de perigo potencial do Instituto Nacional de Meteorologia vale até o fim do dia.",
+    "legenda": "Calor e umidade alimentam nuvens carregadas. O aviso de perigo potencial do Instituto Nacional de Meteorologia vale até o fim do dia."
+  },
+  {
+    "id": "f3",
+    "fala": "Hoje, o Sul, o Sudeste e o Centro-Oeste devem ter calor perto ou acima dos trinta graus. À tarde e à noite, podem vir temporais.",
+    "legenda": "Hoje, o Sul, o Sudeste e o Centro-Oeste devem ter calor perto ou acima dos 30 °C. À tarde e à noite, podem vir temporais."
+  },
+  {
+    "id": "f4",
+    "fala": "Amanhã, as pancadas podem começar antes do meio-dia no sudoeste gaúcho. O Rio Grande do Sul tem risco de tempestades severas.",
+    "legenda": "Amanhã, as pancadas podem começar antes do meio-dia no sudoeste gaúcho. O Rio Grande do Sul tem risco de tempestades severas."
+  },
+  {
+    "id": "f5",
+    "fala": "Na quarta, uma frente fria avança pelo Sul e pode trazer chuva forte, granizo e vendavais.",
+    "legenda": "Na quarta, uma frente fria avança pelo Sul e pode trazer chuva forte, granizo e vendavais."
+  },
+  {
+    "id": "f6",
+    "fala": "No oeste do Sul, a previsão aponta de cinquenta a sessenta milímetros. Com o solo encharcado, há risco de enxurradas.",
+    "legenda": "No oeste do Sul, a previsão aponta de 50 a 60 milímetros. Com o solo encharcado, há risco de enxurradas."
+  },
+  {
+    "id": "f7",
+    "fala": "Quinta e sexta devem esfriar. Nas baixadas altas da Serra Catarinense, a temperatura pode chegar perto de cinco graus.",
+    "legenda": "Quinta e sexta devem esfriar. Nas baixadas altas da Serra Catarinense, a temperatura pode chegar perto de 5 °C."
+  },
+  {
+    "id": "f8",
+    "fala": "O Sul deve secar até sábado, com pancadas voltando no domingo. No Sudeste, pode ter temporais no fim de semana.",
+    "legenda": "O Sul deve secar até sábado, com pancadas voltando no domingo. No Sudeste, pode ter temporais no fim de semana."
+  },
+  {
+    "id": "f9",
+    "fala": "De onde você está assistindo? E como está o tempo aí agora? Comenta aqui.",
+    "legenda": "De onde você está assistindo? E como está o tempo aí agora? Comenta aqui."
+  },
+  {
+    "id": "f10",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]
