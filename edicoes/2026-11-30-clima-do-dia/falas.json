@@ -1,0 +1,62 @@
+[
+  {
+    "id": "f1",
+    "fala": "Segunda-feira, trinta de novembro de dois mil e vinte e seis. A chuva pode apertar hoje no interior de São Paulo.",
+    "legenda": "Segunda-feira, 30 de novembro de 2026. A chuva pode apertar hoje no interior de São Paulo."
+  },
+  {
+    "id": "f2",
+    "fala": "Uma faixa de instabilidade cruza o Centro-Sul. Onde a chuva virar trovoada, pode ventar forte. O Inmet tem aviso de tempestade.",
+    "legenda": "Uma faixa de instabilidade cruza o Centro-Sul. Onde a chuva virar trovoada, pode ventar forte. O INMET tem aviso de tempestade."
+  },
+  {
+    "id": "f3",
+    "fala": "No Norte, pancadas ganham força no oeste e no sul do Amazonas, no Acre e perto de Porto Velho.",
+    "legenda": "No Norte, pancadas ganham força no oeste e no sul do Amazonas, no Acre e perto de Porto Velho."
+  },
+  {
+    "id": "f4",
+    "fala": "No Nordeste, o calor pode chegar a quarenta graus, principalmente no Piauí. Grande parte da Bahia segue seca.",
+    "legenda": "No Nordeste, o calor pode chegar a 40 graus, principalmente no Piauí. Grande parte da Bahia segue seca."
+  },
+  {
+    "id": "f5",
+    "fala": "Em São Paulo, atenção de Ourinhos a Campinas, passando por Bauru. Mato Grosso do Sul e Triângulo Mineiro também têm pancadas.",
+    "legenda": "Em São Paulo, atenção de Ourinhos a Campinas, passando por Bauru. Mato Grosso do Sul e Triângulo Mineiro também têm pancadas."
+  },
+  {
+    "id": "f6",
+    "fala": "No Sul, as pancadas devem aparecer à tarde e à noite no Paraná, em Santa Catarina e em partes do Rio Grande do Sul.",
+    "legenda": "No Sul, as pancadas devem aparecer à tarde e à noite no Paraná, em Santa Catarina e em partes do Rio Grande do Sul."
+  },
+  {
+    "id": "f7",
+    "fala": "Na terça, a chuva deve alcançar a Campanha gaúcha, principalmente à tarde.",
+    "legenda": "Na terça, a chuva deve alcançar a Campanha gaúcha, principalmente à tarde."
+  },
+  {
+    "id": "f8",
+    "fala": "Até quarta, a chuva deve acumular do Mato Grosso do Sul a São Paulo e aos três estados do Sul.",
+    "legenda": "Até quarta, a chuva deve acumular do Mato Grosso do Sul a São Paulo e aos 3 estados do Sul."
+  },
+  {
+    "id": "f9",
+    "fala": "A frente fria chega na quinta. Na sexta, a Serra Gaúcha pode amanhecer entre cinco e sete graus.",
+    "legenda": "A frente fria chega na quinta. Na sexta, a Serra Gaúcha pode amanhecer entre 5 e 7 graus."
+  },
+  {
+    "id": "f10",
+    "fala": "Entre quinta e sexta, o vento sul pode atrapalhar a navegação no litoral do Sul e de São Paulo.",
+    "legenda": "Entre quinta e sexta, o vento sul pode atrapalhar a navegação no litoral do Sul e de São Paulo."
+  },
+  {
+    "id": "f11",
+    "fala": "De onde você está assistindo? E como está o tempo aí agora? Comenta aqui.",
+    "legenda": "De onde você está assistindo? E como está o tempo aí agora? Comenta aqui."
+  },
+  {
+    "id": "f12",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]
