@@ -1,0 +1,62 @@
+[
+  {
+    "id": "f1",
+    "fala": "Segunda-feira, trinta de novembro. Santos Dumont passou de cento e três milímetros de chuva. O rio Uruguai transbordou em Itaqui.",
+    "legenda": "Segunda-feira, 30 de novembro. Santos Dumont passou de 103 milímetros de chuva. O rio Uruguai transbordou em Itaqui."
+  },
+  {
+    "id": "f2",
+    "fala": "Em Santos Dumont, Minas, o pluviômetro marcou cento e três vírgula cinquenta e cinco milímetros em vinte e quatro horas.",
+    "legenda": "Em Santos Dumont, Minas, o pluviômetro marcou 103,55 milímetros em 24 horas."
+  },
+  {
+    "id": "f3",
+    "fala": "Porto Velho registrou oitenta e oito vírgula quarenta e oito milímetros em um pluviômetro.",
+    "legenda": "Porto Velho registrou 88,48 milímetros em um pluviômetro."
+  },
+  {
+    "id": "f4",
+    "fala": "No Centro-Oeste, um pluviômetro em Lagoa Santa, Goiás, marcou quarenta e três vírgula seis milímetros.",
+    "legenda": "No Centro-Oeste, um pluviômetro em Lagoa Santa, Goiás, marcou 43,6 milímetros."
+  },
+  {
+    "id": "f5",
+    "fala": "No domingo, o satélite detectou trezentos e oitenta e seis focos no Maranhão. No Brasil, mil e vinte e nove focos.",
+    "legenda": "No domingo, o satélite detectou 386 focos no Maranhão. No Brasil, 1.029 focos."
+  },
+  {
+    "id": "f6",
+    "fala": "No Sul, o rio Uruguai saiu da calha em Itaqui. Em Itapema, um pluviômetro passou de quarenta e um milímetros.",
+    "legenda": "No Sul, o rio Uruguai saiu da calha em Itaqui. Em Itapema, um pluviômetro passou de 41 milímetros."
+  },
+  {
+    "id": "f7",
+    "fala": "E hoje? O INMET alerta para chuva intensa em mil trezentos e noventa e quatro municípios. Deve chover no Rio.",
+    "legenda": "E hoje? O INMET alerta para chuva intensa em 1.394 municípios. Deve chover no Rio."
+  },
+  {
+    "id": "f8",
+    "fala": "Amanhã, quinhentos e oitenta e cinco municípios entram em aviso laranja de tempestade, com risco de granizo.",
+    "legenda": "Amanhã, 585 municípios entram em aviso laranja de tempestade, com risco de granizo."
+  },
+  {
+    "id": "f9",
+    "fala": "Nos próximos sete dias, domingo deve somar mais chuva nas capitais. O Norte deve liderar. Teresina pode passar de trinta e nove graus.",
+    "legenda": "Nos próximos 7 dias, domingo deve somar mais chuva nas capitais. O Norte deve liderar. Teresina pode passar de 39 graus."
+  },
+  {
+    "id": "f10",
+    "fala": "Volumes somados. Oito mil quinhentos e dois milímetros nos pluviômetros em vinte e quatro horas. Nas capitais, mil e setenta e dois milímetros previstos na semana.",
+    "legenda": "Volumes somados. 8.502 milímetros nos pluviômetros em 24 horas. Nas capitais, 1.072 milímetros previstos na semana."
+  },
+  {
+    "id": "f11",
+    "fala": "De que região e de que cidade você é? Comenta aqui.",
+    "legenda": "De que região e de que cidade você é? Comenta aqui."
+  },
+  {
+    "id": "f12",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]

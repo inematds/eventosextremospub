@@ -1,0 +1,7 @@
+Clima 24 h | 103,55 mm em Santos Dumont e cheia em Itaqui | 30/11
+CEMADEN: 103,55 mm em Santos Dumont (MG), 88,48 mm em Porto Velho (RO), 43,6 mm em Lagoa Santa (GO) e 41,19 mm em Itapema (SC), em pluviômetros.
+O Rio Uruguai transbordou em Itaqui (RS) no domingo, segundo o CEMADEN/CENAD. A Defesa Civil do RS emitiu alerta vermelho até 19h30 de segunda.
+INPE Queimadas: 386 focos de calor no Maranhão e 1.029 no Brasil no dia 29/11 UTC, pelo satélite de referência.
+INMET: aviso de chuva intensa em 1.394 municípios nesta segunda e aviso laranja de tempestade em 585 municípios na terça.
+Open-Meteo: domingo (06/12) deve ter a maior soma de chuva nas capitais, 272,6 mm. O Norte lidera a soma prevista em 7 dias, 349,9 mm, e Teresina pode chegar a 39,3 °C.
+Soma dos pluviômetros em 24 h: 8.502 mm·estação (CEMADEN). Soma prevista nas 27 capitais em 7 dias: 1.072 mm (Open-Meteo).
