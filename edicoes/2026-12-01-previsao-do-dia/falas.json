@@ -1,0 +1,52 @@
+[
+  {
+    "id": "f1",
+    "fala": "Até cem quilômetros por hora no Sul hoje. É o alerta de vento do Instituto Nacional de Meteorologia nesta terça, primeiro de dezembro.",
+    "legenda": "Até 100 km/h no Sul hoje. É o alerta de vento do Instituto Nacional de Meteorologia nesta terça, 1º de dezembro."
+  },
+  {
+    "id": "f2",
+    "fala": "Calor e umidade devem carregar as nuvens. Sul, Sudeste e Centro-Oeste podem passar dos trinta graus hoje.",
+    "legenda": "Calor e umidade devem carregar as nuvens. Sul, Sudeste e Centro-Oeste podem passar dos 30 °C hoje."
+  },
+  {
+    "id": "f3",
+    "fala": "À tarde e à noite, há risco de chuva forte, trovoadas e granizo. O temporal pode atingir uma cidade e poupar a vizinha.",
+    "legenda": "À tarde e à noite, há risco de chuva forte, trovoadas e granizo. O temporal pode atingir uma cidade e poupar a vizinha."
+  },
+  {
+    "id": "f4",
+    "fala": "Na área do aviso laranja do Sul, o Instituto prevê de cinquenta a cem milímetros de chuva hoje, com risco de alagamentos.",
+    "legenda": "Na área do aviso laranja do Sul, o Instituto prevê de 50 a 100 milímetros de chuva hoje, com risco de alagamentos."
+  },
+  {
+    "id": "f5",
+    "fala": "Da noite de hoje até amanhã cedo, uma frente fria pode reforçar os temporais no noroeste gaúcho e no oeste e meio-oeste catarinense.",
+    "legenda": "Da noite de hoje até amanhã cedo, uma frente fria pode reforçar os temporais no noroeste gaúcho e no oeste e meio-oeste catarinense."
+  },
+  {
+    "id": "f6",
+    "fala": "Se você está no sudoeste ou centro-oeste do Paraná, atenção também. Na quarta à tarde, a frente deve perder força e a temperatura pode cair.",
+    "legenda": "Se você está no sudoeste ou centro-oeste do Paraná, atenção também. Na quarta à tarde, a frente deve perder força e a temperatura pode cair."
+  },
+  {
+    "id": "f7",
+    "fala": "De quinta ao fim de semana, os temporais devem se concentrar em Mato Grosso, Mato Grosso do Sul, Goiás, Minas Gerais, Rio de Janeiro e Espírito Santo.",
+    "legenda": "De quinta ao fim de semana, os temporais devem se concentrar em Mato Grosso, Mato Grosso do Sul, Goiás, Minas Gerais, Rio de Janeiro e Espírito Santo."
+  },
+  {
+    "id": "f8",
+    "fala": "O Sul deve ter manhãs amenas na quinta e na sexta. No domingo, podem voltar os temporais localizados.",
+    "legenda": "O Sul deve ter manhãs amenas na quinta e na sexta. No domingo, podem voltar os temporais localizados."
+  },
+  {
+    "id": "f9",
+    "fala": "De onde você está assistindo? E como está o tempo aí agora? Comenta aqui.",
+    "legenda": "De onde você está assistindo? E como está o tempo aí agora? Comenta aqui."
+  },
+  {
+    "id": "f10",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]
