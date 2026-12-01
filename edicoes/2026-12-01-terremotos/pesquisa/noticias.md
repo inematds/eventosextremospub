@@ -21,3 +21,9 @@ Horários convertidos para Brasília (UTC−3).
 
 Feridos em Chiapas (7) só em uma fonte (Billie Parker Noticias): ficou fora.
 Limites de placas: PB2002 (Bird, 2003), via github.com/fraxen/tectonicplates. Fronteiras: Natural Earth 110m.
+
+## Confirmação EMSC (01/12/2026, `bruto/emsc_m6.json`, seismicportal.eu FDSN)
+- 30/11 03:07:41 UTC · M7,4 mw · 10 km · RAT ISLANDS, ALEUTIAN ISLANDS (bate com o USGS)
+- 30/11 03:12:52 UTC · M6,0 mb · 15 km · RAT ISLANDS (réplica 5 min depois: bate)
+- 30/11 13:36:01 UTC · M6,8 mw · 141,6 km · CHIAPAS, MEXICO (USGS: 138,6 km; o vídeo usa o USGS e cita a fonte)
+- GDACS: a consulta à API (geteventlist) não devolveu JSON; fica para a próxima edição.
