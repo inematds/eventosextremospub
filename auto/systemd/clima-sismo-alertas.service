@@ -1,0 +1,14 @@
+[Unit]
+Description=Vigia de alertas sísmicos oficiais
+After=network-online.target stack99.service
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/projetos/eventosextremospub
+Environment=PATH=%h/.local/bin:%h/.npm-global/bin:/usr/local/bin:/usr/bin:/bin
+Environment=DISPLAY=:99
+Environment=FILA_ROTINA=1
+ExecStart=/usr/bin/python3 %h/projetos/eventosextremospub/auto/sismos.py --vigiar
+TimeoutStartSec=12h
+MemoryMax=60G
+Nice=5

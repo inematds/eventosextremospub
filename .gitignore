@@ -36,3 +36,6 @@ edicoes/*/fonte/**/*.mp4
 # Telemetria e trava do executor local
 **/ia-execucoes.jsonl
 auto/ia.lock
+
+# Estado local do vigia sísmico
+auto/sismos-estado.*

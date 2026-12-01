@@ -100,6 +100,22 @@ etapas:
     capacidade: agente
     timeout: 10800
     max_tokens: 12000
+  roteiro_terremotos:
+    tipo: assinatura
+    motor: codex
+    modelo: EXECUTOR
+    esforco: EXECUTOR
+    capacidade: agente
+    timeout: 10800
+    max_tokens: 12000
+  roteiro_sismo-alerta:
+    tipo: assinatura
+    motor: codex
+    modelo: EXECUTOR
+    esforco: EXECUTOR
+    capacidade: agente
+    timeout: 10800
+    max_tokens: 12000
   # ajuste_visual: capacidade agente; timeout em segundos.
   ajuste_visual:
     tipo: assinatura

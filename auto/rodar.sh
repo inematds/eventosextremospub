@@ -3,7 +3,7 @@
 # Autorizado pelo Nei em 10/10/2026: "pode fazer pronto... não precisa minha aprovação, mas sim mandar para o bot v3" (avatar incluso).
 # coleta (APIs de clima gratuitas liberadas) → pesquisa + roteiro + cena + versão mapa (claude -p, assinatura)
 #   → avatar do Nei (estúdio HeyGen, assinatura) → vídeo com avatar → lives10 + bot v3 → git push.
-# uso: auto/rodar.sh [AAAA-MM-DD, padrão hoje] [24h|semana|ventos|mundo|dia|previsao|alerta|sul]   (PREVIA=1 manda antes a versão com foto do avatar)
+# uso: auto/rodar.sh [AAAA-MM-DD, padrão hoje] [24h|semana|ventos|mundo|dia|previsao|alerta|sul|terremotos|sismo-alerta]   (PREVIA=1 manda antes a versão com foto do avatar)
 #   alerta = segunda a sábado às 14:00: alerta dos próximos 7 dias a partir de amanhã (Nei, 05/11/2026), roteiro em auto/roteiro-alerta.md
 #   semana = domingo à tarde: previsão da semana (dias 1–7) + tendência de 15 dias (Nei, 11/10/2026), roteiro em auto/roteiro-semana.md
 # Teste: SEM_AVATAR=1 pula o HeyGen (ensaio; não publica sem avatar); SEM_YT=1 não publica; SEM_BOT=1 simula o bot; SEM_GIT=1 não commita.
@@ -23,10 +23,18 @@ case "$MODO" in
   alerta) SUF=alerta-7d; ROT="alerta da semana"; PROMPT_MD=roteiro-alerta.md ;;  # seg–sáb 14:00, a partir de amanhã (Nei, 05/11/2026)
   previsao) SUF=previsao-do-dia; ROT="previsão do dia"; PROMPT_MD=roteiro-previsao.md ;;  # diário 10:00, último vídeo do canal de previsão (Nei, 15/10/2026)
   sul)    SUF=impacto-sul; ROT="impacto sul"; PROMPT_MD=roteiro-sul.md ;;  # diário 21:00, vídeos do dia do TikTok @temponosul (Nei, 07/11/2026)
+  terremotos) SUF=terremotos; ROT="Terremoto grande"; PROMPT_MD=roteiro-terremotos.md ;;
+  sismo-alerta) SUF="terremotos-alerta-${SISMO_ID:?SISMO_ID ausente}"; ROT="Terremoto grande alerta"; PROMPT_MD=roteiro-terremotos.md ;;
   *) echo "modo inválido: $MODO"; exit 2 ;;
 esac
 MOTOR=motor; [ "$MODO" = sul ] && MOTOR=motor-sul  # Impacto Sul tem motor próprio com micro clipes (Nei, 07/11/2026: "fazer a cópia e montar um motor novo")
+GEO_BASE=geo-br.js
+case "$MODO" in terremotos|sismo-alerta) MOTOR=motor-sismo; GEO_BASE=geo-mundo.js ;; esac
 ED="${ED:-$RAIZ/edicoes/$DIA-$SUF}"; mkdir -p "$ED/pesquisa/bruto" "$ED/avatar"
+if [ "$MOTOR" = motor-sismo ]; then
+  EXISTENTE=$(python3 "$RAIZ/auto/sismos.py" --item "clima/$(basename "$ED")") || exit 1
+  [ -z "$EXISTENTE" ] || { echo "edição já na fila do x3: item $EXISTENTE"; exit 0; }
+fi
 LOG="$ED/rodada.log"; exec >>"$LOG" 2>&1
 # placar da máquina (~/projetos/wifi/scripts/rodada, 09/11/2026): início e fim de TODA rodada (publicado | sem_pauta | falhou | ocupado | ok),
 # com a unidade do timer que chamou. Sem o comando (VPS6) não faz nada. RODADA_UNIDADE=teste-... nos ensaios. O trap grava "falhou"
@@ -45,7 +53,7 @@ elif [ "$MODO" = semana ] || [ "$MODO" = alerta ] || [ "$MODO" = mundo ] || [ "$
 else flock -w 10800 8 || { echo "outra rodada segurou a trava por horas"; fim ocupado --motivo "outra rodada do clima segurou a trava por horas"; exit 1; }; fi  # uma por vez: espera a outra (Nei, 16/10/2026)
 export PATH="$HOME/.local/bin:$HOME/.npm-global/bin:$PATH" DISPLAY="${DISPLAY:-:99}"
 echo "=== $(date '+%F %T') $ROT $DIA"
-grep -qx "$DIA$(case "$MODO" in semana|alerta|mundo|dia|previsao|sul) echo " $MODO";; esac)" "$RAIZ/auto/pular.txt" 2>/dev/null && { echo "pulado (auto/pular.txt)"; fim sem_pauta --motivo "pulado (auto/pular.txt)"; exit 0; }
+grep -qx "$DIA$(case "$MODO" in semana|alerta|mundo|dia|previsao|sul|terremotos|sismo-alerta) echo " $MODO";; esac)" "$RAIZ/auto/pular.txt" 2>/dev/null && { echo "pulado (auto/pular.txt)"; fim sem_pauta --motivo "pulado (auto/pular.txt)"; exit 0; }
 BOT="$HOME/projetos/refazvideo/ferramentas/enviar_bot_v3.mjs"
 DRY=""; [ "${SEM_BOT:-}" = 1 ] && DRY=--dry-run
 DATA_BR=$(date -d "$DIA" +%d/%m/%Y)
@@ -67,12 +75,14 @@ gpu_livre() { local F="${VAGA_CMD:-$HOME/projetos/wifi/scripts/fila-vaga}"; [ -x
 # 0. modelo = a edição mais recente do mesmo modo antes de hoje (a 1ª de domingo parte da última clima 24h)
 modelo() { ls -d "$RAIZ"/edicoes/*-"$1" 2>/dev/null | grep -vx "$ED" | sort | while read -r p; do [ -f "$p/gerar_cena.py" ] && echo "$p"; done | tail -1; }  # pula edição que falhou cedo (pasta sem gerar_cena.py; alerta/semana 08/11)
 PREV=$(modelo "$SUF")
+[ "$MODO" != sismo-alerta ] || PREV=$(modelo terremotos)
 [ -z "$PREV" ] && { [ "$MODO" = alerta ] || [ "$MODO" = semana ]; } && PREV=$(modelo semana)
 [ -z "$PREV" ] && { [ "$MODO" = previsao ] || [ "$MODO" = sul ]; } && PREV=$(modelo clima-do-dia)
 [ -z "$PREV" ] && PREV=$(modelo ultimas-24h)
 [ -n "$PREV" ] && [ -f "$PREV/gerar_cena.py" ] || avisar "não achei a edição modelo (edicoes/*-ultimas-24h)"
 [ -f "$ED/gerar_cena.py" ] || cp "$PREV/gerar_cena.py" "$ED/"
-cp --update=none "$PREV/narrar.py" "$ED/"; cp --update=none "$PREV/avatar/retempo.py" "$ED/avatar/"
+cp --update=none "$PREV/narrar.py" "$ED/"
+[ ! -f "$PREV/avatar/retempo.py" ] || cp --update=none "$PREV/avatar/retempo.py" "$ED/avatar/"
 echo "modelo: $PREV"
 
 # 0b. Clima do DIA: a fonte da verdade é o boletim do meio-dia (baixado e transcrito pelo inemavox; o canal nunca é citado)
@@ -110,7 +120,7 @@ fi
 # 1. coleta (só APIs gratuitas de clima liberadas: INMET, INPE, NOAA, CEMADEN, Open-Meteo, NASA GIBS); o Clima no Mundo não usa a coleta do Brasil
 # REUSAR_ROTEIRO=1 com a cena pronta: não recoleta (refazer a coleta mudaria os números que a cena já usa e gasta até 50 min)
 if [ "${REUSAR_ROTEIRO:-}" = 1 ] && [ -s "$ED/video.mp4" ] && [ -s "$ED/sat/web/ir_tempos.json" ]; then echo "reusando coleta e satélite da edição"
-elif [ "$MODO" != mundo ]; then
+elif [ "$MODO" != mundo ] && [ "$MOTOR" != motor-sismo ]; then
 timeout 1200 python3 "$RAIZ/coleta/ultimas24h.py" "$ED/pesquisa/bruto" > "$ED/pesquisa/coleta.log" 2>&1 || echo "coleta com erro (ver pesquisa/coleta.log)"
 AGORA=$(date -u +%Y-%m-%dT%H:00); ONTEM=$(date -u -d "-24 hour" +%Y-%m-%dT%H:00); BASE=$(date -u -d "$DIA -1 day" +%Y-%m-%dT17:30)
 timeout 1800 python3 "$RAIZ/coleta/satelite_gibs.py" "$ED" --base "$BASE" --de "$ONTEM" --ate "$AGORA" --passo 30 --bbox=-76,-35,-33,7 > "$ED/pesquisa/sat.log" 2>&1 \
@@ -121,12 +131,17 @@ if [ "$MODO" = semana ] || [ "$MODO" = alerta ]; then  # dia 1 = amanhã
     || avisar "falhou a previsão de 15 dias (Open-Meteo): $(tail -1 "$ED/pesquisa/prev15.log")"
 fi
 
+if [ "$MOTOR" = motor-sismo ] && ! { [ "${REUSAR_ROTEIRO:-}" = 1 ] && [ -s "$ED/video.mp4" ]; }; then
+  timeout 120 python3 "$RAIZ/auto/sismos.py" --coletar "$ED/pesquisa/bruto" > "$ED/pesquisa/coleta.log" 2>&1 \
+    || avisar "falhou a coleta USGS: $(tail -1 "$ED/pesquisa/coleta.log")"
+fi
+
 # 2. pesquisa + roteiro + cena + versão mapa pelo Claude (assinatura, claude -p)
 if [ "${REUSAR_ROTEIRO:-}" = 1 ] && [ -s "$ED/falas.json" ] && [ -s "$ED/video.mp4" ]; then
   echo "reusando falas.json e video.mp4 da edição"
 else
   rm -f "$ED/ERRO.txt" "$ED/OCUPADO.txt" "$ED/falas.json" "$ED/yt.txt" "$ED/video.mp4"
-  PROMPT=$(sed -e "s|{ED}|$ED|g" -e "s|{PREV}|$PREV|g" -e "s|{RAIZ}|$RAIZ|g" -e "s|{DATA_BR}|$DATA_BR|g" -e "s|{DIA}|$DIA|g" "$RAIZ/auto/$PROMPT_MD")
+  PROMPT=$(sed -e "s|{MODO}|$MODO|g" -e "s|{SISMO_ID}|${SISMO_ID:-}|g" -e "s|{ED}|$ED|g" -e "s|{PREV}|$PREV|g" -e "s|{RAIZ}|$RAIZ|g" -e "s|{DATA_BR}|$DATA_BR|g" -e "s|{DIA}|$DIA|g" "$RAIZ/auto/$PROMPT_MD")
   ( cd "$ED" && timeout 10800 python3 "$RAIZ/auto/ia-agente.py" "roteiro_$MODO" "$PROMPT" --permission-mode bypassPermissions \
       --add-dir "$RAIZ" > "$ED/claude.log" 2>&1 ) || echo "claude -p saiu com erro"
   # login do Claude vencido no meio da rodada (04/11/2026: "OAuth session expired" derrubou o Clima do dia e o Mundo):
@@ -227,7 +242,7 @@ fi
 if [ "${SEM_AVATAR:-}" != 1 ] && bash "$RAIZ/auto/avatar.sh" "$ED" "EVX-$DIA-$SUF${AV_SUF:-}" > "$ED/avatar.log" 2>&1 \
    && python3 "$RAIZ/motor/pausa_pergunta.py" "$ED" --avatar >> "$ED/avatar.log" 2>&1 \
    && cena_canto \
-   && ( cd "$RAIZ" && GEO=geo-br.js LAYOUT=canto "$MOTOR/compor_avatar.sh" "$ED" "$V" > "$ED/build-avatar.log" 2>&1 ); then
+   && ( cd "$RAIZ" && GEO="$GEO_BASE" LAYOUT=canto "$MOTOR/compor_avatar.sh" "$ED" "$V" > "$ED/build-avatar.log" 2>&1 ); then
   [ -n "$VIGIA" ] && kill "$VIGIA" 2>/dev/null
   echo "vídeo com avatar ok"
 else
@@ -263,7 +278,7 @@ LUFS=$(ffmpeg -nostats -i "$V" -af ebur128 -f null - 2>&1 | grep -A1 "Integrated
 DUR=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$V" | cut -d. -f1)
 echo "vídeo: $V · ${DUR}s · $LUFS"
 # portão de duração (Nei, 16/10/2026): reel 9:16 NUNCA chega a 3 min; plano ≤ 2:40 (160 s), tolera passar um pouco
-[ "${DUR:-0}" -ge 180 ] && avisar "vídeo reprovado: ${DUR}s (reel 9:16 não pode chegar a 3 min; plano ≤ 2:40)"
+[ "$MODO" != sismo-alerta ] && [ "${DUR:-0}" -ge 180 ] && avisar "vídeo reprovado: ${DUR}s (reel 9:16 não pode chegar a 3 min; plano ≤ 2:40)"
 [ "${DUR:-0}" -gt 160 ] && echo "atenção: ${DUR}s passou do plano de 2:40 (ainda < 3 min)"
 
 # 4. lives10 (Short: título com #Shorts, sem thumb) + bot v3 sempre
@@ -274,11 +289,17 @@ CTX="Short diário 'Clima 24 h' do INEMA com Nei Maldaner: o clima no Brasil nas
 [ "$MODO" = previsao ] && CTX="Short diário 'Previsão do Dia' do INEMA com Nei Maldaner: a previsão do tempo para hoje e os próximos dias no Brasil, $DATA_BR. Não citar nenhum canal, meteorologista, apresentador ou vídeo de origem. Dados com fonte na tela. Escreva 'mensagem de texto', nunca 'SMS'. Curso gratuito em https://inema.club."
 [ "$MODO" = sul ] && CTX="Short diário 'Impacto Sul' do INEMA com Nei Maldaner: o que de mais forte aconteceu hoje no tempo do Sul do Brasil (RS, SC, PR) e o que vem nas próximas horas e dias, $DATA_BR. Não citar nenhum canal, perfil, meteorologista ou vídeo de origem. Dados com fonte na tela. Escreva 'mensagem de texto', nunca 'SMS'. Curso gratuito em https://inema.club."
 [ "$MODO" = mundo ] && CTX="Short diário 'Clima no Mundo' do INEMA com Nei Maldaner: os eventos de clima e desastres naturais mais graves do mundo nos últimos 7 dias, até $DATA_BR. Dados com fonte na tela. Curso gratuito em https://inema.club."
+QUANDO=fila; CAPA_OP=()
+if [ "$MOTOR" = motor-sismo ]; then
+  CAPA_OP=(--sem-capa)
+  CTX="Terremoto grande, série sísmica INEMA com avatar do Nei. Dados oficiais USGS, magnitude, profundidade, ShakeMap/PAGER quando disponíveis. PAGER é estimativa de exposição, nunca vítimas confirmadas. $DATA_BR."
+  QUANDO=$(python3 "$RAIZ/auto/sismos.py" --quando)
+fi
 URL=""; ITEM_X3=""
 if [ "${SEM_YT:-}" != 1 ] && [ -z "$DRY" ]; then
   # Entrega à fila; espera curta só para consultar o estado, nunca para declarar falha por atraso.
   timeout 2600 "$HOME/projetos/yt-pub-x3/yt-pub-x3" enviar-arquivo "$V" --canal lives10 --titulo "$TIT" --contexto "$CTX" \
-      --contexto-arquivo "$ED/yt.txt" --quando fila --origem "clima/$DIA-$SUF" --esperar 0 > "$ED/publicar.log" 2>&1
+      --contexto-arquivo "$ED/yt.txt" --quando "$QUANDO" "${CAPA_OP[@]}" --origem "clima/$DIA-$SUF" --esperar 0 > "$ED/publicar.log" 2>&1
   ITEM_X3=$(sed -nE 's/.*na fila: item ([0-9]+).*/\1/p' "$ED/publicar.log" | head -1)
   ID=$(grep -o 'watch?v=[A-Za-z0-9_-]*' "$ED/publicar.log" | tail -1 | cut -d= -f2)
   [ -n "$ID" ] && { URL="https://www.youtube.com/shorts/$ID"; echo "$ID" > "$ED/youtube-lives10.txt"; }

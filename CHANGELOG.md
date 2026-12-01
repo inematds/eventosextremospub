@@ -1,3 +1,10 @@
+## 01/12/2026 — Terremoto grande aprovado e automatizado
+
+- Piloto com avatar aprovado, x3 4186, publicação a partir de 06:15 no lives10 e redes.
+- Timer diário de geração às 04h e vigia USGS a cada 5 min; estado persistente, sem repetição, com retomada.
+- Alertas emergenciais com meta de 30 s e sem bloqueio de duração. Motor sísmico separado e mapa mundial preservados.
+- Testes de horários, gatilhos, escalada e falha sem consumo do alerta.
+
 ## 01/12/2026 — Piloto "Terremoto grande" (motor-sismo)
 
 Novo modelo de terremotos a partir da proposta do Nei (PDF "eventosextremospub-terremotos"). Dados reais do USGS (feeds GeoJSON de 24 h e 7 dias, ShakeMap e PAGER do evento principal). Motor próprio `motor-sismo/` (cópia do `motor/`, que não muda): tremores surgindo em ordem cronológica com onda de choque, cor pela profundidade, anéis no epicentro, limites de placas (PB2002), contornos reais do ShakeMap, corte subterrâneo em escala real de profundidade, sismograma, tremor de tela, mundo centrado no Pacífico (`repetir`) e mapa vetorial escuro (`vetor`) para zoom regional sem borrar. 1ª edição: `edicoes/2026-12-01-terremotos` (M7,4 Aleutas + M6,8 Chiapas), só para o bot v3, aguardando aprovação.

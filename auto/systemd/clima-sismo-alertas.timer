@@ -1,0 +1,9 @@
+[Unit]
+Description=Vigia de alertas sísmicos oficiais
+
+[Timer]
+OnBootSec=2min
+OnUnitInactiveSec=5min
+
+[Install]
+WantedBy=timers.target
