@@ -1,0 +1,52 @@
+[
+  {
+    "id": "f1",
+    "fala": "Rajadas de até cem quilômetros por hora podem atingir o Rio Grande do Sul amanhã. É o Impacto Sul desta segunda, trinta de novembro.",
+    "legenda": "Rajadas de até 100 km/h podem atingir o Rio Grande do Sul amanhã. É o Impacto Sul desta segunda, 30 de novembro."
+  },
+  {
+    "id": "f2",
+    "fala": "Nesta tarde, o granizo pegou motoristas na Serra do Rio do Rastro, em Santa Catarina. As pedras bateram no asfalto em plena curva.",
+    "legenda": "Nesta tarde, o granizo pegou motoristas na Serra do Rio do Rastro, em Santa Catarina. As pedras bateram no asfalto em plena curva."
+  },
+  {
+    "id": "f3",
+    "fala": "Entre a serra e o norte gaúcho, o gelo também se espalhou pelo chão. Em Paranavaí, no Paraná, uma supercélula se formou à tarde.",
+    "legenda": "Entre a serra e o norte gaúcho, o gelo também se espalhou pelo chão. Em Paranavaí, no Paraná, 1 supercélula se formou à tarde."
+  },
+  {
+    "id": "f4",
+    "fala": "A temperatura subiu rápido nas últimas quarenta e oito horas. Com a umidade, esse calor alimentou as tempestades nos três estados.",
+    "legenda": "A temperatura subiu rápido nas últimas 48 horas. Com a umidade, esse calor alimentou as tempestades nos 3 estados."
+  },
+  {
+    "id": "f5",
+    "fala": "Nesta noite, pode chover forte no norte e no sudoeste do Paraná. Nas áreas em aviso amarelo do Sul, o vento pode chegar a sessenta quilômetros por hora.",
+    "legenda": "Nesta noite, pode chover forte no norte e no sudoeste do Paraná. Nas áreas em aviso amarelo do Sul, o vento pode chegar a 60 km/h."
+  },
+  {
+    "id": "f6",
+    "fala": "Terça concentra o risco mais alto. O aviso laranja cobre trezentos e oitenta e nove municípios gaúchos.",
+    "legenda": "Terça concentra o risco mais alto. O aviso laranja cobre 389 municípios gaúchos."
+  },
+  {
+    "id": "f7",
+    "fala": "São duzentos e dez municípios no mesmo aviso em Santa Catarina e cento e quarenta e um no Paraná.",
+    "legenda": "São 210 municípios no mesmo aviso em Santa Catarina e 141 no Paraná."
+  },
+  {
+    "id": "f8",
+    "fala": "Na quarta, ainda pode chover forte nos três estados. Nas áreas em aviso, a previsão é de até cinquenta milímetros no dia.",
+    "legenda": "Na quarta, ainda pode chover forte nos 3 estados. Nas áreas em aviso, a previsão é de até 50 mm no dia."
+  },
+  {
+    "id": "f9",
+    "fala": "De que cidade do Sul você está assistindo? E como está o tempo aí agora? Comenta aqui.",
+    "legenda": "De que cidade do Sul você está assistindo? E como está o tempo aí agora? Comenta aqui."
+  },
+  {
+    "id": "f10",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]
