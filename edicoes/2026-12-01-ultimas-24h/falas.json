@@ -1,0 +1,62 @@
+[
+  {
+    "id": "f1",
+    "fala": "Terça-feira, primeiro de dezembro. Lins passou de cento e vinte milímetros de chuva, e Santarém está em emergência por causa da fumaça.",
+    "legenda": "Terça-feira, 1º de dezembro. Lins passou de 120 milímetros de chuva, e Santarém está em emergência por causa da fumaça."
+  },
+  {
+    "id": "f2",
+    "fala": "Em Lins, um pluviômetro marcou cento e vinte e quatro vírgula seis milímetros em vinte e quatro horas.",
+    "legenda": "Em Lins, um pluviômetro marcou 124,6 milímetros em 24 horas."
+  },
+  {
+    "id": "f3",
+    "fala": "Em Santarém, foram registrados cento e setenta e dois atendimentos ligados à fumaça neste ano, até sábado.",
+    "legenda": "Em Santarém, foram registrados 172 atendimentos ligados à fumaça neste ano, até sábado."
+  },
+  {
+    "id": "f4",
+    "fala": "Em Itaquiraí, um pluviômetro marcou quarenta e nove vírgula oito milímetros.",
+    "legenda": "Em Itaquiraí, um pluviômetro marcou 49,8 milímetros."
+  },
+  {
+    "id": "f5",
+    "fala": "Na segunda, o satélite detectou cento e quatro focos de calor no Maranhão. No Brasil, foram mil seiscentos e dez focos.",
+    "legenda": "Na segunda, o satélite detectou 104 focos de calor no Maranhão. No Brasil, foram 1.610 focos."
+  },
+  {
+    "id": "f6",
+    "fala": "Em Itaqui, o rio Uruguai marcou oito vírgula quarenta e seis metros ontem, acima da cota de inundação.",
+    "legenda": "Em Itaqui, o rio Uruguai marcou 8,46 metros ontem, acima da cota de inundação."
+  },
+  {
+    "id": "f7",
+    "fala": "E hoje? Já vale aviso amarelo de tempestade. De manhã começa o laranja no Sul e em Mato Grosso do Sul. Deve chover em São Paulo.",
+    "legenda": "E hoje? Já vale aviso amarelo de tempestade. De manhã começa o laranja no Sul e em Mato Grosso do Sul. Deve chover em São Paulo."
+  },
+  {
+    "id": "f8",
+    "fala": "Amanhã, Curitiba pode ter rajadas de sessenta e quatro quilômetros por hora.",
+    "legenda": "Amanhã, Curitiba pode ter rajadas de 64 quilômetros por hora."
+  },
+  {
+    "id": "f9",
+    "fala": "Nos próximos sete dias, domingo deve somar mais chuva nas capitais. O Norte deve liderar. Teresina pode passar dos trinta e nove graus.",
+    "legenda": "Nos próximos 7 dias, domingo deve somar mais chuva nas capitais. O Norte deve liderar. Teresina pode passar dos 39 graus."
+  },
+  {
+    "id": "f10",
+    "fala": "Volumes somados. Dezesseis mil duzentos e cinquenta e quatro milímetros nos pluviômetros em vinte e quatro horas. Nas capitais, mil e setenta e três milímetros previstos na semana.",
+    "legenda": "Volumes somados. 16.254 milímetros nos pluviômetros em 24 horas. Nas capitais, 1.073 milímetros previstos na semana."
+  },
+  {
+    "id": "f11",
+    "fala": "De que região e de que cidade você é? Comenta aqui.",
+    "legenda": "De que região e de que cidade você é? Comenta aqui."
+  },
+  {
+    "id": "f12",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]
