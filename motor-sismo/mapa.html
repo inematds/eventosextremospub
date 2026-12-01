@@ -1,0 +1,506 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@500;700;900&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/deck.gl@9.0.38/dist.min.js"></script>
+<script src="geo.js"></script>
+<script src="cena.js"></script>
+<style>
+:root{--red:#ff2a1f;--amb:#FACC15;--blu:#5ec8ff;--ink:#0b0f14}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#05080c;font-family:Inter,sans-serif;color:#fff}
+#mapa{position:absolute;inset:0}
+#vinheta{position:absolute;inset:0;pointer-events:none;
+ background:linear-gradient(180deg,rgba(5,8,12,.95) 0,rgba(5,8,12,.0) 330px,rgba(5,8,12,0) 1300px,rgba(5,8,12,.92) 1650px,rgba(5,8,12,1) 1920px)}
+#topo{position:absolute;left:56px;right:56px;top:70px;display:flex;justify-content:space-between;align-items:center}
+#marca{font:900 28px Inter;letter-spacing:6px;white-space:nowrap;flex-shrink:0}
+#selo{background:var(--red);border-radius:40px;padding:10px 22px;font:900 22px Inter;letter-spacing:1px;white-space:nowrap}
+/* telas: foto cheia por cima do mapa (capa do quadro 0, ilustração de granizo); topo, painel e legenda ficam por cima (13/10/2026) */
+#telas{position:absolute;inset:0;pointer-events:none}
+#telas .tl{position:absolute;inset:0;overflow:hidden;opacity:0}
+#telas .tl img{width:100%;height:100%;object-fit:cover;transform-origin:50% 40%}
+#telas .tl .sl{position:absolute;right:40px;top:130px;background:rgba(11,15,20,.78);border-radius:8px;padding:6px 12px;font:800 20px Inter;letter-spacing:1px;color:#e6e9ee}
+#selo:before{content:"●  ";}
+.painel{position:absolute;left:56px;right:56px;top:170px;background:rgba(14,18,24,.86);border:2px solid rgba(255,255,255,.12);
+ border-radius:22px;padding:26px 34px;opacity:0;backdrop-filter:blur(6px)}
+.painel .k{font:900 22px Inter;letter-spacing:2px;color:#ff8a80;text-transform:uppercase;margin-bottom:6px}
+.painel .n{font:400 150px/1 'Archivo Black';letter-spacing:-3px;display:inline-block}
+.painel .u{font:900 40px Inter;margin-left:16px;display:inline-block;vertical-align:baseline}
+.painel .l{font:700 30px Inter;line-height:1.25;margin-top:10px;opacity:.95}
+.painel .itens div{font:900 52px Inter;line-height:1.25;opacity:.25}
+.painel .itens div.on{opacity:1}
+.painel .graf{margin-top:10px;width:100%;display:block}
+.painel .graf text{font-family:Inter,sans-serif;fill:#fff}
+.painel .rk{margin-top:10px}
+.painel .rk .r{display:flex;align-items:center;gap:10px;margin:7px 0;font:800 22px Inter}
+.painel .rk .r .nm{flex:0 0 46%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.painel .rk .r .bar{flex:1;height:26px;background:rgba(255,255,255,.08);border-radius:7px;overflow:hidden}
+.painel .rk .r .bar i{display:block;height:100%;border-radius:7px}
+.painel .rk .r .vl{flex:0 0 auto;min-width:84px;text-align:right;font:900 26px Inter}
+.painel .rk .r.top .nm{font-size:22px;color:#fff}.painel .rk .r.top .vl{font-size:38px}
+.painel .rk .r .bar{flex:1 1 0;min-width:40px}
+.painel .leg{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:6px;font:800 20px Inter}
+.painel .leg i{display:inline-block;width:14px;height:14px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+#hero{position:absolute;left:0;right:0;top:130px;padding:50px 56px 60px;opacity:0;background:linear-gradient(180deg,rgba(5,8,12,.92) 70%,rgba(5,8,12,0))}
+#hero .dt{display:inline-block;background:#fff;color:#0b0f14;font:900 44px Inter;padding:8px 22px;border-radius:12px;margin-bottom:18px;letter-spacing:1px}
+#hero .t1{font:400 150px/0.95 'Archivo Black';letter-spacing:-2px}
+#hero .t2{font:400 150px/0.95 'Archivo Black';color:var(--red);letter-spacing:-2px}
+#hero .t3{font:400 118px/1 'Archivo Black';color:#5ec8ff;margin-top:16px;text-shadow:0 0 30px rgba(94,200,255,.5)}
+#hero .t4{font:700 42px/1.2 Inter;margin-top:10px;max-width:900px}
+#fonte{position:absolute;left:56px;right:56px;top:1430px;background:rgba(14,18,24,.88);border-radius:14px;padding:16px 22px;
+ font:500 22px/1.35 Inter;color:#d9dee5;opacity:0}
+#fonte b{color:#fff}
+#relogio{position:absolute;left:56px;top:1360px;background:rgba(14,18,24,.88);border-radius:30px;padding:10px 22px;font:900 26px Inter;opacity:0}
+#relogio:before{content:"● ";color:#7CFC00}
+#leg{position:absolute;left:40px;right:40px;top:1560px;text-align:center;font:900 70px/1.1 Inter;letter-spacing:2px;text-transform:uppercase;
+ text-shadow:0 4px 18px rgba(0,0,0,.9)}
+#leg span{margin:0 10px}
+.pino{position:absolute;transform:translate(-50%,-100%);opacity:0;white-space:nowrap}
+.pino .cx{background:rgba(14,18,24,.9);border-radius:10px;padding:8px 14px;font:900 30px Inter;border-left:6px solid var(--red)}
+.pino .cx small{display:block;font:700 20px Inter;color:#ffb3ad}
+.pino .haste{width:4px;height:var(--h,90px);background:linear-gradient(#fff,rgba(255,255,255,0));margin:0 auto}
+.pino .pt{width:22px;height:22px;border-radius:50%;background:#fff;border:6px solid var(--red);margin:-4px auto 0;box-shadow:0 0 22px var(--red)}
+/* imagem do CTA (Nei, 15/11/2026): banner INEMA.CLUB 16:9 no lugar do card vermelho "APRENDA IA" */
+#ctaimg{position:absolute;left:40px;right:40px;top:170px;aspect-ratio:1672/941;border-radius:22px;overflow:hidden;opacity:0;box-shadow:0 10px 40px rgba(0,0,0,.7)}
+#ctaimg img{width:100%;height:100%;object-fit:cover;transform-origin:50% 50%}
+body.lg #ctaimg{top:110px;left:48px;right:auto;width:1000px}
+body.lg.cd #ctaimg{left:auto;right:36px;width:568px}
+#cta{position:absolute;left:56px;right:56px;top:170px;background:var(--red);border-radius:22px;padding:30px 36px;opacity:0}
+#cta .a{font:400 64px/1.05 'Archivo Black'}
+#cta .b{font:700 30px/1.3 Inter;margin-top:12px}
+#club{position:absolute;left:56px;right:56px;top:1250px;background:#fff;color:#0b0f14;border-radius:20px;padding:22px 30px;opacity:0;
+ display:flex;align-items:center;gap:22px}
+#club .ic{width:70px;height:70px;border-radius:14px;background:var(--red);display:grid;place-items:center;font:900 40px Inter;color:#fff}
+#club .tx{font:900 40px/1.1 Inter}
+#club .tx small{display:block;font:700 26px Inter;color:#556}
+/* modo avatar (formato 9:16 do explicavideos): avatar 1080x608 em y=1110, legenda abaixo */
+body.av #vinheta{background:linear-gradient(180deg,rgba(5,8,12,.95) 0,rgba(5,8,12,0) 330px,rgba(5,8,12,0) 900px,rgba(5,8,12,.9) 1100px)}
+body.av #fonte{top:988px;font-size:17px;line-height:1.3;padding:8px 14px}
+body.av #relogio{top:926px;font-size:22px;padding:7px 16px}
+body.av #club{top:860px}
+body.av #leg{top:1752px;font-size:64px}
+body.av #faixa{display:block}
+#faixa{display:none;position:absolute;left:0;right:0;top:1110px;height:608px;background:#000}
+#tagnei{display:none;position:absolute;left:28px;top:1062px;background:rgba(11,15,20,.85);border-left:6px solid var(--red);padding:8px 16px;font:900 24px Inter;letter-spacing:2px}
+
+/* modo canto: mapa cheio, painel embaixo à esquerda, avatar pequeno embaixo à direita (x 640–1040, y 1290–1743) */
+body.cn #vinheta{background:linear-gradient(180deg,rgba(5,8,12,.9) 0,rgba(5,8,12,0) 300px,rgba(5,8,12,0) 1050px,rgba(5,8,12,.75) 1300px,rgba(5,8,12,.95) 1920px)}
+body.cn .painel{top:1290px;left:40px;right:470px;padding:18px 22px;min-height:453px}
+body.cn .painel.g{top:1215px;min-height:0}
+body.cn .painel.g .n{font-size:84px}
+body.cn .painel .k{font-size:18px}
+body.cn .painel .n{font-size:112px;letter-spacing:-2px}
+body.cn .painel .u{font-size:30px;margin-left:10px}
+body.cn .painel .l{font-size:24px}
+body.cn .painel .itens div{font-size:34px;line-height:1.3}
+body.cn #cta{top:1290px;left:40px;right:470px;padding:22px 24px;min-height:300px}
+body.cn #cta .a{font-size:52px}
+body.cn #cta .b{font-size:26px}
+body.cn #club{top:1610px;left:40px;right:470px;padding:16px 20px}
+body.cn #club .tx{font-size:34px}
+body.cn #fonte{top:1800px;left:40px;right:40px;font-size:16px;line-height:1.3;padding:8px 14px;background:rgba(14,18,24,.7)}
+body.cn #relogio{top:1215px;font-size:22px;padding:7px 16px}
+body.cn #leg{top:1112px;font-size:66px}
+
+/* modo largo (16:9, explicação longa): mapa cheio 1920x1080, avatar na faixa da direita (x 1280–1920, no ffmpeg) */
+html.lg,html.lg body{width:1920px;height:1080px}
+body.lg #vinheta{background:linear-gradient(180deg,rgba(5,8,12,.85) 0,rgba(5,8,12,0) 220px,rgba(5,8,12,0) 760px,rgba(5,8,12,.92) 1080px)}
+body.lg #topo{left:48px;right:688px;top:36px}
+body.lg #marca{font-size:24px}
+body.lg #selo{font-size:18px;padding:8px 18px}
+body.lg .painel{top:110px;left:48px;right:auto;width:640px;padding:20px 26px}
+body.lg .painel .k{font-size:18px}
+/* gráfico/ranking no 16:9: painel largo até a coluna do avatar (15/10/2026, queimadas ano a ano) */
+body.lg .painel.g{width:1180px}
+body.lg .painel.g .k{font-size:24px}
+body.lg .painel .n{font-size:110px;letter-spacing:-2px}
+body.lg .painel .u{font-size:30px;margin-left:10px}
+body.lg .painel .l{font-size:24px}
+body.lg .painel .itens div{font-size:38px;line-height:1.25}
+body.lg #hero{top:90px;right:640px;padding:30px 48px 50px}
+body.lg #hero .t1,body.lg #hero .t2{font-size:120px}
+body.lg #hero .t3{font-size:96px}
+body.lg #hero .t4{font-size:34px;max-width:1100px}
+body.lg #fonte{top:1002px;left:48px;right:688px;font-size:17px;line-height:1.3;padding:8px 14px}
+body.lg #relogio{top:952px;left:48px;font-size:18px;padding:6px 14px}
+body.lg #leg{top:880px;left:40px;right:680px;font-size:56px}
+body.lg #cta{top:110px;left:48px;right:auto;width:760px;padding:24px 30px}
+body.lg #cta .a{font-size:54px}
+body.lg #cta .b{font-size:26px}
+body.lg #club{top:700px;left:48px;right:auto;width:640px;padding:16px 22px}
+/* largo SEM avatar (C.coluna): cards e manchete na coluna da direita, mapa livre à esquerda (12/10/2026) */
+body.lg.cd #vinheta{background:linear-gradient(90deg,rgba(5,8,12,0) 1200px,rgba(5,8,12,.9) 1290px),linear-gradient(180deg,rgba(5,8,12,.85) 0,rgba(5,8,12,0) 220px,rgba(5,8,12,0) 760px,rgba(5,8,12,.92) 1080px)}
+body.lg.cd .painel{top:110px;left:auto;right:36px;width:568px}
+body.lg.cd .painel .n{font-size:96px}
+body.lg.cd .painel .itens div{font-size:32px}
+body.lg.cd #hero{top:80px;left:auto;right:0;width:640px;padding:20px 36px 30px;background:none}
+body.lg.cd #hero>div:first-child[style*="Archivo"]{font-size:78px!important}
+body.lg.cd #hero .dt{font-size:30px}
+body.lg.cd #hero .t1,body.lg.cd #hero .t2{font-size:82px;line-height:1}
+body.lg.cd #hero .t4{font-size:28px;max-width:560px}
+body.lg.cd #cta{left:auto;right:36px;width:568px}
+body.lg.cd #cta .a{font-size:44px}
+body.lg.cd #club{top:760px;left:auto;right:36px;width:568px}
+body.lg #club .tx{font-size:34px}
+body.lg .pino .cx{font-size:26px}
+body.lg .pino .cx small{font-size:18px}
+/* clipe limpo para entrar em outro vídeo (explicavideo 9:16): sem faixa do topo (15/10/2026) */
+body.limpo #topo{display:none}
+body.limpo #vinheta{background:radial-gradient(120% 80% at 50% 45%,rgba(5,8,12,0) 55%,rgba(5,8,12,.55) 100%)}
+body.limpo .pino .cx{font-size:62px;padding:14px 26px;border-left-width:10px}
+body.limpo .pino .cx small{font-size:38px}
+body.limpo .pino .pt{width:30px;height:30px}
+/* ===== motor-sismo (01/12/2026): corte subterrâneo, sismograma, tremor ===== */
+#corte{position:absolute;left:0;right:0;top:150px;height:940px;opacity:0;pointer-events:none}
+#corte svg{width:100%;height:100%;display:block}
+#corte text{font-family:Inter,sans-serif;fill:#fff}
+#sismo{position:absolute;left:0;right:0;top:960px;height:130px;opacity:0;pointer-events:none}
+#sismo svg{width:100%;height:100%;display:block}
+#relogio.sis{font-size:24px}
+#relogio.sis:before{color:#ff2a1f}
+</style></head>
+<body>
+<div id="mapa"></div>
+<div id="vinheta"></div>
+<div id="telas"></div>
+<div id="pinos"></div>
+<div id="corte"></div>
+<div id="sismo"></div>
+<div id="topo"><div id="marca">INEMA · ALERTA SUL</div><div id="selo"></div></div>
+<div id="hero"></div>
+<div id="painel" class="painel"></div>
+<div id="cta"></div>
+<div id="ctaimg"><img src="cta-inema.webp" alt=""></div>
+<div id="club"></div>
+<div id="relogio"></div>
+<div id="fonte"></div>
+<div id="faixa"></div>
+<div id="tagnei">NEI MALDANER · INEMA</div>
+<div id="leg"></div>
+<script>
+const C = window.CENA, G = window.GEO;
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const ease=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+const lerp=(a,b,k)=>a+(b-a)*k;
+// janela [ini,fim] com entrada/saida de dur s
+function vis(t,a,b,d=.35){ if(t<a||t>b) return 0; return Math.min(a<=0?1:clamp((t-a)/d),clamp((b-t)/d)); }
+function prog(t,a,dur){ return ease(clamp((t-a)/dur)); }
+// pseudo-aleatório estável
+function rnd(i){ const x=Math.sin(i*9301+49297)*233280; return x-Math.floor(x); }
+
+document.getElementById('selo').textContent=C.selo;
+if(C.marca) document.getElementById('marca').textContent=C.marca;
+if(C.limpo) document.body.classList.add('limpo');
+if(C.layout==='avatar') document.body.classList.add('av');
+if(C.layout==='canto') document.body.classList.add('cn');
+const LG=C.layout==='largo'; if(LG){document.documentElement.classList.add('lg'); document.body.classList.add('lg');}
+if(LG&&C.coluna) document.body.classList.add('cd');
+const W=LG?1920:1080, H=LG?1080:1920;
+const IMG={};
+function carregar(src){ if(IMG[src]) return IMG[src].p; const im=new Image(); im.src=src; IMG[src]={im,p:im.decode().then(()=>im)}; return IMG[src].p; }
+const preload=[]; if(C.sat){ if(C.sat.base) preload.push(carregar(C.sat.base)); if(C.sat.fundo) preload.push(carregar(C.sat.fundo.src)); (C.sat.ir?.frames||[]).forEach(f=>preload.push(carregar(f))); }
+(C.imagens||[]).forEach(m=>preload.push(carregar(m.src)));  // imagens extras, cada uma com bbox e janela de tempo
+(C.telas||[]).forEach(m=>preload.push(carregar(m.src)));    // fotos de tela cheia (sem isso o quadro 0 sai preto)
+if(C.cta&&C.cta.img!==false) preload.push(document.querySelector('#ctaimg img').decode().catch(()=>{}));  // banner do CTA
+// ---- partículas de vento (estado sequencial; reconstruído se o tempo voltar)
+let PART=null, tPart=-1;
+function campo(x,y,h){ const V=C.vento; const g=V.grade; const i=(x-g.x0)/g.dx, j=(y-g.y0)/g.dy;
+  const i0=Math.max(0,Math.min(g.nx-2,Math.floor(i))), j0=Math.max(0,Math.min(g.ny-2,Math.floor(j))); const fx=clamp(i-i0), fy=clamp(j-j0);
+  const at=(a,b)=>V.uv[h][b*g.nx+a];
+  const m=(k)=>lerp(lerp(at(i0,j0)[k],at(i0+1,j0)[k],fx),lerp(at(i0,j0+1)[k],at(i0+1,j0+1)[k],fx),fy);
+  return [m(0),m(1)]; }
+function passoVento(t){ const V=C.vento; const dt=1/30;
+  if(!PART||t<tPart){ PART=[]; for(let i=0;i<V.n;i++) PART.push({x:lerp(V.bbox[0],V.bbox[2],rnd(i)),y:lerp(V.bbox[1],V.bbox[3],rnd(i+7777)),vida:rnd(i+333)*V.vida,trilha:[]}); tPart=V.ini; }
+  while(tPart<t){ const h=Math.min(V.uv.length-1,Math.floor(lerp(V.hora0,V.hora1,clamp((tPart-V.ini)/(V.fim-V.ini)))));
+    PART.forEach((p,i)=>{ const [u,v]=campo(p.x,p.y,h); p.x+=u*V.k*dt; p.y+=v*V.k*dt; p.vida-=dt; p.trilha.push([p.x,p.y]); if(p.trilha.length>V.cauda) p.trilha.shift();
+      if(p.vida<=0||p.x<V.bbox[0]||p.x>V.bbox[2]||p.y<V.bbox[1]||p.y>V.bbox[3]){ p.x=lerp(V.bbox[0],V.bbox[2],Math.random()); p.y=lerp(V.bbox[1],V.bbox[3],Math.random()); p.vida=V.vida*(.5+Math.random()*.5); p.trilha=[]; } });
+    tPart+=dt; } }
+const munById={}; G.mun.features.forEach(f=>munById[f.properties.id]=f);
+
+// ---- câmera: interpola keyframes
+function camera(t){
+  const k=C.camera; let i=0; while(i<k.length-1 && t>=k[i+1].t) i++;
+  const a=k[i], b=k[Math.min(i+1,k.length-1)];
+  const p=b.t>a.t? ease(clamp((t-a.t)/(b.t-a.t))):0;
+  return {longitude:lerp(a.lon,b.lon,p),latitude:lerp(a.lat,b.lat,p),zoom:lerp(a.zoom,b.zoom,p),
+          pitch:lerp(a.pitch||0,b.pitch||0,p),bearing:lerp(a.bearing||0,b.bearing||0,p),
+          ...(C.layout==='avatar'||C.layout==='canto'?{padding:{top:0,bottom:C.padding_baixo||820,left:0,right:0}}:{}),
+          ...(LG?{padding:{top:0,bottom:0,left:0,right:C.padding_dir??640}}:{}),
+          ...(C.layout==='cheio'&&C.padding_topo?{padding:{top:C.padding_topo,bottom:0,left:0,right:0}}:{})};
+}
+const mapa = new deck.Deck({parent:document.getElementById('mapa'),width:W,height:H,controller:false,
+  initialViewState:camera(0),useDevicePixels:false,_animate:false,
+  parameters:{clearColor:C.ceu?[0,0,0,0]:[0.02,0.05,0.09,1]}});
+// céu opcional atrás do mapa (câmera muito inclinada mostra o horizonte): C.ceu = gradiente CSS (15/10/2026)
+if(C.ceu) document.getElementById('mapa').style.background=C.ceu;
+
+// C.repetir (motor-sismo): mundo centrado no Pacífico; satélite, países e placas desenhados também em +360°
+// (as longitudes da cena vêm em 0–360 do gerar_cena.py)
+function desloca(fc,dx){ const m=c=>typeof c[0]==='number'?[c[0]+dx,c[1]]:c.map(m);
+  return {type:'FeatureCollection',features:fc.features.map(f=>({...f,geometry:{...f.geometry,coordinates:m(f.geometry.coordinates)}}))}; }
+if(C.repetir){ ['paises','placas'].forEach(k=>{ if(G[k]) G[k]={type:'FeatureCollection',features:[...G[k].features,...desloca(G[k],360).features]}; }); }
+function camadas(t){
+  const L=[];
+  const S=C.sat; const comSat=S&&S.base&&IMG[S.base];
+  // C.vetor = [{ini,fim}] (motor-sismo): troca o satélite por mapa vetorial escuro (zoom regional sem borrar)
+  const V=Math.max(0,...(C.vetor||[]).map(w=>vis(t,w.ini,w.fim,.8)));
+  if(comSat&&C.repetir&&V<1) L.push(new deck.BitmapLayer({id:'satrep',image:IMG[S.base].im,bounds:[S.bbox[0]+360,S.bbox[1],S.bbox[2]+360,S.bbox[3]],tintColor:S.tint||[200,200,200],opacity:1}));
+  if(comSat&&V<1){
+    // fundo opcional (ex.: Blue Marble do mundo) por baixo do satélite: sem ele a borda da imagem aparece com câmera inclinada (13/10/2026)
+    if(S.fundo&&IMG[S.fundo.src]) L.push(new deck.BitmapLayer({id:'satfundo',image:IMG[S.fundo.src].im,bounds:S.fundo.bbox,tintColor:S.fundo.tint||[200,200,200],opacity:1}));
+    L.push(new deck.BitmapLayer({id:'satbase',image:IMG[S.base].im,bounds:S.bbox,tintColor:S.tint||[200,200,200],opacity:1}));
+    if(S.ir){ const o=vis(t,S.ir.ini,S.ir.fim,.6);
+      if(o){ const fr=S.ir.frames; const x=clamp((t-S.ir.ini)/S.ir.dur)*(fr.length-1); const a=Math.floor(x), b=Math.min(fr.length-1,a+1), k=x-a;
+        L.push(new deck.BitmapLayer({id:'irA',image:IMG[fr[a]].im,bounds:S.bbox,opacity:o*(S.ir.alfa||.9)}));
+        if(b!==a) L.push(new deck.BitmapLayer({id:'irB',image:IMG[fr[b]].im,bounds:S.bbox,opacity:o*k*(S.ir.alfa||.9)}));
+        const R=document.getElementById('relogio'); R.textContent=S.ir.rotulo+' · '+S.ir.tempos[Math.round(x)]; R.style.opacity=o; }
+      else document.getElementById('relogio').style.opacity=0; }
+  }
+  if(V>0) L.push(new deck.PolygonLayer({id:'vetmar',data:[[[-180,-85],[540,-85],[540,85],[-180,85]]],getPolygon:d=>d,getFillColor:[6,13,24,Math.round(255*V)],stroked:false,updateTriggers:{getFillColor:t}}));
+  if(V>0){ L.push(new deck.GeoJsonLayer({id:'vetfill',data:G.paises,filled:true,stroked:true,getFillColor:[30,38,50,Math.round(255*V)],
+    getLineColor:[120,140,165,Math.round(230*V)],lineWidthMinPixels:1.6,updateTriggers:{getFillColor:t,getLineColor:t}})); }
+  (C.imagens||[]).forEach((m,i)=>{ const o=vis(t,m.ini,m.fim,m.fade??.8); if(!o) return;
+    L.push(new deck.BitmapLayer({id:'img-'+i,image:IMG[m.src].im,bounds:m.bbox,tintColor:m.tint||[255,255,255],opacity:o*(m.alfa??1)})); });
+  if(!comSat) L.push(new deck.GeoJsonLayer({id:'paises',data:G.paises,filled:true,stroked:true,getFillColor:[22,27,34],getLineColor:[70,80,95],lineWidthMinPixels:1.5}));
+  if(!comSat) L.push(new deck.GeoJsonLayer({id:'ufbase',data:G.uf,filled:true,stroked:false,getFillColor:[30,36,46]}));
+  else L.push(new deck.GeoJsonLayer({id:'paisesl',data:G.paises,filled:false,stroked:true,getLineColor:[255,255,255,90],lineWidthMinPixels:1.2}));
+  // camada de alerta por municipio
+  for(const a of C.alertas||[]){
+    const o=vis(t,a.ini,a.fim,.5); if(!o) continue;
+    const ordem=a.ordem||{};
+    if(!a._dados){const ids=new Set(a.ids); a._dados=G.mun.features.filter(f=>ids.has(f.properties.id));}
+    L.push(new deck.GeoJsonLayer({id:'al-'+a.id,data:a._dados,
+      filled:true,stroked:true,lineWidthMinPixels:.6,getLineColor:[255,255,255,Math.round(60*o)],
+      getFillColor:f=>{const d=ordem[f.properties.id]||0; const k=clamp((t-a.ini-d*a.varredura)/.4);
+        return [...a.cor, Math.round(a.alfa*255*k*o)];},
+      updateTriggers:{getFillColor:t,getLineColor:t}}));
+  }
+  // camada por estado (geo sem municípios): pinta as UFs listadas
+  for(const e of C.estados||[]){
+    const o=vis(t,e.ini,e.fim,.5); if(!o) continue;
+    if(!e._dados){const s=new Set(e.ufs); e._dados=G.uf.features.filter(f=>s.has(f.properties.uf));}
+    const k=clamp((t-e.ini)/.6);
+    L.push(new deck.GeoJsonLayer({id:'es-'+e.id,data:e._dados,filled:true,stroked:false,
+      getFillColor:[...e.cor,Math.round(e.alfa*255*k*o)],updateTriggers:{getFillColor:t}}));
+  }
+  L.push(new deck.GeoJsonLayer({id:'uf',data:G.uf,filled:false,stroked:true,getLineColor:C.uf_cor||[220,228,240,160],lineWidthMinPixels:C.uf_largura||2.5}));
+  // rios com desenho progressivo
+  for(const r of C.rios||[]){
+    const o=vis(t,r.ini,r.fim,.4); if(!o) continue;
+    const p=prog(t,r.ini,r.dur||2.5);
+    if(!r._paths){r._paths=[]; G.rios.features.filter(f=>f.properties.nome===r.nome).forEach(f=>{const cs=f.geometry.type==='LineString'?[f.geometry.coordinates]:f.geometry.coordinates; cs.forEach(c=>r._paths.push(c));});}
+    const q=Math.round(p*40)/40; if(r._q!==q){r._q=q; r._cort=r._paths.map(c=>c.slice(0,Math.max(2,Math.round(c.length*q))));}
+    const cortados=r._cort;
+    L.push(new deck.PathLayer({id:'rio-'+r.nome,data:cortados,getPath:d=>d,getColor:[94,200,255,Math.round(255*o)],
+      getWidth:r.largura||7,widthUnits:'pixels',capRounded:true,jointRounded:true,updateTriggers:{getColor:t}}));
+    L.push(new deck.PathLayer({id:'rioglow-'+r.nome,data:cortados,getPath:d=>d,getColor:[94,200,255,Math.round(70*o)],
+      getWidth:(r.largura||7)*4,widthUnits:'pixels',capRounded:true,updateTriggers:{getColor:t}}));
+  }
+  // colunas 3D
+  for(const c of C.colunas||[]){
+    const o=vis(t,c.ini,c.fim,.5); if(!o) continue;
+    const ordem=c.ordem||{};
+    // brilho opcional no chão de cada coluna (fogo): disco translúcido que cresce junto (15/10/2026)
+    if(c.brilho) L.push(new deck.ScatterplotLayer({id:'colb-'+c.id,data:c.dados,getPosition:d=>d.p,radiusUnits:'meters',
+      getRadius:d=>(c.raio||5500)*c.brilho*Math.sqrt(prog(t,c.ini+(ordem[d.id]||0)*c.varredura,1.2)),
+      getFillColor:d=>[...(d.cor||c.cor),Math.round(70*o)],updateTriggers:{getRadius:t,getFillColor:t}}));
+    L.push(new deck.ColumnLayer({id:'col-'+c.id,data:c.dados,diskResolution:12,radius:c.raio||5500,extruded:true,
+      elevationScale:1,getPosition:d=>d.p,
+      getElevation:d=>{const k=prog(t,c.ini+(ordem[d.id]||0)*c.varredura,1.2);return d.v*c.escala*k;},
+      getFillColor:d=>[...(d.cor||c.cor),Math.round(235*o)],material:{ambient:.55,diffuse:.6,shininess:40},
+      updateTriggers:{getElevation:t,getFillColor:t}}));
+  }
+  // pontos (raios, estações)
+  for(const s of C.pontos||[]){
+    const o=vis(t,s.ini,s.fim,.4); if(!o) continue;
+    const n=Math.round(s.dados.length*prog(t,s.ini,s.dur||3));
+    const vis_=s.dados.slice(0,n);
+    L.push(new deck.ScatterplotLayer({id:'pt-'+s.id,data:vis_,getPosition:d=>d.p,getRadius:d=>d.r||s.raio||3,radiusUnits:'pixels',
+      getFillColor:d=>{const idade=(t-(s.ini+(d.i/s.dados.length)*(s.dur||3)));const f=clamp(1-idade/.6);
+        return [...s.cor.map((c,j)=>Math.round(lerp(c,255,f))),Math.round(255*o)];},
+      stroked:!!s.borda,getLineColor:[255,255,255,Math.round(200*o)],lineWidthMinPixels:s.borda||0,
+      updateTriggers:{getFillColor:t}}));
+  }
+  // ===== motor-sismo =====
+  // limites de placas tectônicas (PB2002, G.placas): traço laranja com brilho, desenhado aos poucos
+  if(C.placas&&G.placas){ const o=Math.max(0,...[].concat(C.placas).map(w=>vis(t,w.ini,w.fim,.6)));
+    if(o){ L.push(new deck.GeoJsonLayer({id:'placasglow',data:G.placas,filled:false,stroked:true,getLineColor:[255,140,26,Math.round(60*o)],lineWidthMinPixels:9,updateTriggers:{getLineColor:t}}));
+      L.push(new deck.GeoJsonLayer({id:'placas',data:G.placas,filled:false,stroked:true,getLineColor:[255,170,60,Math.round(230*o)],lineWidthMinPixels:2.6,updateTriggers:{getLineColor:t}})); } }
+  // contornos reais de intensidade (ShakeMap/USGS): linhas por MMI, da maior para a menor (o tremor se espalha)
+  for(const s of C.shake||[]){ const o=vis(t,s.ini,s.fim,.5); if(!o) continue;
+    const vals=[...new Set(s.linhas.map(l=>l.mmi))].sort((a,b)=>b-a);
+    const dados=s.linhas.filter(l=>{const k=vals.indexOf(l.mmi); return t>=s.ini+k*(s.passo||.35);});
+    L.push(new deck.PathLayer({id:'shk-'+s.id+'g',data:dados,getPath:d=>d.p,getColor:d=>[...d.cor,Math.round(80*o)],getWidth:14,widthUnits:'pixels',capRounded:true,jointRounded:true,updateTriggers:{getColor:t}}));
+    L.push(new deck.PathLayer({id:'shk-'+s.id,data:dados,getPath:d=>d.p,getColor:d=>[...d.cor,Math.round(255*o)],getWidth:4,widthUnits:'pixels',capRounded:true,jointRounded:true,updateTriggers:{getColor:t}})); }
+  // tremores em ordem cronológica: ponto pelo tamanho da magnitude, cor pela profundidade, onda de choque ao surgir
+  if(C.sismos&&!(C.sat&&C.sat.ir)) document.getElementById('relogio').style.opacity=0;
+  for(const s of C.sismos||[]){ const o=vis(t,s.ini,s.fim,.4); if(!o) continue;
+    const quando=d=>s.ini+d.tr*(s.dur||6);
+    const vis_=s.dados.filter(d=>t>=quando(d));
+    const cor=d=>d.prof<70?[255,59,48]:d.prof<300?[255,149,0]:[255,214,10];
+    const raio=d=>(s.base||4)*Math.pow(1.55,d.m-4.5);
+    L.push(new deck.ScatterplotLayer({id:'sis-'+s.id,data:vis_,getPosition:d=>d.p,radiusUnits:'pixels',getRadius:raio,
+      getFillColor:d=>{const f=clamp(1-(t-quando(d))/.5); return [...cor(d).map(c=>Math.round(lerp(c,255,f))),Math.round(210*o)];},
+      stroked:true,getLineColor:[255,255,255,Math.round(170*o)],lineWidthMinPixels:1.2,updateTriggers:{getFillColor:t}}));
+    const novos=vis_.filter(d=>t-quando(d)<1.4);
+    L.push(new deck.ScatterplotLayer({id:'sisonda-'+s.id,data:novos,getPosition:d=>d.p,radiusUnits:'pixels',filled:false,stroked:true,
+      getRadius:d=>raio(d)*(1+5*prog(t,quando(d),1.4)),getLineColor:d=>[...cor(d),Math.round(255*o*clamp(1-(t-quando(d))/1.4))],
+      lineWidthMinPixels:3,updateTriggers:{getRadius:t,getLineColor:t}}));
+    const R=document.getElementById('relogio');
+    if(s.relogio){ const ult=vis_[vis_.length-1]; R.classList.add('sis'); R.textContent=s.relogio+(ult?' · '+ult.h+' · '+vis_.length+' tremores':''); R.style.opacity=o; }
+  }
+  // anéis pulsando no epicentro (repetem enquanto durar a janela)
+  for(const w of C.ondas||[]){ const o=vis(t,w.ini,w.fim,.4); if(!o) continue; const per=w.periodo||1.6, n=3;
+    const an=[...Array(n)].map((_,i)=>{const f=(((t-w.ini)/per)+i/n)%1; return {f};});
+    L.push(new deck.ScatterplotLayer({id:'onda-'+w.id,data:an,getPosition:()=>[w.lon,w.lat],radiusUnits:'pixels',filled:false,stroked:true,
+      getRadius:d=>8+(w.raio||160)*d.f,getLineColor:d=>[...(w.cor||[255,59,48]),Math.round(255*o*(1-d.f))],lineWidthMinPixels:4,updateTriggers:{getRadius:t,getLineColor:t}}));
+    L.push(new deck.ScatterplotLayer({id:'ondac-'+w.id,data:[0],getPosition:()=>[w.lon,w.lat],radiusUnits:'pixels',
+      getRadius:12+3*Math.sin(t*8),getFillColor:[255,255,255,Math.round(255*o)],stroked:true,getLineColor:[...(w.cor||[255,59,48]),Math.round(255*o)],lineWidthMinPixels:6,updateTriggers:{getRadius:t,getFillColor:t}})); }
+  if(C.vento){ const o=vis(t,C.vento.ini,C.vento.fim,.6);
+    if(o){ passoVento(t); L.push(new deck.PathLayer({id:'vento',data:PART.filter(p=>p.trilha.length>1),getPath:p=>p.trilha,
+      getColor:[255,255,255,Math.round(215*o)],getWidth:3.2,widthUnits:'pixels',capRounded:true,updateTriggers:{getPath:t,getColor:t}})); } }
+  return L;
+}
+
+// gráfico de previsão: barras empilhadas por série (ex.: regiões) por dia, sobe com prog; total em cima de cada coluna.
+// g = {rotulos:[..], series:[{nome,cor,v:[..]}], unid:'mm', ini, dur, previsto_a_partir: indice (colunas dali em diante hachuradas), linha:{nome,cor,v:[..],unid}}
+function grafico(g,t,p){
+  const W=620,H=270,L=58,R=10,T=26,B=46,n=g.rotulos.length,k=prog(t,g.ini??p.ini,g.dur||1.4);
+  const tot=g.rotulos.map((_,i)=>g.series.reduce((a,s)=>a+(s.v[i]||0),0)); const mx=Math.max(...tot,1)*1.12;
+  const bw=(W-L-R)/n, y=v=>H-B-(H-B-T)*v/mx; let o=`<svg class="graf" viewBox="0 0 ${W} ${H}">`;
+  for(let q=0;q<=3;q++){const v=mx*q/3; o+=`<line x1="${L}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}" stroke="rgba(255,255,255,.14)"/><text x="${L-6}" y="${y(v)+5}" font-size="15" text-anchor="end" opacity=".7">${Math.round(v).toLocaleString('pt-BR')}</text>`;}
+  g.rotulos.forEach((r,i)=>{
+    const x=L+i*bw+bw*.14, w=bw*.72, prev=g.previsto_a_partir!=null&&i>=g.previsto_a_partir; let base=0;
+    g.series.forEach(s=>{const v=(s.v[i]||0)*k; if(v<=0) return; const y0=y(base+v), h=y(base)-y0;
+      o+=`<rect x="${x}" y="${y0}" width="${w}" height="${h}" fill="${s.cor}" opacity="${prev?.78:1}" ${prev?'stroke="#fff" stroke-opacity=".5" stroke-dasharray="5 4"':''}/>`; base+=v;});
+    // g.marcar = índices com rótulo (série longa: 24 barras não cabem rótulo em todas, 15/10/2026)
+    if(!g.marcar||g.marcar.includes(i)){
+    o+=`<text x="${x+w/2}" y="${y(base)-7}" font-size="19" font-weight="900" text-anchor="middle" opacity="${k}">${Math.round(tot[i]).toLocaleString('pt-BR')}</text>`;}
+    if(!(g.marcar_x||g.marcar)||(g.marcar_x||g.marcar).includes(i)){
+    o+=`<text x="${x+w/2}" y="${H-B+22}" font-size="18" font-weight="800" text-anchor="middle">${r}</text>`;}
+  });
+  if(g.linha){const L2=g.linha, mn=Math.min(...L2.v)-2, M2=Math.max(...L2.v)+2, yy=v=>H-B-(H-B-T)*(v-mn)/(M2-mn);
+    const pts=L2.v.map((v,i)=>[L+i*bw+bw/2,yy(v)]).slice(0,Math.max(1,Math.ceil(k*L2.v.length)));
+    o+=`<polyline points="${pts.map(q=>q.join(',')).join(' ')}" fill="none" stroke="${L2.cor}" stroke-width="4"/>`+pts.map((q,i)=>`<circle cx="${q[0]}" cy="${q[1]}" r="5" fill="${L2.cor}"/><text x="${q[0]}" y="${q[1]-10}" font-size="16" font-weight="800" text-anchor="middle" fill="${L2.cor}" style="fill:${L2.cor}">${Math.round(L2.v[i])}°</text>`).join('');}
+  o+='</svg>'; o+='<div class="leg">'+g.series.map(s=>`<span><i style="background:${s.cor}"></i>${s.nome}</span>`).join('')+(g.linha?`<span><i style="background:${g.linha.cor}"></i>${g.linha.nome}</span>`:'')+'</div>';
+  return o;
+}
+
+// ranking: onde o volume é MAIOR (Nei, 13/10/2026: destacar o maior volume, não média). r={itens:[{nome,v,sub?}], cor, unid, ini, dur}
+function ranking(r,t,p){
+  const k=prog(t,r.ini??p.ini,r.dur||1.2), mx=Math.max(...r.itens.map(i=>i.v),1);
+  return '<div class="rk">'+r.itens.map((i,n)=>`<div class="r ${n==0?'top':''}"><span class="nm">${n==0?'▲ ':''}${i.nome}</span>`+
+    `<span class="bar"><i style="width:${(100*i.v/mx*k).toFixed(1)}%;background:${n==0?(r.cor_top||r.cor):r.cor}"></i></span>`+
+    `<span class="vl" style="color:${n==0?(r.cor_top||r.cor):'#fff'}">${(i.v*k).toLocaleString('pt-BR',{minimumFractionDigits:r.dec||0,maximumFractionDigits:r.dec||0})} ${r.unid||''}</span></div>`).join('')+'</div>';
+}
+
+// ===== motor-sismo: corte subterrâneo (C.corte), sismograma (C.sismograma), tremor de tela (C.tremor) =====
+// corte = {ini,fim,titulo,max_km,crosta_km,marcas:[{nome,prof,cor,x,t,mag}]}: escala real de profundidade (régua à esquerda)
+function corte(t){
+  const D=document.getElementById('corte'), c=C.corte; const o=c?vis(t,c.ini,c.fim,.4):0; D.style.opacity=o; if(!o) return;
+  const W=1080,H=940,S=230,B=900, km=v=>S+(B-S)*v/(c.max_km||160), cr=km(c.crosta_km||35);
+  let s=`<svg viewBox="0 0 ${W} ${H}"><defs>
+   <linearGradient id="ceu" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#071019"/><stop offset="1" stop-color="#1b2a3a"/></linearGradient>
+   <linearGradient id="cro" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a6a48"/><stop offset="1" stop-color="#5e4530"/></linearGradient>
+   <linearGradient id="man" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6b2e1c"/><stop offset="1" stop-color="#3a140c"/></linearGradient>
+   <clipPath id="chao"><rect x="0" y="${S}" width="${W}" height="${H-S}"/></clipPath></defs>
+   <rect width="${W}" height="${S}" fill="url(#ceu)"/><rect y="${S}" width="${W}" height="${cr-S}" fill="url(#cro)"/><rect y="${cr}" width="${W}" height="${H-cr}" fill="url(#man)"/>`;
+  for(let i=0;i<14;i++){const y=S+12+i*((cr-S)/14); s+=`<path d="M0 ${y} Q270 ${y+(rnd(i)*14-7)} 540 ${y} T1080 ${y}" stroke="rgba(0,0,0,.13)" stroke-width="2" fill="none"/>`;}
+  for(let i=0;i<10;i++){const y=cr+20+i*((H-cr)/10); s+=`<path d="M0 ${y} Q270 ${y+(rnd(i+50)*18-9)} 540 ${y} T1080 ${y}" stroke="rgba(255,120,60,.08)" stroke-width="3" fill="none"/>`;}
+  s+=`<text x="${W-30}" y="${S+34}" font-size="22" font-weight="900" text-anchor="end" opacity=".75">CROSTA</text><text x="${W-30}" y="${cr+34}" font-size="22" font-weight="900" text-anchor="end" opacity=".75">MANTO</text>`;
+  // régua de profundidade
+  const passo=c.passo_km||40; for(let v=0;v<=(c.max_km||160);v+=passo){const y=km(v); s+=`<line x1="20" x2="54" y1="${y}" y2="${y}" stroke="#fff" stroke-opacity=".8" stroke-width="3"/><text x="62" y="${y+8}" font-size="24" font-weight="800">${v} km</text>`;}
+  s+=`<line x1="37" x2="37" y1="${S}" y2="${km(c.max_km||160)}" stroke="#fff" stroke-opacity=".5" stroke-width="3"/>`;
+  // ondas que sobem do hipocentro (clip no chão) e prédios que tremem quando a onda chega
+  let abalo=0; const ms=(c.marcas||[]);
+  ms.forEach((m,i)=>{ const x=m.x, a=m.t; if(t<a) return; const desce=prog(t,a,1.4), yh=lerp(S,km(m.prof),desce), cor=m.cor||'#ff3b30';
+    s+=`<g clip-path="url(#chao)">`;
+    if(desce>=1) for(let k=0;k<4;k++){ const f=(((t-a-1.4)/1.8)+k/4)%1, r=20+f*(km(m.prof)-S+260); s+=`<circle cx="${x}" cy="${km(m.prof)}" r="${r}" fill="none" stroke="${cor}" stroke-width="${5*(1-f)+1}" opacity="${(1-f)*.9}"/>`;
+      const chega=r>=km(m.prof)-S; if(chega) abalo=Math.max(abalo,(1-f)*(m.forca||1)); }
+    s+=`</g><line x1="${x}" x2="${x}" y1="${S}" y2="${yh}" stroke="#fff" stroke-width="4" stroke-dasharray="12 10"/>`;
+    s+=`<circle cx="${x}" cy="${yh}" r="${16+(desce>=1?5*Math.sin((t-a)*7):0)}" fill="${cor}" stroke="#fff" stroke-width="4"/>`;
+    s+=`<text x="${x+30}" y="${yh+10}" font-size="30" font-weight="900">${Math.round(m.prof*desce)} km</text>`;
+    if(desce>=1) s+=`<text x="${x+30}" y="${yh+44}" font-size="22" font-weight="800" fill="#ffd0c8" style="fill:#ffd0c8">HIPOCENTRO</text>`;
+    s+=`<polygon points="${x},${S-26} ${x+12},${S-4} ${x-12},${S-4}" fill="${cor}" stroke="#fff" stroke-width="3"/>`;
+    s+=`<rect x="${x-140}" y="${S-118}" width="280" height="76" rx="14" fill="rgba(11,15,20,.88)" stroke="${cor}" stroke-width="3"/><text x="${x}" y="${S-84}" font-size="28" font-weight="900" text-anchor="middle">${m.nome}</text><text x="${x}" y="${S-54}" font-size="22" font-weight="800" text-anchor="middle" fill="${cor}" style="fill:${cor}">EPICENTRO · M ${m.mag}</text>`;
+  });
+  // prédios na superfície
+  const pr=c.predios||[[130,70,90],[210,54,140],[278,64,70],[860,60,120],[934,48,80],[994,56,150]];
+  pr.forEach((p,i)=>{ const dx=abalo*7*Math.sin(t*41+i*1.7), rot=abalo*2.2*Math.sin(t*37+i); s+=`<g transform="translate(${p[0]+dx},${S}) rotate(${rot})"><rect x="0" y="${-p[2]}" width="${p[1]}" height="${p[2]}" fill="#4d5c6e" stroke="#0b0f14" stroke-width="2"/>`+[...Array(Math.floor(p[2]/26))].map((_,k)=>`<rect x="10" y="${-p[2]+10+k*26}" width="${p[1]-20}" height="10" fill="#ffd56a" opacity=".55"/>`).join('')+`</g>`; });
+  if(c.titulo) s+=`<rect x="190" y="18" width="700" height="62" rx="14" fill="rgba(11,15,20,.85)"/><text x="540" y="61" font-size="32" font-weight="900" text-anchor="middle">${c.titulo}</text>`;
+  if(c.escala!==false) s+=`<text x="${W-30}" y="${H-18}" font-size="20" font-weight="700" text-anchor="end" opacity=".7">profundidade em escala · largura fora de escala</text>`;
+  D.innerHTML=s+'</svg>';
+}
+// sismograma = {ini,fim,top?,px_s?,picos:[{t,amp,dur}]}: traço verde rolando da direita para a esquerda
+function sismograma(t){
+  const D=document.getElementById('sismo'), g=C.sismograma; const o=g?vis(t,g.ini,g.fim,.3):0; D.style.opacity=o; if(!o) return;
+  if(g.top!=null) D.style.top=g.top+'px';
+  const W=1080,H=130,pxs=g.px_s||260, mid=H/2; let pts=[];
+  for(let x=0;x<=W;x+=3){ const tt=t-(W-x)/pxs; let v=(Math.sin(tt*53)+Math.sin(tt*91+1.3))*1.6;
+    for(const p of g.picos||[]){ const d=tt-p.t; if(d>=0) v+=p.amp*Math.exp(-d/(p.dur||.9))*Math.sin(d*38)*(.6+.4*Math.sin(d*7)); }
+    pts.push(`${x},${(mid-clamp(v,-mid+4,mid-4)).toFixed(1)}`); }
+  D.innerHTML=`<svg viewBox="0 0 ${W} ${H}"><rect width="${W}" height="${H}" fill="rgba(5,8,12,.55)"/><line x1="0" x2="${W}" y1="${mid}" y2="${mid}" stroke="#39ff88" stroke-opacity=".18"/><polyline points="${pts.join(' ')}" fill="none" stroke="#39ff88" stroke-width="9" stroke-opacity=".18"/><polyline points="${pts.join(' ')}" fill="none" stroke="#7dffb0" stroke-width="3"/></svg>`;
+}
+// tremor = [{ini,dur,amp}]: sacode mapa, fotos e corte (decai)
+function tremor(t){
+  let a=0; for(const r of C.tremor||[]){ const d=t-r.ini; if(d>=0&&d<=r.dur) a=Math.max(a,r.amp*Math.pow(1-d/r.dur,1.6)); }
+  const dx=a*Math.sin(t*61)*(.7+.3*Math.sin(t*13)), dy=a*.7*Math.sin(t*47+1);
+  const tr=a?`translate(${dx.toFixed(1)}px,${dy.toFixed(1)}px) scale(1.03)`:'';
+  ['mapa','telas','corte'].forEach(id=>document.getElementById(id).style.transform=tr);
+}
+function html(t){
+  corte(t); sismograma(t); tremor(t);
+  const H=document.getElementById('hero'); const h=(C.hero||[]).find(x=>t>=x.ini&&t<=x.fim);
+  if(h){H.innerHTML=h.html;H.style.opacity=h.ini<=0?clamp((h.fim-t)/.3):vis(t,h.ini,h.fim,.3);} else H.style.opacity=0;
+  // painel com contador
+  const P=document.getElementById('painel'); const p=(C.paineis||[]).find(x=>t>=x.ini&&t<=x.fim);
+  if(p){
+    let corpo='';
+    if(p.contador){const c=p.contador; const k=prog(t,c.ini??p.ini,c.dur||2); const v=lerp(c.de,c.ate,k);
+      const s=v.toLocaleString('pt-BR',{minimumFractionDigits:c.dec||0,maximumFractionDigits:c.dec||0});
+      corpo=`<div class="n" style="color:${c.cor||'#fff'}">${s}</div><div class="u">${c.unid||''}</div>`;}
+    if(p.grafico) corpo+=grafico(p.grafico,t,p);
+    if(p.ranking) corpo+=ranking(p.ranking,t,p);
+    if(p.itens) corpo+='<div class="itens">'+p.itens.map(i=>`<div class="${t>=i.t?'on':''}">${i.txt}</div>`).join('')+'</div>';
+    P.innerHTML=`<div class="k">${p.k}</div>${corpo}${p.l?`<div class="l">${p.l}</div>`:''}`;
+    P.classList.toggle('g',!!(p.grafico||p.ranking)); P.style.opacity=vis(t,p.ini,p.fim,.3); P.style.borderColor=p.borda||'rgba(255,255,255,.12)';
+  } else P.style.opacity=0;
+  const CT=document.getElementById('cta'); const c=C.cta;
+  const CI=document.getElementById('ctaimg'); const ciOk=c&&c.img!==false&&CI.firstChild.naturalWidth>0;
+  if(c){CT.innerHTML=`<div class="a">${c.a}</div><div class="b">${c.b}</div>`; const o=vis(t,c.ini,c.fim,.3);
+    CT.style.opacity=ciOk?0:o; CI.style.opacity=ciOk?o:0;
+    if(ciOk) CI.firstChild.style.transform=`scale(${1+.05*clamp((t-c.ini)/Math.max(.1,c.fim-c.ini))})`;} else CI.style.opacity=0;
+  const CL=document.getElementById('club'); const cl=C.club;
+  if(cl){CL.innerHTML=`<div class="ic">▶</div><div class="tx">${cl.a}<small>${cl.b}</small></div>`;CL.style.opacity=vis(t,cl.ini,cl.fim,.3);}
+  // telas: foto cheia com zoom lento; selo pequeno (ex.: "ilustração"). Os <img> são criados uma vez (sem piscar)
+  const TL=document.getElementById('telas');
+  if(!TL.childElementCount) (C.telas||[]).forEach(m=>{ const d=document.createElement('div'); d.className='tl'; const im=IMG[m.src].im; d.appendChild(im.parentNode?im.cloneNode():im);
+    if(m.selo){const s=document.createElement('div'); s.className='sl'; s.textContent=m.selo; d.appendChild(s);} TL.appendChild(d); });
+  (C.telas||[]).forEach((m,i)=>{ const d=TL.children[i], o=vis(t,m.ini,m.fim,m.fade??.3); d.style.opacity=o; if(!o) return;
+    d.firstChild.style.transform=`scale(${1+(m.zoom??.06)*clamp((t-m.ini)/Math.max(.1,m.fim-m.ini))})`; });
+  const F=document.getElementById('fonte'); const f=(C.fontes||[]).find(x=>t>=x.ini&&t<=x.fim);
+  if(f){F.innerHTML=f.html;F.style.opacity=vis(t,f.ini,f.fim,.3);} else F.style.opacity=0;
+  // legenda: bloco de palavras ativo
+  const B=(C.legenda||[]).find(b=>t>=b.ini&&t<b.fim); const Lg=document.getElementById('leg');
+  Lg.innerHTML=B? B.palavras.map(w=>`<span style="color:${t>=w.t?(w.cor||'#fff'):'rgba(255,255,255,.35)'}">${w.w}</span>`).join(''):'';
+}
+
+function pinos(t,vp){
+  const box=document.getElementById('pinos'); let s='';
+  for(const p of C.pinos||[]){
+    const o=vis(t,p.ini,p.fim,.3); if(!o) continue;
+    const [x,y]=vp.project([p.lon,p.lat]); const k=prog(t,p.ini,.5);
+    s+=`<div class="pino" style="left:${x}px;top:${y}px;opacity:${o};--h:${(p.h||90)*k}px"><div class="cx">${p.nome}<small>${p.sub||''}</small></div><div class="haste"></div><div class="pt"></div></div>`;
+  }
+  box.innerHTML=s;
+}
+
+let aguardando=null, tAtual=0;
+mapa.setProps({onAfterRender:()=>{ if(!aguardando) return; const r=aguardando; aguardando=null;
+  const vp=mapa.getViewports()[0]; if(vp) pinos(tAtual,vp); html(tAtual); requestAnimationFrame(()=>r(true)); }});
+window.render = t => new Promise(res=>{
+  tAtual=t; aguardando=res;
+  mapa.setProps({viewState:camera(t),layers:camadas(t)});
+  mapa.redraw(true);
+});
+window.pronto = new Promise(r=>{ const iv=setInterval(()=>{ if(mapa.isInitialized){clearInterval(iv); Promise.all([document.fonts.ready,...preload]).then(()=>r(true));} },50); });
+</script></body></html>

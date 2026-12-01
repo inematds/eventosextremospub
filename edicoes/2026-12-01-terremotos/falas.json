@@ -1,0 +1,62 @@
+[
+  {
+    "id": "f1",
+    "fala": "Primeiro de dezembro de dois mil e vinte e seis. Terremoto grande: magnitude sete vírgula quatro no Alasca, com alerta de tsunami. Dez horas depois, seis vírgula oito no México.",
+    "legenda": "01/12/2026. Terremoto grande: magnitude 7,4 no Alasca, com alerta de tsunami. Dez horas depois, 6,8 no México."
+  },
+  {
+    "id": "f2",
+    "fala": "Nas últimas vinte e quatro horas, o serviço geológico dos Estados Unidos registrou duzentos e oitenta e nove tremores. Vinte e dois passaram de magnitude quatro e meio, e quase todos onde as placas tectônicas se encontram.",
+    "legenda": "Nas últimas 24 horas, o serviço geológico dos Estados Unidos registrou 289 tremores. 22 passaram de magnitude 4,5, e quase todos onde as placas tectônicas se encontram."
+  },
+  {
+    "id": "f3",
+    "fala": "Na madrugada de segunda, pelo horário de Brasília, o terremoto de sete vírgula quatro atingiu as Ilhas Aleutas, no Alasca, a só dez quilômetros de profundidade. O alerta de tsunami foi emitido e depois cancelado.",
+    "legenda": "Na madrugada de segunda, pelo horário de Brasília, o terremoto de 7,4 atingiu as Ilhas Aleutas, no Alasca, a só 10 quilômetros de profundidade. O alerta de tsunami foi emitido e depois cancelado."
+  },
+  {
+    "id": "f4",
+    "fala": "Cinco minutos depois, veio uma réplica de magnitude seis. E a terra não parou: nas últimas vinte e quatro horas, foram oitenta tremores na mesma região.",
+    "legenda": "Cinco minutos depois, veio uma réplica de magnitude 6. E a terra não parou: nas últimas 24 horas, foram 80 tremores na mesma região."
+  },
+  {
+    "id": "f5",
+    "fala": "Às dez e trinta e seis, o México tremeu. Magnitude seis vírgula oito em Chiapas, a cento e trinta e oito quilômetros de profundidade.",
+    "legenda": "Às 10h36, o México tremeu. Magnitude 6,8 em Chiapas, a 138 quilômetros de profundidade."
+  },
+  {
+    "id": "f6",
+    "fala": "Veja a diferença: no Alasca, o tremor começou a dez quilômetros da superfície. No México, quase quatorze vezes mais fundo, e mesmo assim sacudiu as cidades.",
+    "legenda": "Veja a diferença: no Alasca, o tremor começou a 10 quilômetros da superfície. No México, quase 14 vezes mais fundo, e mesmo assim sacudiu as cidades."
+  },
+  {
+    "id": "f7",
+    "fala": "A Proteção Civil de Chiapas contou mais de quarenta imóveis danificados, entre escolas, hospitais, casas e igrejas. A catedral de Tuxtla Gutiérrez e a rodovia federal duzentos também tiveram danos.",
+    "legenda": "A Proteção Civil de Chiapas contou mais de 40 imóveis danificados, entre escolas, hospitais, casas e igrejas. A catedral de Tuxtla Gutiérrez e a rodovia federal 200 também tiveram danos."
+  },
+  {
+    "id": "f8",
+    "fala": "Pela estimativa do USGS, dois vírgula quatro milhões de pessoas ficaram na área de tremor leve a moderado.",
+    "legenda": "Pela estimativa do USGS, 2,4 milhões de pessoas ficaram na área de tremor leve a moderado."
+  },
+  {
+    "id": "f9",
+    "fala": "E a semana já vinha tremendo: seis vírgula sete em Kamchatka, na Rússia, no sábado. No mesmo dia, cinco em Los Angeles, e mais de vinte e nove mil pessoas avisaram o USGS que sentiram.",
+    "legenda": "E a semana já vinha tremendo: 6,7 em Kamchatka, na Rússia, no sábado. No mesmo dia, 5,0 em Los Angeles, e mais de 29 mil pessoas avisaram o USGS que sentiram."
+  },
+  {
+    "id": "f10",
+    "fala": "Em sete dias, foram cento e três terremotos acima de quatro e meio, e cinco deles passaram de magnitude seis no mundo.",
+    "legenda": "Em 7 dias, foram 103 terremotos acima de 4,5, e cinco deles passaram de magnitude 6 no mundo."
+  },
+  {
+    "id": "f11",
+    "fala": "De que região e de que cidade você é? Comenta aqui.",
+    "legenda": "De que região e de que cidade você é? Comenta aqui."
+  },
+  {
+    "id": "f12",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]

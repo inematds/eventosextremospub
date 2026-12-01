@@ -79,6 +79,7 @@ A voz usa o motor do [cardshorts](https://github.com/inematds/cardshorts) (Chatt
 
 | Data | Edição | O que mostra |
 |---|---|---|
+| 01/12/2026 | `edicoes/2026-12-01-terremotos` (piloto Terremoto grande, `motor-sismo/`, `GEO=geo-mundo.js`; só bot v3) | USGS: 289 tremores em 24 h, M7,4 nas Aleutas com alerta de tsunami, 80 réplicas, M6,8 em Chiapas a 138 km, corte com profundidade real, ShakeMap, 2,4 milhões em tremor leve a moderado (PAGER), ranking da semana |
 | 09/10/2026 | `edicoes/2026-10-09-alerta-sul` (com e sem avatar; YouTube lives10) | 529 cidades em vermelho (INMET), rajada de 109 km/h, 113 mm em São Borja, mapa do fim de semana, até 204 mm em 7 dias (Open-Meteo) |
 | 09/10/2026 | `edicoes/2026-10-09-alerta-norte-nordeste` (voz dinâmica; `GEO=geo-nne.js`) | 1.210 cidades em alerta de ar seco (474 em laranja, até 12%), até 41,7 °C no PI (Open-Meteo), 1.731 focos num dia (INPE), Rio Negro −5,21 m, tempestade em AC/RO/AM, pico até dezembro (El Niño), gatilho de comentário |
 | 09/10/2026 | `edicoes/2026-10-09-el-nino` (explicativo para leigos; `GEO=geo-br.js`, só estados; mar quente da NASA) | El Niño "não é piada": 83% de chance de ser o mais forte desde 1950 (NOAA), mar perto do Peru +5,3 °C, seca no Norte/Nordeste e chuva no Sul (Painel El Niño nº 4), pico até dezembro, o que fazer (CEP por mensagem para 40199) | NOAA/CPC, NASA GIBS (GHRSST MUR), Painel El Niño (INMET, INPE, ANA, Cemaden, SGB, Sedec, Censipam) |

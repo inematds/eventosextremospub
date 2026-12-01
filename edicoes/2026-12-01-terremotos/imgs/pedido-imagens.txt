@@ -1,0 +1,12 @@
+Use a ferramenta integrada image_gen do Codex pela assinatura para criar oito JPEGs individuais dentro desta pasta, com os nomes exatos abaixo. Formato VERTICAL 2:3 (1024x1536 ou maior), uma imagem por arquivo (se usar pranchas, recorte com Pillow e mantenha cada foto vertical com pelo menos 900x1350 px). Nenhuma chave, API de modelo separada, gerador alternativo, git ou publicação. Ilustração editorial FOTORREALISTA, impactante e crível, luz neutra (sem amarelado), sem letras, números, logotipos, placas legíveis, pessoas identificáveis ou ferimentos. Assunto concentrado no centro (o topo e o terço de baixo do vídeo recebem textos por cima).
+
+- capa.jpg: rachadura enorme e profunda rasgando o asfalto de uma estrada costeira, em primeiro plano e no eixo central, mar cinza agitado com ondas altas ao fundo, céu de crepúsculo pesado. Sensação de terremoto grande. Sem pessoas.
+- alasca.jpg: ilhas vulcânicas remotas das Aleutas, no Alasca, encostas verdes e nevadas, mar gelado e revolto com ondas quebrando nos rochedos, nuvens baixas, luz fria do fim de tarde.
+- sirene.jpg: torre de sirene de alerta de tsunami num vilarejo costeiro do Alasca, casas de madeira simples, mar escuro e agitado ao fundo, crepúsculo azul. Sem texto legível.
+- sismografo.jpg: close de um sismógrafo de tambor registrando picos enormes de um terremoto, agulha riscando o papel, traços fortes e densos, luz de laboratório neutra.
+- chiapas.jpg: fachada de uma catedral colonial no sul do México com rachaduras visíveis na torre e na fachada, pedaços de reboco caídos na escadaria, isolamento com fita, sem pessoas, luz do dia neutra.
+- estrada.jpg: rodovia de montanha em Chiapas, México, com rachadura atravessando a pista e pedras caídas da encosta sobre o asfalto, vegetação tropical, luz do dia.
+- kamchatka.jpg: costa de Kamchatka, na Rússia, com vulcões nevados enormes atrás de uma cidade portuária com prédios baixos, mar frio, céu limpo de inverno.
+- losangeles.jpg: interior de uma sala de estar numa casa de praia da Califórnia logo após um tremor: quadros tortos na parede, livros e objetos caídos da estante no chão, luminária pendente balançando, luz do entardecer pela janela. Sem pessoas.
+
+Valide os oito JPEGs e suas dimensões (verticais). Se a ferramenta gravar em caminho padrão fora desta pasta, copie apenas as saídas usadas. Trabalhe só nesta pasta.
