@@ -4,10 +4,6 @@ Cada linha é um assunto em andamento: leia o snapshot do assunto que for contin
 
 <!-- handoff-indice:inicio -->
 - `painel-semanal` · handoffs/history/2026-11-29T073935Z-painel-semanal.md · 29/11 04:39
-- `filme-blender-claude` · handoffs/history/2026-11-28T194425Z-filme-blender-claude.md · 28/11 16:44
-- `placar-ia-2027` · handoffs/history/2026-11-28T085955Z-placar-ia-2027.md · 28/11 05:59
-- `rede-inema-parceiros` · handoffs/history/2026-11-28T082425Z-rede-inema-parceiros.md · 28/11 05:24
-- `rtex-google-agentes` · handoffs/history/2026-11-28T074022Z-rtex-google-agentes.md · 28/11 04:40
 <!-- handoff-indice:fim -->
 
 ## Parados (sem handoff há mais de 3 dias)
@@ -15,6 +11,10 @@ Cada linha é um assunto em andamento: leia o snapshot do assunto que for contin
 Fora dos abertos: o /prime não lista. Gravar um handoff com o mesmo slug volta o assunto para os abertos; `--fechado` tira daqui. Snapshots continuam em handoffs/history/.
 
 <!-- handoff-parados:inicio -->
+- `filme-blender-claude` · handoffs/history/2026-11-28T194425Z-filme-blender-claude.md · 28/11 16:44
+- `placar-ia-2027` · handoffs/history/2026-11-28T085955Z-placar-ia-2027.md · 28/11 05:59
+- `rede-inema-parceiros` · handoffs/history/2026-11-28T082425Z-rede-inema-parceiros.md · 28/11 05:24
+- `rtex-google-agentes` · handoffs/history/2026-11-28T074022Z-rtex-google-agentes.md · 28/11 04:40
 - `mundo-2026-11-13` · handoffs/history/2026-11-13T220445Z-mundo-2026-11-13.md · 13/11 19:04
 - `mundo-2026-11-12` · handoffs/history/2026-11-12T221318Z-mundo-2026-11-12.md · 12/11 19:13
 - `mundo-2026-11-11` · handoffs/history/2026-11-11T221457Z-mundo-2026-11-11.md · 11/11 19:14
