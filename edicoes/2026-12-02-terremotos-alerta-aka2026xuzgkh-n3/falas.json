@@ -1,0 +1,27 @@
+[
+  {
+    "id": "f1",
+    "fala": "Um terremoto de magnitude cinco vírgula três foi registrado perto de Nanwalek, no Alasca.",
+    "legenda": "Um terremoto de magnitude 5,3 foi registrado perto de Nanwalek, no Alasca."
+  },
+  {
+    "id": "f2",
+    "fala": "O tremor começou a sessenta e três vírgula cinco quilômetros de profundidade, segundo o serviço geológico dos Estados Unidos.",
+    "legenda": "O tremor começou a 63,5 quilômetros de profundidade, segundo o Serviço Geológico dos Estados Unidos."
+  },
+  {
+    "id": "f3",
+    "fala": "O centro de alerta dos Estados Unidos informou que esse terremoto não oferece perigo de tsunami.",
+    "legenda": "O centro de alerta dos Estados Unidos informou que esse terremoto não oferece perigo de tsunami."
+  },
+  {
+    "id": "f4",
+    "fala": "De que região e de que cidade você é?",
+    "legenda": "De que região e de que cidade você é?"
+  },
+  {
+    "id": "f5",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]

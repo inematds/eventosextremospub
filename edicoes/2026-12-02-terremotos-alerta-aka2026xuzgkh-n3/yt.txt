@@ -1,0 +1,11 @@
+Terremoto grande: magnitude 5,3 no Alasca | 02/12/2026
+
+O USGS registrou um terremoto de magnitude 5,3 a 29 km a oeste-sudoeste de Nanwalek, no Alasca, com profundidade de 63,5 km. O tremor ocorreu em 02/12/2026 às 02h57 UTC (01/12 às 23h57 de Brasília e às 17h57 no Alasca). Os dados do evento são preliminares.
+Em boletim informativo emitido em 02/12 às 00h01 de Brasília (03h01 UTC), o Centro Nacional de Alerta de Tsunamis dos Estados Unidos informou que esse terremoto não oferece perigo de tsunami.
+O mapa de intensidade mostra a estimativa do ShakeMap do USGS.
+
+USGS — https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xuzgkh
+USGS ShakeMap — https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xuzgkh/shakemap/intensity
+NOAA/NTWC — https://www.tsunami.gov/events/PAAQ/2026/12/02/tpedjq/1/WEAK53/WEAK53.txt
+
+Aprenda inteligência artificial de graça em https://inema.club/
