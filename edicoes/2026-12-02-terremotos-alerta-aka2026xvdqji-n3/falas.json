@@ -1,0 +1,27 @@
+[
+  {
+    "id": "f1",
+    "fala": "Um terremoto de magnitude quatro vírgula oito atingiu o Alasca, perto de Point MacKenzie.",
+    "legenda": "Um terremoto de magnitude 4,8 atingiu o Alasca, perto de Point MacKenzie."
+  },
+  {
+    "id": "f2",
+    "fala": "O tremor começou a trinta e oito vírgula um quilômetros de profundidade. O mapa mostra onde o solo mais tremeu.",
+    "legenda": "O tremor começou a 38,1 quilômetros de profundidade. O mapa mostra onde o solo mais tremeu."
+  },
+  {
+    "id": "f3",
+    "fala": "O centro americano de alertas publicou um boletim informativo: sem perigo de tsunami para esse terremoto.",
+    "legenda": "O centro americano de alertas publicou um boletim informativo: sem perigo de tsunami para esse terremoto."
+  },
+  {
+    "id": "f4",
+    "fala": "De que região e de que cidade você é?",
+    "legenda": "De que região e de que cidade você é?"
+  },
+  {
+    "id": "f5",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]
