@@ -1,0 +1,47 @@
+[
+  {
+    "id": "f1",
+    "fala": "Pancadas fortes atingiram três municípios do oeste gaúcho hoje. É o Impacto Sul desta terça, primeiro de dezembro.",
+    "legenda": "Pancadas fortes atingiram 3 municípios do oeste gaúcho hoje. É o Impacto Sul desta terça, 1º de dezembro."
+  },
+  {
+    "id": "f2",
+    "fala": "A chuva bateu forte nesta tarde em São Borja, Uruguaiana e Boçoroca. Se você mora na fronteira, atenção ao avanço dessas nuvens.",
+    "legenda": "A chuva bateu forte nesta tarde em São Borja, Uruguaiana e Boçoroca. Se você mora na fronteira, atenção ao avanço dessas nuvens."
+  },
+  {
+    "id": "f3",
+    "fala": "Essas áreas de tempestade vieram da Argentina. Do outro lado da fronteira, já caiu granizo entre a noite e a madrugada.",
+    "legenda": "Essas áreas de tempestade vieram da Argentina. Do outro lado da fronteira, já caiu granizo entre a noite e a madrugada."
+  },
+  {
+    "id": "f4",
+    "fala": "Nesta noite, a chuva deve se espalhar pelo Rio Grande do Sul. Na madrugada, o aviso laranja segue até as oito da manhã em quatrocentos e um municípios gaúchos.",
+    "legenda": "Nesta noite, a chuva deve se espalhar pelo Rio Grande do Sul. Na madrugada, o aviso laranja segue até as 8 da manhã em 401 municípios gaúchos."
+  },
+  {
+    "id": "f5",
+    "fala": "Em Santa Catarina, a chuva avança na virada para quarta. Na área do aviso amarelo, que inclui Chapecó, podem cair até cinquenta milímetros no dia.",
+    "legenda": "Em Santa Catarina, a chuva avança na virada para quarta. Na área do aviso amarelo, que inclui Chapecó, podem cair até 50 mm no dia."
+  },
+  {
+    "id": "f6",
+    "fala": "No Paraná, atenção em Cascavel. Na área do aviso laranja, a chuva pode chegar a sessenta milímetros em uma hora nesta quarta.",
+    "legenda": "No Paraná, atenção em Cascavel. Na área do aviso laranja, a chuva pode chegar a 60 mm em 1 hora nesta quarta."
+  },
+  {
+    "id": "f7",
+    "fala": "No Sul, o tempo deve seguir instável pelo menos até a tarde de quarta. Na quinta, a temperatura deve cair um pouco.",
+    "legenda": "No Sul, o tempo deve seguir instável pelo menos até a tarde de quarta. Na quinta, a temperatura deve cair um pouco."
+  },
+  {
+    "id": "f8",
+    "fala": "De que cidade do Sul você está assistindo? E como está o tempo aí agora? Comenta aqui.",
+    "legenda": "De que cidade do Sul você está assistindo? E como está o tempo aí agora? Comenta aqui."
+  },
+  {
+    "id": "f9",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]
