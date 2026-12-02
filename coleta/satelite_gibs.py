@@ -41,21 +41,22 @@ for p in (bruto, web):
     p.mkdir(parents=True, exist_ok=True)
 
 
-def e_jpeg(f):
-    return f.exists() and f.read_bytes()[:3] == b"\xff\xd8\xff"
+def jpeg_ok(dados, minimo):
+    # quadro preto do GIBS (hora sem dado) é JPEG válido de ~25 KB; o normal passa de 500 KB (02/12/2026)
+    return dados[:3] == b"\xff\xd8\xff" and len(dados) >= minimo
 
 
-def baixa(camada, quando, dst, opcional=False):
+def baixa(camada, quando, dst, opcional=False, minimo=0):
     # o GIBS às vezes demora num quadro (timeout 19/10/2026) e às vezes devolve
     # erro 500 em XML com status 200 (02/12/2026): só aceita JPEG de verdade
     for tentativa in range(4):
-        if e_jpeg(dst):
+        if dst.exists() and jpeg_ok(dst.read_bytes(), minimo):
             return dst
         try:
             dados = urllib.request.urlopen(url(camada, quando), timeout=180).read()
-            if dados[:3] == b"\xff\xd8\xff":
+            if jpeg_ok(dados, minimo):
                 dst.write_bytes(dados); return dst
-            print(f"GIBS devolveu erro em {camada} {quando} (tentativa {tentativa + 1})", flush=True)
+            print(f"GIBS devolveu erro ou quadro preto em {camada} {quando} (tentativa {tentativa + 1})", flush=True)
         except (TimeoutError, OSError):
             if tentativa == 3 and not opcional:
                 raise
@@ -75,7 +76,7 @@ tempos = []; t = datetime.fromisoformat(a.de)
 while t <= datetime.fromisoformat(a.ate):
     tempos.append(t.strftime("%Y-%m-%dT%H:%M:00Z")); t += timedelta(minutes=a.passo)
 with cf.ThreadPoolExecutor(6) as ex:
-    arqs = list(ex.map(lambda q: baixa("GOES-East_ABI_Band13_Clean_Infrared", q, bruto / f"{q}.jpg", opcional=True), tempos))
+    arqs = list(ex.map(lambda q: baixa("GOES-East_ABI_Band13_Clean_Infrared", q, bruto / f"{q}.jpg", opcional=True, minimo=100_000), tempos))
 tempos, arqs = [q for q, f in zip(tempos, arqs) if f], [f for f in arqs if f]
 if not arqs:
     raise SystemExit("GIBS sem nenhum quadro IR válido")
