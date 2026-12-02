@@ -1,0 +1,12 @@
+Terremoto grande: 2 abalos no sul do Alasca | 02/12/2026
+Dois terremotos em pouco mais de 2 horas no sul do Alasca. Em 01/12 às 23h57, magnitude 5,2 perto de Nanwalek (900 relatos ao USGS). Em 02/12 às 02h09, magnitude 4,8 perto de Point MacKenzie, na região de Anchorage (2.671 relatos). O ShakeMap do segundo abalo estimou intensidade máxima IV na escala Mercalli modificada.
+Em 02/12 às 03h02, Vanuatu registrou magnitude 5,3 a 243 km de profundidade, a maior magnitude das 24 horas. O USGS catalogou 255 tremores no recorte diário, dos quais 18 com magnitude 4,5 ou mais.
+Na semana, quatro terremotos chegaram a magnitude 6 ou mais. Kamchatka, 6,7 em 28/11. Aleutas, 7,4 e 6,0 em 30/11. Chiapas, 6,8 em 30/11. Horários de Brasília.
+Fontes oficiais, consultadas em 02/12/2026
+USGS, 24 h: https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson
+USGS, 7 dias: https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_week.geojson
+USGS, Nanwalek: https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xuzgkh
+USGS, Point MacKenzie: https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xvdqji
+USGS, Vanuatu: https://earthquake.usgs.gov/earthquakes/eventpage/us6000uezw
+NOAA/NTWC, boletins informativos dos abalos no sul do Alasca: https://www.tsunami.gov/events/PAAQ/2026/12/02/tpedjq/1/WEAK53/WEAK53.txt e https://www.tsunami.gov/events/PAAQ/2026/12/02/tpejnf/1/WEAK53/WEAK53.txt
+Aprenda de graça sobre inteligência artificial em https://inema.club

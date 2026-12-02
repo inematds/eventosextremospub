@@ -1,0 +1,52 @@
+[
+  {
+    "id": "f1",
+    "fala": "Dois tremores atingiram o sul do Alasca em pouco mais de duas horas. O mais sentido ficou perto de Anchorage.",
+    "legenda": "2 tremores atingiram o sul do Alasca em pouco mais de 2 horas. O mais sentido ficou perto de Anchorage."
+  },
+  {
+    "id": "f2",
+    "fala": "O primeiro, de magnitude cinco vírgula dois, foi perto de Nanwalek, na noite de primeiro de dezembro pelo horário de Brasília. O Serviço Geológico dos Estados Unidos recebeu novecentos relatos.",
+    "legenda": "O primeiro, de magnitude 5,2, foi perto de Nanwalek, na noite de 01/12 pelo horário de Brasília. O Serviço Geológico dos Estados Unidos recebeu 900 relatos."
+  },
+  {
+    "id": "f3",
+    "fala": "Já na madrugada de dois de dezembro, perto de Point MacKenzie, um tremor menor, de quatro vírgula oito, teve dois mil seiscentos e setenta e um relatos.",
+    "legenda": "Já na madrugada de 02/12, perto de Point MacKenzie, um tremor menor, de 4,8, teve 2.671 relatos."
+  },
+  {
+    "id": "f4",
+    "fala": "O Serviço Geológico reúne os relatos. O mapa estima intensidade quatro na escala Mercalli, ou tremor leve. A magnitude mede o tamanho do terremoto. A intensidade descreve o que se sente em cada lugar.",
+    "legenda": "O Serviço Geológico reúne os relatos. O mapa estima intensidade IV na escala Mercalli, ou tremor leve. A magnitude mede o tamanho do terremoto. A intensidade descreve o que se sente em cada lugar."
+  },
+  {
+    "id": "f5",
+    "fala": "O maior tremor das últimas vinte e quatro horas foi em Vanuatu, na madrugada de dois de dezembro. Magnitude cinco vírgula três, com origem a duzentos e quarenta e três quilômetros de profundidade.",
+    "legenda": "O maior tremor das últimas 24 horas foi em Vanuatu, na madrugada de 02/12. Magnitude 5,3, com origem a 243 quilômetros de profundidade."
+  },
+  {
+    "id": "f6",
+    "fala": "Veja a diferença no corte. Perto de Anchorage, o terremoto começou a trinta e oito quilômetros da superfície. Em Vanuatu, começou mais de seis vezes mais fundo.",
+    "legenda": "Veja a diferença no corte. Perto de Anchorage, o terremoto começou a 38 quilômetros da superfície. Em Vanuatu, começou mais de 6 vezes mais fundo."
+  },
+  {
+    "id": "f7",
+    "fala": "Até a coleta, às quatro da manhã em Brasília, o catálogo registrou duzentos e cinquenta e cinco tremores em vinte e quatro horas. Dezoito tiveram magnitude quatro e meio ou mais.",
+    "legenda": "Até a coleta, às 4h em Brasília, o catálogo registrou 255 tremores em 24 horas. 18 tiveram magnitude 4,5 ou mais."
+  },
+  {
+    "id": "f8",
+    "fala": "Na semana, quatro chegaram a magnitude seis ou mais. No dia vinte e oito de novembro, seis vírgula sete em Kamchatka. Nas Aleutas, em trinta de novembro, a magnitude chegou a sete vírgula quatro. No mesmo dia, seis vírgula oito em Chiapas, no México.",
+    "legenda": "Na semana, 4 chegaram a magnitude 6 ou mais. No dia 28/11, 6,7 em Kamchatka. Nas Aleutas, em 30/11, a magnitude chegou a 7,4. No mesmo dia, 6,8 em Chiapas, no México."
+  },
+  {
+    "id": "f9",
+    "fala": "De que região e de que cidade você é?",
+    "legenda": "De que região e de que cidade você é?"
+  },
+  {
+    "id": "f10",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]
