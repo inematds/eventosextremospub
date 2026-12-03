@@ -1,0 +1,18 @@
+Terremoto grande | Magnitude 5,6 no Pacífico — 03/12/2026
+
+O USGS registrou 234 terremotos nas últimas 24 horas até a coleta de 03/12/2026 às 04h de Brasília. Dezesseis tiveram magnitude 4,5 ou maior. O maior, de magnitude 5,6 a 10 km de profundidade, ocorreu a sudeste da Ilha de Páscoa em 02/12 às 23h57 de Brasília. Dois abalos a noroeste de Tobelo, Indonésia, atingiram magnitude 5,2 e 5,4 no dia 02/12.
+
+Nos últimos 7 dias, foram 121 terremotos de magnitude 4,5 ou maior. Destaques: Aleutas (7,4 e réplica de 6,0 em 30/11), Chiapas (6,8 em 30/11) e Kamchatka (6,7 em 28/11). Em Chiapas, o USGS estimou que cerca de 2,4 milhões de pessoas estavam na área de tremor leve ou moderado. O alerta de tsunami para trechos das Aleutas foi emitido em 30/11 às 00h14. O aviso costeiro que o sucedeu foi cancelado às 02h00, no horário de Brasília.
+
+Fontes oficiais
+USGS · Catálogo de 24 h https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson
+USGS · Catálogo de 7 dias https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_week.geojson
+USGS · Pacífico Sul https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf91
+USGS · Indonésia https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf62
+USGS · Aleutas https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5
+USGS · Chiapas e PAGER https://earthquake.usgs.gov/earthquakes/eventpage/us6000uei4/pager
+USGS · Kamchatka https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue3p
+NOAA/NTWC · Emissão do alerta https://www.tsunami.gov/events/PAAQ/2026/11/30/tpaoox/1/WEAK51/WEAK51.txt
+NOAA/NTWC · Cancelamento do aviso https://www.tsunami.gov/events/PAAQ/2026/11/30/tpaoox/4/WEAK51/WEAK51.txt
+
+Aprenda sobre inteligência artificial de graça em https://inema.club.

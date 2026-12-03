@@ -1,0 +1,57 @@
+[
+  {
+    "id": "f1",
+    "fala": "Terremoto grande. Magnitude cinco vírgula seis no Pacífico, a sudeste da Ilha de Páscoa. Foi o maior terremoto no catálogo das últimas vinte e quatro horas.",
+    "legenda": "Terremoto grande. Magnitude 5,6 no Pacífico, a sudeste da Ilha de Páscoa. Foi o maior terremoto no catálogo das últimas 24 horas."
+  },
+  {
+    "id": "f2",
+    "fala": "O abalo aconteceu às onze e cinquenta e sete da noite de dois de dezembro, no horário de Brasília. Começou a dez quilômetros de profundidade, sob o oceano.",
+    "legenda": "O abalo aconteceu às 23h57 de 02/12, no horário de Brasília. Começou a 10 quilômetros de profundidade, sob o oceano."
+  },
+  {
+    "id": "f3",
+    "fala": "No mesmo dia, a Indonésia teve dois abalos perto de Tobelo. O maior, de magnitude cinco vírgula quatro, veio pouco mais de quatro horas depois do primeiro.",
+    "legenda": "No mesmo dia, a Indonésia teve 2 abalos perto de Tobelo. O maior, de magnitude 5,4, veio pouco mais de 4 horas depois do primeiro."
+  },
+  {
+    "id": "f4",
+    "fala": "Ao todo, o catálogo do serviço geológico dos Estados Unidos registrou duzentos e trinta e quatro terremotos em vinte e quatro horas. Dezesseis atingiram magnitude quatro e meio ou mais.",
+    "legenda": "Ao todo, o catálogo do serviço geológico dos Estados Unidos registrou 234 terremotos em 24 horas. 16 atingiram magnitude 4,5 ou mais."
+  },
+  {
+    "id": "f5",
+    "fala": "O maior da semana foi o de sete vírgula quatro nas Aleutas, no Alasca, em trinta de novembro. Cinco minutos depois, veio uma réplica de magnitude seis.",
+    "legenda": "O maior da semana foi o de 7,4 nas Aleutas, no Alasca, em 30/11. 5 minutos depois, veio uma réplica de magnitude 6."
+  },
+  {
+    "id": "f6",
+    "fala": "Naquele dia, o centro de alerta dos Estados Unidos emitiu um alerta de tsunami às zero e quatorze. O aviso costeiro que veio depois foi cancelado às duas da manhã, no horário de Brasília.",
+    "legenda": "Naquele dia, o centro de alerta dos Estados Unidos emitiu um alerta de tsunami às 00h14. O aviso costeiro que veio depois foi cancelado às 02h00, no horário de Brasília."
+  },
+  {
+    "id": "f7",
+    "fala": "Compare a profundidade: dez quilômetros nas Aleutas, cento e trinta e nove em Chiapas, no México, também em trinta de novembro, e cento e noventa e um em Kamchatka, na Rússia, em vinte e oito de novembro.",
+    "legenda": "Compare a profundidade: 10 quilômetros nas Aleutas, 139 em Chiapas, no México, também em 30/11, e 191 em Kamchatka, na Rússia, em 28/11."
+  },
+  {
+    "id": "f8",
+    "fala": "O terremoto de Chiapas teve magnitude seis vírgula oito. A intensidade descreve o quanto o chão treme em cada lugar. O modelo do serviço geológico estimou cerca de dois vírgula quatro milhões de pessoas na área de tremor leve ou moderado.",
+    "legenda": "O terremoto de Chiapas teve magnitude 6,8. A intensidade descreve o quanto o chão treme em cada lugar. O modelo do USGS estimou cerca de 2,4 milhões de pessoas na área de tremor leve ou moderado."
+  },
+  {
+    "id": "f9",
+    "fala": "Em sete dias, o catálogo registrou cento e vinte e um terremotos de magnitude quatro e meio ou mais. Quatro chegaram a magnitude seis ou mais.",
+    "legenda": "Em 7 dias, o catálogo registrou 121 terremotos de magnitude 4,5 ou mais. 4 chegaram a magnitude 6 ou mais."
+  },
+  {
+    "id": "f10",
+    "fala": "De que região e de que cidade você é?",
+    "legenda": "De que região e de que cidade você é?"
+  },
+  {
+    "id": "f11",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]
