@@ -1,0 +1,27 @@
+[
+  {
+    "id": "f1",
+    "fala": "Terremoto grande. Magnitude cinco vírgula sete nas ilhas Aleutas, no Alasca, às sete e cinquenta e nove da manhã, no horário de Brasília.",
+    "legenda": "Terremoto grande. Magnitude 5,7 nas ilhas Aleutas, no Alasca, às 7h59 da manhã, no horário de Brasília."
+  },
+  {
+    "id": "f2",
+    "fala": "O abalo começou sob o oceano, a cerca de dezoito quilômetros de profundidade.",
+    "legenda": "O abalo começou sob o oceano, a cerca de 18 quilômetros de profundidade."
+  },
+  {
+    "id": "f3",
+    "fala": "O centro americano de alerta informou que não espera tsunami para esse abalo. Ainda não há confirmação de danos.",
+    "legenda": "O centro americano de alerta informou que não espera tsunami para esse abalo. Ainda não há confirmação de danos."
+  },
+  {
+    "id": "f4",
+    "fala": "De que região e de que cidade você é?",
+    "legenda": "De que região e de que cidade você é?"
+  },
+  {
+    "id": "f5",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]
