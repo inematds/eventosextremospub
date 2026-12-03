@@ -1,0 +1,57 @@
+[
+  {
+    "id": "f1",
+    "fala": "Atenção, sul de Minas Gerais. Até cento e oitenta e três vírgula dois milímetros de chuva previstos de amanhã até quinta. Hoje é dia três de dezembro, quinta-feira.",
+    "legenda": "Atenção, sul de Minas Gerais. Até 183,2 mm de chuva previstos de amanhã até quinta. Hoje é dia 3 de dezembro, quinta-feira."
+  },
+  {
+    "id": "f2",
+    "fala": "Segundo o Open Meteo, nesse ponto do sul mineiro, o pico vem na segunda, com até setenta e cinco vírgula nove milímetros.",
+    "legenda": "Segundo o Open-Meteo, nesse ponto do sul mineiro, o pico vem na segunda, com até 75,9 mm."
+  },
+  {
+    "id": "f3",
+    "fala": "O alerta laranja do INMET para tempestades vai até sexta de manhã em áreas do Acre, Rondônia, Amazonas e Mato Grosso. No sábado, o aviso amarelo inclui partes de Minas e São Paulo.",
+    "legenda": "O alerta laranja do INMET para tempestades vai até sexta de manhã em áreas do Acre, Rondônia, Amazonas e Mato Grosso. No sábado, o aviso amarelo inclui partes de Minas e São Paulo."
+  },
+  {
+    "id": "f4",
+    "fala": "Domingo, a capital paulista pode ter quarenta e quatro vírgula quatro milímetros de chuva.",
+    "legenda": "Domingo, a capital paulista pode ter 44,4 mm de chuva."
+  },
+  {
+    "id": "f5",
+    "fala": "No oeste do Amazonas, a chuva pode somar cento e setenta e dois vírgula nove milímetros até quinta, com pico no sábado.",
+    "legenda": "No oeste do Amazonas, a chuva pode somar 172,9 mm até quinta, com pico no sábado."
+  },
+  {
+    "id": "f6",
+    "fala": "Na segunda, um ponto no interior do Rio de Janeiro pode ter rajadas de oitenta vírgula três quilômetros por hora.",
+    "legenda": "Na segunda, um ponto no interior do Rio de Janeiro pode ter rajadas de 80,3 km/h."
+  },
+  {
+    "id": "f7",
+    "fala": "Na segunda, o calor pode bater quarenta graus em Teresina. Se você trabalha ao sol, leve água.",
+    "legenda": "Na segunda, o calor pode bater 40 °C em Teresina. Se você trabalha ao sol, leve água."
+  },
+  {
+    "id": "f8",
+    "fala": "No sul gaúcho, a mínima prevista para sexta é de nove vírgula nove graus.",
+    "legenda": "No sul gaúcho, a mínima prevista para sexta é de 9,9 °C."
+  },
+  {
+    "id": "f9",
+    "fala": "Se a água subir na rua, mude de caminho. Nunca atravesse um trecho alagado.",
+    "legenda": "Se a água subir na rua, mude de caminho. Nunca atravesse um trecho alagado."
+  },
+  {
+    "id": "f10",
+    "fala": "De que cidade você é? Comenta aqui como está o tempo aí.",
+    "legenda": "De que cidade você é? Comenta aqui como está o tempo aí."
+  },
+  {
+    "id": "f11",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]
