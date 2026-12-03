@@ -1,0 +1,7 @@
+Terremoto grande no Alasca: magnitude 5,6 nas Aleutas | 03/12/2026
+Em 03/12/2026, às 07h59min49s no horário de Brasília (10h59min49s UTC), o USGS registrou um terremoto no mar, 275 km a oeste-sudoeste de Adak, no Alasca. Magnitude preliminar 5,6 (Mwp) e profundidade preliminar de 14 km.
+O National Tsunami Warning Center da NOAA publicou um boletim informativo às 08h03 de Brasília (11h03 UTC), com avaliação de que não se esperava tsunami para esse evento.
+O ShakeMap automático do Alaska Earthquake Center, distribuído pelo USGS, estima a intensidade do tremor em cada área. A magnitude descreve o tamanho do terremoto.
+USGS: https://earthquake.usgs.gov/earthquakes/eventpage/attpgujp
+NOAA / NTWC: https://www.tsunami.gov/events/PAAQ/2026/12/03/tpgujp/1/WEAK53/WEAK53.txt
+Aprenda de graça sobre inteligência artificial em https://inema.club/

@@ -1,0 +1,27 @@
+[
+  {
+    "id": "f1",
+    "fala": "Um terremoto de magnitude cinco vírgula seis atingiu o mar a duzentos e setenta e cinco quilômetros de Adak, no Alasca.",
+    "legenda": "Um terremoto de magnitude 5,6 atingiu o mar a 275 quilômetros de Adak, no Alasca."
+  },
+  {
+    "id": "f2",
+    "fala": "O tremor começou a quatorze quilômetros de profundidade, segundo o Serviço Geológico dos Estados Unidos.",
+    "legenda": "O tremor começou a 14 quilômetros de profundidade, segundo o Serviço Geológico dos Estados Unidos."
+  },
+  {
+    "id": "f3",
+    "fala": "O centro americano de alertas informou que não espera tsunami.",
+    "legenda": "O centro americano de alertas informou que não espera tsunami."
+  },
+  {
+    "id": "f4",
+    "fala": "De que região e de que cidade você é?",
+    "legenda": "De que região e de que cidade você é?"
+  },
+  {
+    "id": "f5",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]
