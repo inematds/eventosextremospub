@@ -1,0 +1,52 @@
+[
+  {
+    "id": "f1",
+    "fala": "Até cem milímetros no Sudeste hoje, pelo aviso laranja. É a previsão desta quinta, três de dezembro.",
+    "legenda": "Até 100 mm no Sudeste hoje, pelo aviso laranja. É a previsão desta quinta, 3 de dezembro."
+  },
+  {
+    "id": "f2",
+    "fala": "A frente fria já se afastou da costa. Mesmo assim, uma faixa de baixa pressão ainda pode carregar as nuvens no Sul.",
+    "legenda": "A frente fria já se afastou da costa. Mesmo assim, uma faixa de baixa pressão ainda pode carregar as nuvens no Sul."
+  },
+  {
+    "id": "f3",
+    "fala": "O aviso laranja vale para quatrocentas e trinta e oito cidades de Minas, Espírito Santo e Rio. Você pode enfrentar granizo e vento forte.",
+    "legenda": "O aviso laranja vale para 438 cidades de Minas, Espírito Santo e Rio. Você pode enfrentar granizo e vento forte."
+  },
+  {
+    "id": "f4",
+    "fala": "Hoje, Paraná e Santa Catarina podem ter pancadas e temporais isolados. No Rio Grande do Sul, a chuva tende a ser passageira.",
+    "legenda": "Hoje, Paraná e Santa Catarina podem ter pancadas e temporais isolados. No Rio Grande do Sul, a chuva tende a ser passageira."
+  },
+  {
+    "id": "f5",
+    "fala": "No Centro-Oeste, atenção às pancadas fortes em Mato Grosso, Mato Grosso do Sul e Goiás.",
+    "legenda": "No Centro-Oeste, atenção às pancadas fortes em Mato Grosso, Mato Grosso do Sul e Goiás."
+  },
+  {
+    "id": "f6",
+    "fala": "Amanhã cedo, as serras gaúcha e catarinense podem ficar abaixo de dez graus. À tarde, São Paulo e Minas podem passar dos trinta graus.",
+    "legenda": "Amanhã cedo, as serras gaúcha e catarinense podem ficar abaixo de 10 °C. À tarde, São Paulo e Minas podem passar dos 30 °C."
+  },
+  {
+    "id": "f7",
+    "fala": "No sábado, podem voltar temporais de verão no oeste catarinense, no oeste paranaense e no noroeste gaúcho.",
+    "legenda": "No sábado, podem voltar temporais de verão no oeste catarinense, no oeste paranaense e no noroeste gaúcho."
+  },
+  {
+    "id": "f8",
+    "fala": "No domingo, outra baixa pressão deve reforçar a chuva no oeste do Sul. Até o dia dezesseis, o Paraná pode acumular volumes altos.",
+    "legenda": "No domingo, outra baixa pressão deve reforçar a chuva no oeste do Sul. Até o dia 16, o Paraná pode acumular volumes altos."
+  },
+  {
+    "id": "f9",
+    "fala": "De onde você está assistindo? E como está o tempo aí agora? Comenta aqui.",
+    "legenda": "De onde você está assistindo? E como está o tempo aí agora? Comenta aqui."
+  },
+  {
+    "id": "f10",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]
