@@ -1,0 +1,57 @@
+[
+  {
+    "id": "f1",
+    "fala": "Sexta-feira, quatro de dezembro de dois mil e vinte e seis. Pinheiro Machado, no Rio Grande do Sul, amanheceu com um vírgula três graus.",
+    "legenda": "Sexta-feira, 4 de dezembro de 2026. Pinheiro Machado, no Rio Grande do Sul, amanheceu com 1,3 graus."
+  },
+  {
+    "id": "f2",
+    "fala": "Perto de Bagé teve geada. O vento do litoral traz mais nuvens do que chuva, e boa parte do Rio Grande do Sul segue com tempo firme.",
+    "legenda": "Perto de Bagé teve geada. O vento do litoral traz mais nuvens do que chuva, e boa parte do Rio Grande do Sul segue com tempo firme."
+  },
+  {
+    "id": "f3",
+    "fala": "Hoje, as pancadas mais fortes atingem o Acre, Rondônia e partes do Amazonas.",
+    "legenda": "Hoje, as pancadas mais fortes atingem o Acre, Rondônia e partes do Amazonas."
+  },
+  {
+    "id": "f4",
+    "fala": "No Brasil, o Instituto Nacional de Meteorologia tem aviso de tempestade para dois mil trezentos e sessenta e oito municípios até a noite.",
+    "legenda": "No Brasil, o INMET tem aviso de tempestade para 2.368 municípios até a noite."
+  },
+  {
+    "id": "f5",
+    "fala": "Entre Mato Grosso e Minas, a chuva vem em pancadas isoladas. Na capital paulista, a máxima fica entre vinte e dois e vinte e quatro graus.",
+    "legenda": "Entre Mato Grosso e Minas, a chuva vem em pancadas isoladas. Na capital paulista, a máxima fica entre 22 e 24 graus."
+  },
+  {
+    "id": "f6",
+    "fala": "Já em parte do Nordeste, do Maranhão ao norte da Bahia, as máximas ficam entre trinta e quatro e trinta e nove graus.",
+    "legenda": "Já em parte do Nordeste, do Maranhão ao norte da Bahia, as máximas ficam entre 34 e 39 graus."
+  },
+  {
+    "id": "f7",
+    "fala": "No sábado, pode chover forte no norte do Paraná, no centro-norte de São Paulo e em Mato Grosso.",
+    "legenda": "No sábado, pode chover forte no norte do Paraná, no centro-norte de São Paulo e em Mato Grosso."
+  },
+  {
+    "id": "f8",
+    "fala": "No domingo, a chuva forte pode alcançar a capital paulista, o litoral e a Grande Rio.",
+    "legenda": "No domingo, a chuva forte pode alcançar a capital paulista, o litoral e a Grande Rio."
+  },
+  {
+    "id": "f9",
+    "fala": "Até o dia dezoito, a chuva deve ficar acima da média em boa parte do Sul.",
+    "legenda": "Até o dia 18, a chuva deve ficar acima da média em boa parte do Sul."
+  },
+  {
+    "id": "f10",
+    "fala": "De onde você está assistindo? E como está o tempo aí agora? Comenta aqui.",
+    "legenda": "De onde você está assistindo? E como está o tempo aí agora? Comenta aqui."
+  },
+  {
+    "id": "f11",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]
