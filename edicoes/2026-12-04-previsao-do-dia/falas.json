@@ -1,0 +1,62 @@
+[
+  {
+    "id": "f1",
+    "fala": "Noventa e quatro cidades no Norte e em Mato Grosso estão em alerta laranja de tempestade hoje. É a previsão desta sexta, quatro de dezembro.",
+    "legenda": "94 cidades no Norte e em Mato Grosso estão em alerta laranja de tempestade hoje. É a previsão desta sexta, 4 de dezembro."
+  },
+  {
+    "id": "f2",
+    "fala": "Nessas áreas, podem cair até cem milímetros de chuva hoje. Há risco de granizo.",
+    "legenda": "Nessas áreas, podem cair até 100 milímetros de chuva hoje. Há risco de granizo."
+  },
+  {
+    "fala": "No Brasil, o aviso amarelo de tempestade vale hoje para duas mil trezentas e sessenta e oito cidades.",
+    "legenda": "No Brasil, o aviso amarelo de tempestade vale hoje para 2.368 cidades.",
+    "id": "f3"
+  },
+  {
+    "id": "f4",
+    "fala": "No Sudeste e no Centro-Oeste, prepare-se para pancadas com trovoadas. Elas podem se repetir até domingo.",
+    "legenda": "No Sudeste e no Centro-Oeste, prepare-se para pancadas com trovoadas. Elas podem se repetir até domingo."
+  },
+  {
+    "id": "f5",
+    "fala": "Uma massa de ar mais seco segura a chuva no oeste do Sul hoje. As máximas podem passar dos trinta graus.",
+    "legenda": "Uma massa de ar mais seco segura a chuva no oeste do Sul hoje. As máximas podem passar dos 30 graus."
+  },
+  {
+    "id": "f6",
+    "fala": "Na Grande Curitiba, no litoral catarinense e no Vale do Itajaí, a sexta deve ter nuvens e chuviscos.",
+    "legenda": "Na Grande Curitiba, no litoral catarinense e no Vale do Itajaí, a sexta deve ter nuvens e chuviscos."
+  },
+  {
+    "id": "f7",
+    "fala": "Amanhã, podem cair pancadas cedo no norte do Paraná e à tarde em Chapecó.",
+    "legenda": "Amanhã, podem cair pancadas cedo no norte do Paraná e à tarde em Chapecó."
+  },
+  {
+    "id": "f8",
+    "fala": "No domingo, uma baixa pressão pode espalhar chuva pelo Sul. Se você vai sair, atenção ao risco de temporais à noite.",
+    "legenda": "No domingo, uma baixa pressão pode espalhar chuva pelo Sul. Se você vai sair, atenção ao risco de temporais à noite."
+  },
+  {
+    "id": "f9",
+    "fala": "De quarta para quinta, uma frente fria e a possível formação de um ciclone extratropical podem trazer novos temporais ao Sul.",
+    "legenda": "De quarta para quinta, uma frente fria e a possível formação de um ciclone extratropical podem trazer novos temporais ao Sul."
+  },
+  {
+    "id": "f10",
+    "fala": "Entre doze e quatorze de dezembro, a tendência é de chuva mais volumosa no Paraná e em Santa Catarina.",
+    "legenda": "Entre 12 e 14 de dezembro, a tendência é de chuva mais volumosa no Paraná e em Santa Catarina."
+  },
+  {
+    "id": "f11",
+    "fala": "De onde você está assistindo? E como está o tempo aí agora? Comenta aqui.",
+    "legenda": "De onde você está assistindo? E como está o tempo aí agora? Comenta aqui."
+  },
+  {
+    "id": "f12",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]
