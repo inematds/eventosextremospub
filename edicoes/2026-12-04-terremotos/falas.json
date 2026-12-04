@@ -1,0 +1,52 @@
+[
+  {
+    "id": "f1",
+    "fala": "Terremoto grande. Magnitude cinco vírgula sete perto de Adak, no Alasca. Foi o maior terremoto das últimas vinte e quatro horas no catálogo americano.",
+    "legenda": "Terremoto grande. Magnitude 5,7 perto de Adak, no Alasca. Foi o maior terremoto das últimas 24 horas no catálogo americano."
+  },
+  {
+    "id": "f2",
+    "fala": "O abalo começou sob o mar, a quase dezoito quilômetros de profundidade, na manhã de três de dezembro, pelo horário de Brasília. À meia-noite e vinte e três de quatro de dezembro, outro ponto do Alasca tremeu: cinco vírgula quatro ao sul de Unalaska.",
+    "legenda": "O abalo começou sob o mar, a quase 18 quilômetros de profundidade, na manhã de 03/12, pelo horário de Brasília. Às 00h23 de 04/12, outro ponto do Alasca tremeu: 5,4 ao sul de Unalaska."
+  },
+  {
+    "id": "f3",
+    "fala": "Na Turquia, perto de Tosya, outro terremoto de cinco vírgula quatro, no dia três de dezembro, teve intensidade estimada de até sete. O mapa do serviço geológico americano mostra onde o chão pode ter balançado com mais força.",
+    "legenda": "Na Turquia, perto de Tosya, outro terremoto de 5,4, no dia 03/12, teve intensidade estimada de até 7. O mapa do serviço geológico americano mostra onde o chão pode ter balançado com mais força."
+  },
+  {
+    "id": "f4",
+    "fala": "Se você vir os dois números, repare na diferença: magnitude mede o tamanho do terremoto. Intensidade descreve o quanto o chão balança em cada lugar.",
+    "legenda": "Se você vir os 2 números, repare na diferença: magnitude mede o tamanho do terremoto. Intensidade descreve o quanto o chão balança em cada lugar."
+  },
+  {
+    "id": "f5",
+    "fala": "O catálogo americano registrou duzentos e setenta e seis terremotos em vinte e quatro horas. Doze chegaram a magnitude quatro vírgula cinco ou mais.",
+    "legenda": "O catálogo americano registrou 276 terremotos em 24 horas. 12 chegaram a magnitude 4,5 ou mais."
+  },
+  {
+    "id": "f6",
+    "fala": "Na semana, o maior foi de sete vírgula quatro nas Aleutas, em trinta de novembro. Naquele dia, o centro americano emitiu um alerta de tsunami à meia-noite e quatorze. O aviso que ficou depois foi cancelado às duas da manhã.",
+    "legenda": "Na semana, o maior foi de 7,4 nas Aleutas, em 30/11. Naquele dia, o centro americano emitiu um alerta de tsunami às 00h14. O aviso que ficou depois foi cancelado às 02h00."
+  },
+  {
+    "id": "f7",
+    "fala": "Compare as profundidades: nas Aleutas, dez quilômetros. Em Chiapas, no México, quase cento e trinta e nove quilômetros no mesmo dia. Em Kamchatka, no dia vinte e oito de novembro, cento e noventa e um quilômetros.",
+    "legenda": "Compare as profundidades: nas Aleutas, 10 quilômetros. Em Chiapas, no México, quase 139 quilômetros no mesmo dia. Em Kamchatka, no dia 28/11, 191 quilômetros."
+  },
+  {
+    "id": "f8",
+    "fala": "Em sete dias, foram cento e vinte e seis terremotos de quatro vírgula cinco ou mais. Quatro chegaram a magnitude seis ou mais.",
+    "legenda": "Em 7 dias, foram 126 terremotos de 4,5 ou mais. 4 chegaram a magnitude 6 ou mais."
+  },
+  {
+    "id": "f9",
+    "fala": "De que região e de que cidade você é?",
+    "legenda": "De que região e de que cidade você é?"
+  },
+  {
+    "id": "f10",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]
