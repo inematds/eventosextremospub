@@ -1,0 +1,8 @@
+Clima 24 h | 154,8 mm em RO e previsão de 40 °C em Teresina | 04/12
+CEMADEN: 154,8 mm em Itapuã do Oeste (RO) e 91,4 mm em Jampruca (MG), em 24 h.
+Diário Oficial de MS de 03/12: emergência por 90 dias em áreas rurais de Paranhos após as chuvas de novembro.
+NOAA/METAR: 13 °C no aeroporto de Porto Alegre às 05h. INPE: 79 focos no Ceará e 645 no Brasil em 03/12 UTC.
+INMET: aviso laranja 56585 até 09h de sexta, amarelo 56586 até 23h59 e amarelo 56588 para sábado.
+Open-Meteo: 22,2 mm previstos em Cuiabá na sexta e 19,8 mm em Rio Branco no sábado.
+Open-Meteo (04–10/12): domingo tem a maior soma prevista nas capitais, o Norte acumula mais e Teresina pode chegar a 40,2 °C.
+Somas: 11.393 mm·estação em 24 h (pluviômetros CEMADEN) e 978 mm previstos nos pontos das 27 capitais em 7 dias (Open-Meteo).
