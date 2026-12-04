@@ -1,0 +1,57 @@
+[
+  {
+    "id": "f1",
+    "fala": "Mil duzentos e cinquenta e seis municípios do Centro-Sul têm alerta laranja de tempestade para domingo, segundo o INMET. Se prepare. É sexta-feira, quatro de dezembro.",
+    "legenda": "1.256 municípios do Centro-Sul têm alerta laranja de tempestade para domingo, segundo o INMET. Se prepare. É sexta-feira, 4 de dezembro."
+  },
+  {
+    "id": "f2",
+    "fala": "Amanhã, o INMET aponta perigo de tempestade em oitocentos e treze municípios. No domingo, o aviso inclui áreas do Paraná e de Santa Catarina.",
+    "legenda": "Amanhã, o INMET aponta perigo de tempestade em 813 municípios. No domingo, o aviso inclui áreas do Paraná e de Santa Catarina."
+  },
+  {
+    "id": "f3",
+    "fala": "No interior paulista, amanhã, a chuva pode chegar a sessenta e nove milímetros num ponto, segundo o Open Meteo.",
+    "legenda": "No interior paulista, amanhã, a chuva pode chegar a 69 mm num ponto, segundo o Open-Meteo."
+  },
+  {
+    "id": "f4",
+    "fala": "No sul de Minas, um ponto pode acumular cento e oitenta e quatro vírgula quatro milímetros até sexta. O pico ali é domingo.",
+    "legenda": "No sul de Minas, um ponto pode acumular 184,4 mm até sexta. O pico ali é domingo."
+  },
+  {
+    "id": "f5",
+    "fala": "No norte do Amapá, a previsão soma até cento e cinquenta e cinco vírgula cinco milímetros até sexta, com pico na segunda.",
+    "legenda": "No norte do Amapá, a previsão soma até 155,5 mm até sexta, com pico na segunda."
+  },
+  {
+    "id": "f6",
+    "fala": "Na segunda, atenção ao vento no interior do Rio de Janeiro. As rajadas previstas chegam a setenta e oito vírgula um quilômetros por hora num ponto.",
+    "legenda": "Na segunda, atenção ao vento no interior do Rio de Janeiro. As rajadas previstas chegam a 78,1 km/h num ponto."
+  },
+  {
+    "id": "f7",
+    "fala": "Na terça, um ponto no interior do Piauí pode chegar a quarenta e um vírgula cinco graus.",
+    "legenda": "Na terça, um ponto no interior do Piauí pode chegar a 41,5 °C."
+  },
+  {
+    "id": "f8",
+    "fala": "Amanhã, a mínima prevista num ponto de Rio Pardo é de doze vírgula nove graus.",
+    "legenda": "Amanhã, a mínima prevista num ponto de Rio Pardo é de 12,9 °C."
+  },
+  {
+    "id": "f9",
+    "fala": "Se houver alagamento, mude de caminho. Nunca atravesse de carro nem a pé.",
+    "legenda": "Se houver alagamento, mude de caminho. Nunca atravesse de carro nem a pé."
+  },
+  {
+    "id": "f10",
+    "fala": "De que cidade você é? Comenta aqui como está o tempo aí.",
+    "legenda": "De que cidade você é? Comenta aqui como está o tempo aí."
+  },
+  {
+    "id": "f11",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]
