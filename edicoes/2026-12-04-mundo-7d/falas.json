@@ -1,0 +1,57 @@
+[
+  {
+    "id": "f1",
+    "fala": "Quatro de dezembro de dois mil e vinte e seis. Cidade do Cabo: represas a sessenta e cinco vírgula sete por cento. Equador: chuvas atingem mais de cento e cinquenta e quatro mil pessoas.",
+    "legenda": "04/12/2026. Cidade do Cabo: represas a 65,7%. Equador: chuvas atingem mais de 154 mil pessoas."
+  },
+  {
+    "id": "f2",
+    "fala": "Nos Estados Unidos, na quinta, oitenta e quatro vírgula três milhões de pessoas vivem em áreas de seca.",
+    "legenda": "Nos Estados Unidos, na quinta, 84,3 milhões de pessoas vivem em áreas de seca."
+  },
+  {
+    "id": "f3",
+    "fala": "Na África do Sul, a Cidade do Cabo restringe água desde terça. Sexta, represas a sessenta e cinco vírgula sete por cento.",
+    "legenda": "Na África do Sul, a Cidade do Cabo restringe água desde terça. Sexta, represas a 65,7%."
+  },
+  {
+    "id": "f4",
+    "fala": "Na Faixa de Gaza, abrigos seguem alagados sexta. Em novembro, já eram mais de duzentas e vinte e seis mil pessoas atingidas.",
+    "legenda": "Na Faixa de Gaza, abrigos seguem alagados sexta. Em novembro, já eram mais de 226 mil pessoas atingidas."
+  },
+  {
+    "id": "f5",
+    "fala": "No Equador, o balanço de sexta soma cento e cinquenta e quatro mil, oitocentas e vinte e quatro pessoas atingidas desde agosto.",
+    "legenda": "No Equador, o balanço de sexta soma 154.824 pessoas atingidas desde agosto."
+  },
+  {
+    "id": "f6",
+    "fala": "Na França metropolitana, quinta estimaram quinze graus de média anual. O recorde anterior era quatorze vírgula cinco graus.",
+    "legenda": "Na França metropolitana, quinta estimaram 15 graus de média anual. O recorde anterior era 14,5 graus."
+  },
+  {
+    "id": "f7",
+    "fala": "Nos Estados Unidos, Long Beach bateu recorde diário terça: cento e três milímetros de chuva, ante cem milímetros em dois mil e dezessete.",
+    "legenda": "Nos Estados Unidos, Long Beach bateu recorde diário terça: 103 milímetros de chuva, ante 100 milímetros em 2017."
+  },
+  {
+    "id": "f8",
+    "fala": "No noroeste da Austrália, a mínima chegou a trinta vírgula cinco graus na segunda. O recorde de novembro era vinte e nove vírgula nove graus.",
+    "legenda": "No noroeste da Austrália, a mínima chegou a 30,5 graus na segunda. O recorde de novembro era 29,9 graus."
+  },
+  {
+    "id": "f9",
+    "fala": "E agora? A Organização Meteorológica Mundial prevê El Niño até pelo menos março.",
+    "legenda": "E agora? A Organização Meteorológica Mundial prevê El Niño até pelo menos março."
+  },
+  {
+    "id": "f10",
+    "fala": "De que região e de que cidade você é? Comenta aqui.",
+    "legenda": "De que região e de que cidade você é? Comenta aqui."
+  },
+  {
+    "id": "f11",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]
