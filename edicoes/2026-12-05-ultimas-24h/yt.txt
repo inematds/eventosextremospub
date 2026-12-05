@@ -1,0 +1,7 @@
+Clima 24 h · 05/12: 74,4 mm no Acre e aviso laranja de tempestade
+CEMADEN: 74,4 mm em Porto Walter (AC), 63,8 mm em Lagoa Grande (MG) e 43 mm em Corguinho (MS), em 24 h por pluviômetro.
+NOAA/METAR: a Base Aérea de Canoas (RS) registrou 11 °C às 06h de sexta-feira.
+INPE Queimadas: 531 detecções de calor no Maranhão e 1.957 no Brasil pelo GOES-19 em 04/12 UTC.
+INMET: perigo de tempestade em 813 municípios no sábado (56597) e em 1.256 no domingo (56603). No sábado, aviso laranja de chuvas intensas em 46 municípios de AM e RR (56601).
+Open-Meteo: São Paulo tem previsão de 41 mm no domingo, dia com a maior soma de chuva nas capitais. Teresina pode chegar a 39,9 °C.
+Soma dos pluviômetros CEMADEN: 5.599 mm·estação em 24 h. Open-Meteo: 909 mm previstos somando os 27 pontos das capitais de 05 a 11/12. O Norte lidera a soma regional prevista.
