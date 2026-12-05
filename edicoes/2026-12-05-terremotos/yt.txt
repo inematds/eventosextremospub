@@ -1,0 +1,20 @@
+Terremoto grande · 05/12/2026 · Magnitude 6,4 a 571 km em Fiji
+
+Panorama de 05/12/2026, com dados até as 04h, horário de Brasília. O catálogo do USGS registrou 284 terremotos em 24 horas, 9 deles de magnitude 4,5 ou mais.
+
+Em 04/12, às 19h15, o sismo de magnitude 6,4 na região de Fiji começou a 571 km de profundidade. Em 05/12, às 02h49, o sismo de magnitude 6,1 no sul da Dorsal do Pacífico Leste começou a 10 km.
+USGS Fiji: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufsm/executive
+USGS Dorsal / ShakeMap: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufvn/shakemap
+
+Entre 28/11 e 05/12, o USGS catalogou 129 terremotos de magnitude 4,5 ou mais, incluindo 6 de magnitude 6,0 ou mais. Os maiores ocorreram em 30/11: 7,4 nas Aleutas e 6,8 em Chiapas.
+USGS catálogo de 24 h: https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson
+USGS catálogo de 7 dias: https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_week.geojson
+USGS Aleutas: https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5/executive
+USGS Chiapas: https://earthquake.usgs.gov/earthquakes/eventpage/us6000uei4/executive
+
+Aleutas, 30/11: a NOAA emitiu o alerta de tsunami às 00h14 BRT, reduziu a aviso às 01h15 e cancelou às 02h00.
+NOAA / NTWC, emissão: https://www.tsunami.gov/events/PAAQ/2026/11/30/tpaoox/1/WEAK51/WEAK51.txt
+NOAA / NTWC, redução: https://www.tsunami.gov/events/PAAQ/2026/11/30/tpaoox/3/WEAK51/WEAK51.txt
+NOAA / NTWC, cancelamento: https://www.tsunami.gov/events/PAAQ/2026/11/30/tpaoox/4/WEAK51/WEAK51.txt
+
+Aprenda de graça sobre inteligência artificial em https://inema.club/

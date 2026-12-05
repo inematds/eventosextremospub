@@ -1,0 +1,52 @@
+[
+  {
+    "id": "f1",
+    "fala": "Terremoto grande na região de Fiji. O maior das últimas vinte e quatro horas teve magnitude seis vírgula quatro e começou a quinhentos e setenta e um quilômetros de profundidade.",
+    "legenda": "Terremoto grande na região de Fiji. O maior das últimas 24 horas teve magnitude 6,4 e começou a 571 quilômetros de profundidade."
+  },
+  {
+    "id": "f2",
+    "fala": "Foi no dia quatro de dezembro, às sete e quinze da noite, pelo horário de Brasília. Para você ter uma ideia da diferença, compare com o próximo tremor.",
+    "legenda": "Foi no dia 04/12, às 19h15, pelo horário de Brasília. Para você ter uma ideia da diferença, compare com o próximo tremor."
+  },
+  {
+    "id": "f3",
+    "fala": "Na madrugada de cinco de dezembro, a Dorsal do Pacífico Leste registrou seis vírgula um. O epicentro também foi no oceano, mas o tremor começou a dez quilômetros de profundidade.",
+    "legenda": "Na madrugada de 05/12, a Dorsal do Pacífico Leste registrou 6,1. O epicentro também foi no oceano, mas o tremor começou a 10 quilômetros de profundidade."
+  },
+  {
+    "id": "f4",
+    "fala": "Veja no corte, com os dois pontos na mesma escala. O hipocentro é onde o terremoto começa. O epicentro fica diretamente acima dele, na superfície.",
+    "legenda": "Veja no corte, com os dois pontos na mesma escala. O hipocentro é onde o terremoto começa. O epicentro fica diretamente acima dele, na superfície."
+  },
+  {
+    "id": "f5",
+    "fala": "A magnitude indica o tamanho do terremoto. A intensidade varia de lugar para lugar. Aqui, as linhas do mapa do serviço geológico americano mostram a intensidade estimada no oceano.",
+    "legenda": "A magnitude indica o tamanho do terremoto. A intensidade varia de lugar para lugar. Aqui, as linhas do mapa do serviço geológico americano mostram a intensidade estimada no oceano."
+  },
+  {
+    "id": "f6",
+    "fala": "Até as quatro da manhã de cinco de dezembro, o catálogo registrou duzentos e oitenta e quatro terremotos em vinte e quatro horas. Nove tiveram magnitude quatro e meio ou mais.",
+    "legenda": "Até as 04h de 05/12, o catálogo registrou 284 terremotos em 24 horas. 9 tiveram magnitude 4,5 ou mais."
+  },
+  {
+    "id": "f7",
+    "fala": "Na semana, o maior foi nas Aleutas, no Alasca. Magnitude sete vírgula quatro em trinta de novembro. A NOAA emitiu um alerta de tsunami, depois rebaixado a aviso e cancelado na mesma madrugada.",
+    "legenda": "Na semana, o maior foi nas Aleutas, no Alasca. Magnitude 7,4 em 30/11. A NOAA emitiu um alerta de tsunami, depois rebaixado a aviso e cancelado na mesma madrugada."
+  },
+  {
+    "id": "f8",
+    "fala": "No mesmo dia, Chiapas, no México, teve um terremoto de magnitude seis vírgula oito. Em sete dias, o catálogo registrou seis terremotos de magnitude seis ou mais.",
+    "legenda": "No mesmo dia, Chiapas, no México, teve um terremoto de magnitude 6,8. Em 7 dias, o catálogo registrou 6 terremotos de magnitude 6 ou mais."
+  },
+  {
+    "id": "f9",
+    "fala": "De que região e de que cidade você é?",
+    "legenda": "De que região e de que cidade você é?"
+  },
+  {
+    "id": "f10",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]
