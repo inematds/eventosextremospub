@@ -1,0 +1,57 @@
+[
+  {
+    "id": "f1",
+    "fala": "Até cento e sessenta e dois vírgula oito milímetros de chuva no oeste do Paraná até sábado, prevê o Open Meteo. Se prepare. Hoje é cinco de dezembro.",
+    "legenda": "Até 162,8 mm de chuva no oeste do Paraná até sábado, prevê o Open-Meteo. Se prepare. Hoje é 5 de dezembro."
+  },
+  {
+    "id": "f2",
+    "fala": "Amanhã, o INMET tem alerta laranja de tempestade para mil duzentos e cinquenta e seis municípios do Centro-Sul, com risco de granizo e queda de árvores.",
+    "legenda": "Amanhã, o INMET tem alerta laranja de tempestade para 1.256 municípios do Centro-Sul, com risco de granizo e queda de árvores."
+  },
+  {
+    "id": "f3",
+    "fala": "No sul de Minas, o Open Meteo prevê até cento e cinquenta e um vírgula seis milímetros até sábado. O pior dia é domingo.",
+    "legenda": "No sul de Minas, o Open-Meteo prevê até 151,6 mm até sábado. O pior dia é domingo."
+  },
+  {
+    "id": "f4",
+    "fala": "No domingo, a chuva prevista chega a trinta e oito vírgula dois milímetros num ponto no leste de Mato Grosso do Sul.",
+    "legenda": "No domingo, a chuva prevista chega a 38,2 mm num ponto no leste de Mato Grosso do Sul."
+  },
+  {
+    "id": "f5",
+    "fala": "Em Manaus, pode chover oitenta e nove vírgula três milímetros até sábado, com o maior volume no domingo.",
+    "legenda": "Em Manaus, pode chover 89,3 mm até sábado, com o maior volume no domingo."
+  },
+  {
+    "id": "f6",
+    "fala": "Na segunda, rajadas previstas de até setenta e quatro vírgula cinco quilômetros por hora num ponto do interior fluminense.",
+    "legenda": "Na segunda, rajadas previstas de até 74,5 km/h num ponto do interior fluminense."
+  },
+  {
+    "id": "f7",
+    "fala": "Na quarta, o calor pode chegar a quarenta vírgula cinco graus no interior da Bahia. Tenha água por perto.",
+    "legenda": "Na quarta, o calor pode chegar a 40,5 °C no interior da Bahia. Tenha água por perto."
+  },
+  {
+    "id": "f8",
+    "fala": "Em Curitiba, a mínima prevista para domingo é de quatorze vírgula um graus. Separe um casaco.",
+    "legenda": "Em Curitiba, a mínima prevista para domingo é de 14,1 °C. Separe um casaco."
+  },
+  {
+    "id": "f9",
+    "fala": "Se a rua alagar, mude de caminho. Nunca atravesse a pé nem de carro.",
+    "legenda": "Se a rua alagar, mude de caminho. Nunca atravesse a pé nem de carro."
+  },
+  {
+    "id": "f10",
+    "fala": "De que cidade você é? Comenta aqui como está o tempo aí.",
+    "legenda": "De que cidade você é? Comenta aqui como está o tempo aí."
+  },
+  {
+    "id": "f11",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]
