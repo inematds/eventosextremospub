@@ -1,0 +1,62 @@
+[
+  {
+    "id": "f1",
+    "fala": "Mil e setenta e sete cidades em alerta de tempestade no Brasil hoje. É a previsão deste sábado, cinco de dezembro.",
+    "legenda": "1.077 cidades em alerta de tempestade no Brasil hoje. É a previsão deste sábado, 5 de dezembro."
+  },
+  {
+    "id": "f2",
+    "fala": "Nas áreas do aviso laranja, a previsão é de cinquenta a cem milímetros no dia, com risco de vento forte.",
+    "legenda": "Nas áreas do aviso laranja, a previsão é de 50 a 100 milímetros no dia, com risco de vento forte."
+  },
+  {
+    "id": "f3",
+    "fala": "Hoje, pancadas com trovoadas devem se espalhar pelo Sudeste e Centro-Oeste e alcançar o norte do Paraná.",
+    "legenda": "Hoje, pancadas com trovoadas devem se espalhar pelo Sudeste e Centro-Oeste e alcançar o norte do Paraná."
+  },
+  {
+    "id": "f4",
+    "fala": "No oeste catarinense, sudoeste do Paraná e oeste gaúcho, as pancadas de hoje devem ser isoladas.",
+    "legenda": "No oeste catarinense, sudoeste do Paraná e oeste gaúcho, as pancadas de hoje devem ser isoladas."
+  },
+  {
+    "id": "f5",
+    "fala": "Em Teresina, a máxima prevista é de trinta e oito vírgula oito graus hoje e quarenta vírgula dois graus na segunda.",
+    "legenda": "Em Teresina, a máxima prevista é de 38,8 graus hoje e 40,2 graus na segunda."
+  },
+  {
+    "id": "f6",
+    "fala": "Amanhã, a baixa pressão deve concentrar nuvens carregadas no Sul. Atenção ao risco de temporais localizados.",
+    "legenda": "Amanhã, a baixa pressão deve concentrar nuvens carregadas no Sul. Atenção ao risco de temporais localizados."
+  },
+  {
+    "id": "f7",
+    "fala": "Na segunda e na terça, a previsão mantém chuva no Sudeste e Centro-Oeste, com risco de temporais na terça.",
+    "legenda": "Na segunda e na terça, a previsão mantém chuva no Sudeste e Centro-Oeste, com risco de temporais na terça."
+  },
+  {
+    "id": "f8",
+    "fala": "Na quarta à tarde, uma frente fria ligada a um ciclone extratropical deve avançar pelo oeste do Sul.",
+    "legenda": "Na quarta à tarde, uma frente fria ligada a um ciclone extratropical deve avançar pelo oeste do Sul."
+  },
+  {
+    "id": "f9",
+    "fala": "Se você está nessa região, atenção ao risco de vendavais e chuva intensa até a madrugada de quinta.",
+    "legenda": "Se você está nessa região, atenção ao risco de vendavais e chuva intensa até a madrugada de quinta."
+  },
+  {
+    "id": "f10",
+    "fala": "A umidade da Amazônia deve manter pancadas de sexta a domingo em partes do Sul, Sudeste e Centro-Oeste.",
+    "legenda": "A umidade da Amazônia deve manter pancadas de sexta a domingo em partes do Sul, Sudeste e Centro-Oeste."
+  },
+  {
+    "id": "f11",
+    "fala": "De onde você está assistindo? E como está o tempo aí agora? Comenta aqui.",
+    "legenda": "De onde você está assistindo? E como está o tempo aí agora? Comenta aqui."
+  },
+  {
+    "id": "f12",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]
