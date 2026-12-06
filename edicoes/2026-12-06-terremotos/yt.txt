@@ -1,0 +1,18 @@
+Terremoto grande na Indonésia, magnitude 5,6 | 06/12/2026
+
+Na edição de 06/12/2026, o maior terremoto das últimas 24 horas no catálogo do USGS ocorreu ao norte da ilha de Madura, na Indonésia, às 03h03 de Brasília. Magnitude 5,6 e profundidade de 588,668 km. Na coleta das 04h de Brasília, o catálogo trazia 261 terremotos, dos quais 13 com magnitude 4,5 ou maior.
+
+De 29/11 a 06/12, o USGS catalogou 121 terremotos de magnitude 4,5 ou maior. Cinco tiveram magnitude 6,0 ou maior. Entre os destaques estão Fiji (6,4 em 04/12, 571 km de profundidade), a Dorsal do Pacífico Leste (6,1 em 05/12, 10 km) e, em 30/11, as Ilhas Aleutas (7,4) e Chiapas, no México (6,8). As datas e os horários do boletim seguem Brasília.
+
+Nas Aleutas, a NOAA emitiu um alerta de tsunami às 00h14 de 30/11, reduziu para aviso às 01h15 e cancelou o aviso às 02h00. As linhas do ShakeMap mostram intensidade estimada.
+
+USGS · Indonésia: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug1q
+USGS · Últimas 24 h: https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson
+USGS · Últimos 7 dias: https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_week.geojson
+USGS · Fiji: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufsm
+USGS · Dorsal do Pacífico Leste: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufvn/shakemap
+USGS · Aleutas: https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5/shakemap
+USGS · Chiapas: https://earthquake.usgs.gov/earthquakes/eventpage/us6000uei4/shakemap
+NOAA · Boletim final das Aleutas: https://www.tsunami.gov/events/PAAQ/2026/11/30/tpaoox/4/WEAK51/WEAK51.txt
+
+Aprenda de graça sobre inteligência artificial em https://inema.club.

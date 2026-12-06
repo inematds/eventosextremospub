@@ -1,0 +1,52 @@
+[
+  {
+    "id": "f1",
+    "fala": "Terremoto grande na Indonésia. O maior das últimas vinte e quatro horas teve magnitude cinco vírgula seis e começou a quase quinhentos e oitenta e nove quilômetros de profundidade.",
+    "legenda": "Terremoto grande na Indonésia. O maior das últimas 24 horas teve magnitude 5,6 e começou a quase 589 quilômetros de profundidade."
+  },
+  {
+    "id": "f2",
+    "fala": "Foi na madrugada de seis de dezembro, às três e três pelo horário de Brasília. No mapa, o epicentro fica no mar, ao norte da ilha de Madura.",
+    "legenda": "Foi na madrugada de 06/12, às 03h03 pelo horário de Brasília. No mapa, o epicentro fica no mar, ao norte da ilha de Madura."
+  },
+  {
+    "id": "f3",
+    "fala": "Nas últimas vinte e quatro horas, o serviço geológico dos Estados Unidos catalogou duzentos e sessenta e um terremotos. Treze chegaram a magnitude quatro vírgula cinco ou mais.",
+    "legenda": "Nas últimas 24 horas, o serviço geológico dos Estados Unidos catalogou 261 terremotos. 13 chegaram a magnitude 4,5 ou mais."
+  },
+  {
+    "id": "f4",
+    "fala": "Olhe o corte do subsolo. O tremor de seis vírgula quatro na região de Fiji, no dia quatro, também começou muito fundo. Já o de seis vírgula um na Dorsal do Pacífico Leste, no dia cinco, começou a dez quilômetros da superfície.",
+    "legenda": "Olhe o corte do subsolo. O tremor de 6,4 na região de Fiji, no dia 04, também começou muito fundo. Já o de 6,1 na Dorsal do Pacífico Leste, no dia 05, começou a 10 quilômetros da superfície."
+  },
+  {
+    "id": "f5",
+    "fala": "A magnitude indica o tamanho do terremoto. A intensidade indica quanto o chão treme em cada lugar. Veja as linhas do ShakeMap do serviço geológico americano para o tremor da Dorsal.",
+    "legenda": "A magnitude indica o tamanho do terremoto. A intensidade indica quanto o chão treme em cada lugar. Veja as linhas do ShakeMap do USGS para o tremor da Dorsal."
+  },
+  {
+    "id": "f6",
+    "fala": "O maior dos últimos sete dias foi de sete vírgula quatro nas Ilhas Aleutas, no Alasca, em trinta de novembro. A agência americana emitiu um alerta de tsunami, reduziu para aviso e cancelou na mesma madrugada, no horário de Brasília.",
+    "legenda": "O maior dos últimos 7 dias foi de 7,4 nas Ilhas Aleutas, no Alasca, em 30/11. A NOAA emitiu um alerta de tsunami, reduziu para aviso e cancelou na mesma madrugada, no horário de Brasília."
+  },
+  {
+    "id": "f7",
+    "fala": "No mesmo dia, Chiapas, no México, registrou seis vírgula oito. No mapa, as cores mostram a intensidade estimada. Foi o segundo maior da semana.",
+    "legenda": "No mesmo dia, Chiapas, no México, registrou 6,8. No mapa, as cores mostram a intensidade estimada. Foi o 2º maior da semana."
+  },
+  {
+    "id": "f8",
+    "fala": "Ao todo, foram cinco terremotos de magnitude seis ou mais em sete dias, nessa janela encerrada às quatro da manhã de seis de dezembro.",
+    "legenda": "Ao todo, foram 5 terremotos de magnitude 6 ou mais em 7 dias, nessa janela encerrada às 04h de 06/12."
+  },
+  {
+    "id": "f9",
+    "fala": "De que região e de que cidade você é?",
+    "legenda": "De que região e de que cidade você é?"
+  },
+  {
+    "id": "f10",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]
