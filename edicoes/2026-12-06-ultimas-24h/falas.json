@@ -1,0 +1,62 @@
+[
+ {
+  "id": "f1",
+  "fala": "Domingo, seis de dezembro de dois mil e vinte e seis. Mais de noventa milímetros no Amazonas e aviso laranja de tempestade em mil duzentos e cinquenta e seis municípios.",
+  "legenda": "Domingo, 6 de dezembro de 2026. Mais de 90 milímetros no Amazonas e aviso laranja de tempestade em 1.256 municípios."
+ },
+ {
+  "id": "f2",
+  "fala": "Em São Paulo de Olivença, um pluviômetro mediu noventa e dois vírgula quatro milímetros em vinte e quatro horas.",
+  "legenda": "Em São Paulo de Olivença, um pluviômetro mediu 92,4 milímetros em 24 horas."
+ },
+ {
+  "id": "f3",
+  "fala": "Em União de Minas, um pluviômetro marcou setenta e seis milímetros.",
+  "legenda": "Em União de Minas, um pluviômetro marcou 76 milímetros."
+ },
+ {
+  "id": "f4",
+  "fala": "Em Rio Verde, Goiás, o pluviômetro Céu Azul marcou cinquenta e dois vírgula dois milímetros.",
+  "legenda": "Em Rio Verde, Goiás, o pluviômetro Céu Azul marcou 52,2 milímetros."
+ },
+ {
+  "id": "f5",
+  "fala": "No aeroporto de Foz do Iguaçu, rajada de quarenta e oito quilômetros por hora.",
+  "legenda": "No aeroporto de Foz do Iguaçu, rajada de 48 quilômetros por hora."
+ },
+ {
+  "id": "f6",
+  "fala": "Ontem, o satélite registrou quatrocentas e seis detecções de calor no Maranhão. No Brasil, mil setecentas e quarenta detecções.",
+  "legenda": "Ontem, o satélite registrou 406 detecções de calor no Maranhão. No Brasil, 1.740 detecções."
+ },
+ {
+  "id": "f7",
+  "fala": "E hoje? O aviso laranja do Inmet indica possibilidade de granizo e rajadas de até cem quilômetros por hora.",
+  "legenda": "E hoje? O aviso laranja do INMET indica possibilidade de granizo e rajadas de até 100 quilômetros por hora."
+ },
+ {
+  "id": "f8",
+  "fala": "Amanhã, o Inmet tem aviso amarelo de tempestade. Em Manaus, previsão de quarenta e quatro vírgula nove milímetros.",
+  "legenda": "Amanhã, o INMET tem aviso amarelo de tempestade. Em Manaus, previsão de 44,9 milímetros."
+ },
+ {
+  "id": "f9",
+  "fala": "Os próximos sete dias. Segunda deve ter a maior soma nas capitais. O Norte lidera na previsão, e Teresina pode chegar a quarenta vírgula seis graus.",
+  "legenda": "Os próximos 7 dias. Segunda deve ter a maior soma nas capitais. O Norte lidera na previsão, e Teresina pode chegar a 40,6 graus."
+ },
+ {
+  "id": "f10",
+  "fala": "Volumes somados. quatorze mil novecentos e quarenta e três milímetros nos pluviômetros em vinte e quatro horas. Nas capitais, novecentos e quarenta e quatro milímetros previstos.",
+  "legenda": "Volumes somados. 14.943 milímetros nos pluviômetros em 24 horas. Nas capitais, 944 milímetros previstos."
+ },
+ {
+  "id": "f11",
+  "fala": "De que região e de que cidade você é? Comenta aqui.",
+  "legenda": "De que região e de que cidade você é? Comenta aqui."
+ },
+ {
+  "id": "f12",
+  "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+  "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+ }
+]
