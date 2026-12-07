@@ -1,0 +1,52 @@
+[
+  {
+    "id": "f1",
+    "fala": "Piauí pode passar de quarenta graus nesta segunda-feira, sete de dezembro de dois mil e vinte e seis.",
+    "legenda": "Piauí pode passar de 40 graus nesta segunda-feira, 7 de dezembro de 2026."
+  },
+  {
+    "id": "f2",
+    "fala": "Uma faixa de instabilidade favorece pancadas do Norte ao Centro-Sul. Já no Nordeste, onde chove menos, o calor fica entre trinta e cinco e quarenta graus.",
+    "legenda": "Uma faixa de instabilidade favorece pancadas do Norte ao Centro-Sul. Já no Nordeste, onde chove menos, o calor fica entre 35 e 40 graus."
+  },
+  {
+    "id": "f3",
+    "fala": "No Norte, a chuva pode apertar em pontos do Amazonas, no centro-sul do Pará e no extremo norte do Amapá.",
+    "legenda": "No Norte, a chuva pode apertar em pontos do Amazonas, no centro-sul do Pará e no extremo norte do Amapá."
+  },
+  {
+    "id": "f4",
+    "fala": "As pancadas podem apertar no centro de Mato Grosso. Em Mato Grosso do Sul, a chuva mais forte pode pegar do centro ao leste do estado.",
+    "legenda": "As pancadas podem apertar no centro de Mato Grosso. Em Mato Grosso do Sul, a chuva mais forte pode pegar do centro ao leste do estado."
+  },
+  {
+    "id": "f5",
+    "fala": "No Sudeste, atenção ao oeste paulista, à capital e ao litoral. No Brasil, o aviso de tempestade do Instituto Nacional de Meteorologia abrange oitocentos e trinta e dois municípios.",
+    "legenda": "No Sudeste, atenção ao oeste paulista, à capital e ao litoral. No Brasil, o aviso de tempestade do INMET abrange 832 municípios."
+  },
+  {
+    "id": "f6",
+    "fala": "No Sul, tem pancadas no Paraná, mas boa parte do Rio Grande do Sul segue com tempo seco nesta segunda.",
+    "legenda": "No Sul, tem pancadas no Paraná, mas boa parte do Rio Grande do Sul segue com tempo seco nesta segunda."
+  },
+  {
+    "id": "f7",
+    "fala": "Na terça, a serra catarinense deve amanhecer com mínimas de seis a oito graus. No litoral, Florianópolis começa com dezenove graus.",
+    "legenda": "Na terça, a serra catarinense deve amanhecer com mínimas de 6 a 8 graus. No litoral, Florianópolis começa com 19 graus."
+  },
+  {
+    "id": "f8",
+    "fala": "Até domingo, a previsão é de bastante chuva no Sul. Nos próximos quinze dias, a tendência de chuva frequente pede atenção.",
+    "legenda": "Até domingo, a previsão é de bastante chuva no Sul. Nos próximos 15 dias, a tendência de chuva frequente pede atenção."
+  },
+  {
+    "id": "f9",
+    "fala": "De onde você está assistindo? E como está o tempo aí agora? Comenta aqui.",
+    "legenda": "De onde você está assistindo? E como está o tempo aí agora? Comenta aqui."
+  },
+  {
+    "id": "f10",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]
