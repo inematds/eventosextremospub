@@ -1,0 +1,62 @@
+[
+  {
+    "id": "f1",
+    "fala": "Segunda-feira, sete de dezembro. Maragogi marcou cento e noventa e quatro milímetros em vinte e quatro horas. Hoje, seiscentos e vinte e três municípios têm aviso laranja de tempestade.",
+    "legenda": "Segunda-feira, 7 de dezembro. Maragogi marcou 194 milímetros em 24 horas. Hoje, 623 municípios têm aviso laranja de tempestade."
+  },
+  {
+    "id": "f2",
+    "fala": "A leitura foi às cinco horas e vinte da manhã, no pluviômetro do centro de Maragogi.",
+    "legenda": "A leitura foi às 5h20 da manhã, no pluviômetro do centro de Maragogi."
+  },
+  {
+    "id": "f3",
+    "fala": "No interior paulista, Rio das Pedras marcou cento e cinquenta e dois milímetros.",
+    "legenda": "No interior paulista, Rio das Pedras marcou 152 milímetros."
+  },
+  {
+    "id": "f4",
+    "fala": "Em Santa Cruz do Sul, o temporal derrubou tendas. O Hospital Santa Cruz atendeu cinco feridos.",
+    "legenda": "Em Santa Cruz do Sul, o temporal derrubou tendas. O Hospital Santa Cruz atendeu 5 feridos."
+  },
+  {
+    "id": "f5",
+    "fala": "Em Mato Grosso do Sul, Mundo Novo marcou cento e dezoito milímetros.",
+    "legenda": "Em Mato Grosso do Sul, Mundo Novo marcou 118 milímetros."
+  },
+  {
+    "id": "f6",
+    "fala": "Novo Airão, no Amazonas, teve setenta e nove milímetros. Domingo, o satélite detectou mil cento e trinta e quatro focos de calor no Brasil.",
+    "legenda": "Novo Airão, no Amazonas, teve 79 milímetros. Domingo, o satélite detectou 1.134 focos de calor no Brasil."
+  },
+  {
+    "id": "f7",
+    "fala": "E hoje? Na área laranja, o Instituto Nacional de Meteorologia prevê granizo e rajadas de até cem quilômetros por hora.",
+    "legenda": "E hoje? Na área laranja, o Instituto Nacional de Meteorologia prevê granizo e rajadas de até 100 quilômetros por hora."
+  },
+  {
+    "id": "f8",
+    "fala": "Amanhã, três mil e oitenta e sete municípios entram em aviso amarelo de tempestade.",
+    "legenda": "Amanhã, 3.087 municípios entram em aviso amarelo de tempestade."
+  },
+  {
+    "id": "f9",
+    "fala": "Os próximos sete dias. Domingo deve concentrar mais chuva nas capitais. O Norte deve liderar. Teresina pode passar dos quarenta graus.",
+    "legenda": "Os próximos 7 dias. Domingo deve concentrar mais chuva nas capitais. O Norte deve liderar. Teresina pode passar dos 40 graus."
+  },
+  {
+    "id": "f10",
+    "fala": "Volumes somados. Os pluviômetros somaram vinte e sete mil oitocentos e setenta milímetros em vinte e quatro horas. Nas capitais, a previsão de sete dias soma oitocentos e oitenta e dois milímetros.",
+    "legenda": "Volumes somados. Os pluviômetros somaram 27.870 milímetros em 24 horas. Nas capitais, a previsão de 7 dias soma 882 milímetros."
+  },
+  {
+    "id": "f11",
+    "fala": "De que região e de que cidade você é? Comenta aqui.",
+    "legenda": "De que região e de que cidade você é? Comenta aqui."
+  },
+  {
+    "id": "f12",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]

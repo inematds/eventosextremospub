@@ -1,0 +1,18 @@
+# Notícias e avisos · 07/12/2026
+
+Janela da edição de 06/12 às 05h30 a 07/12 às 05h30, em Brasília. As validades dos avisos também estão no horário de Brasília.
+
+| Data e hora | Fato | Fonte |
+|---|---|---|
+| 06/12, 09h14 | O briefing de domingo concentrou o monitoramento hidrológico em São Paulo, Rio de Janeiro e centro-sul de Minas Gerais. Previa pancadas fortes com potencial de enxurrada e alagamento. | [CEMADEN/CENAD](https://www.gov.br/cemaden/pt-br/assuntos/briefing-cemaden-cenad/06-12-2026-briefing-cemaden-cenad) |
+| 06/12, válido 12h–23h | Boletim de temporais isolados para Santa Catarina priorizava Extremo Oeste, Oeste, Meio-Oeste, Planaltos Sul e Litoral Sul. Previa chuva intensa em pontos, granizo e rajadas. | [Epagri/Ciram](https://ciram.epagri.sc.gov.br/index.php/2026/12/06/temporais-isolados-entre-a-tarde-e-a-noite-de-domingo/) |
+| 06/12, 16h58 | Para a segunda-feira, risco hidrológico moderado nas regiões intermediárias de Presidente Prudente, Marília, Bauru e Campinas (SP) e Pouso Alegre (MG), devido à previsão de pancadas isoladas. | [CEMADEN](https://www.gov.br/cemaden/pt-br/assuntos/riscos-geo-hidrologicos/07-12-2026-previsao-de-riscos-geo-hidrologicos) |
+| 06/12, 18h55 e 20h23 | Temporal derrubou tendas no autódromo de Santa Cruz do Sul (RS) e a etapa da Fórmula Truck foi cancelada. O Hospital Santa Cruz atendeu 5 feridos, segundo a MetSul. Este número corresponde aos atendimentos nesse hospital. | [MetSul](https://metsul.com/2026-12-06-temporal-formula-truck/) e [CNN Brasil](https://www.cnnbrasil.com.br/nacional/sul/rs/etapa-da-formula-truck-e-cancelada-no-rs-apos-tempestade-varrer-autodromo/). |
+| 06/12, manhã em Manaus | Em Parintins, média de PM2,5 de 87,0 µg/m³ em 24 h, na rodada QUALIAR-UFAM das 08h. O boletim também registra risco de exposição a fumaça. | [Ministério Público de Contas do Amazonas](https://mpc.am.gov.br/2026/12/boletim-de-06-de-dezembro-monitoramento-ambiental/). |
+| 06/12, dia civil UTC | GOES-19 detectou 1.134 focos de calor no Brasil, com 344 no Maranhão e 315 no Pará. | INPE Queimadas, `bruto/inpe_focos_diario_br_20261206.csv`. |
+| 07/12, 04h50–05h20 | Pluviômetros mediram, em 24 h, 194,51 mm em Maragogi (AL), 152,8 mm em Rio das Pedras (SP), 127,4 mm em Alto Piquiri (PR), 118 mm em Mundo Novo (MS) e 79,2 mm em Novo Airão (AM). | CEMADEN, `bruto/cemaden_getJson2_todas_ufs.json`. Horário e sensor por município em `dados.md`. |
+| 07/12, 00h00–23h59 | Aviso laranja para 623 municípios em áreas de PR, SP, MS, MG e GO. Possibilidade de granizo e rajadas entre 60 e 100 km/h. Aviso amarelo de tempestade vigente para 2.400 municípios, com possível sobreposição de áreas. | [INMET 56616](https://avisos.inmet.gov.br/56616), [INMET 56614](https://avisos.inmet.gov.br/56614) e `bruto/inmet_avisos_ativos.json`. |
+| 08/12, 00h00–23h59 | Aviso amarelo de tempestade para 3.087 municípios de 18 UFs, com rajadas de 40 a 60 km/h e possibilidade de granizo. | [INMET 56617](https://avisos.inmet.gov.br/56617) e `bruto/inmet_avisos_ativos.json`. |
+| Coleta de 07/12 às 05h30 | São Paulo tem 14,6 mm previstos na segunda, 07/12, e 15,5 mm na terça, 08/12. | Open-Meteo, `bruto/openmeteo_capitais_3d.json`. |
+
+A busca cobriu temporais, granizo, vento, inundação, deslizamento, seca, calor, frio e fumaça. Em Santa Cruz do Sul, o vídeo usa o total atendido no hospital identificado pela MetSul. Os números publicados para a cidade têm recortes e horários diferentes. O relato de alerta extremo no Vale do Ribeira apareceu em um espelho não oficial e ficou fora. Nas páginas de aviso que não abriram na leitura web, os detalhes foram conferidos no bruto oficial do INMET.

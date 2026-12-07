@@ -1,0 +1,8 @@
+Clima 24 h 07/12: 194 mm em Maragogi e 623 municípios em alerta laranja
+Maragogi (AL): 194 mm em 24 h no pluviômetro do Centro. Fonte: CEMADEN.
+O CEMADEN também registrou 152 mm em Rio das Pedras (SP), 118 mm em Mundo Novo (MS) e 79 mm em Novo Airão (AM).
+Em Santa Cruz do Sul (RS), o temporal derrubou tendas no autódromo e o Hospital Santa Cruz atendeu 5 feridos. Fontes: MetSul e CNN Brasil.
+O GOES-19 detectou 1.134 focos de calor no Brasil em 06/12 UTC. Fonte: INPE Queimadas.
+INMET: aviso laranja para 623 municípios na segunda, com possibilidade de granizo e rajadas de até 100 km/h, e aviso amarelo para 3.087 municípios na terça.
+Open-Meteo: maior soma diária de chuva nas capitais prevista para domingo, 13/12. Teresina pode passar dos 40 °C.
+Soma dos pluviômetros: 27.870 mm·estação em 24 h (CEMADEN). Previsão de 882 mm somados nos pontos das capitais em 7 dias (Open-Meteo).
