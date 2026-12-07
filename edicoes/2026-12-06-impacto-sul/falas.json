@@ -1,0 +1,47 @@
+[
+  {
+    "id": "f1",
+    "fala": "Enxurrada empilha dois veículos em Paranavaí hoje. É o Impacto Sul deste domingo, seis de dezembro.",
+    "legenda": "Enxurrada empilha 2 veículos em Paranavaí hoje. É o Impacto Sul deste domingo, 6 de dezembro."
+  },
+  {
+    "id": "f2",
+    "fala": "No noroeste do Paraná, a água tomou a rua e arrastou veículos. Se a rua estiver alagada, não atravesse.",
+    "legenda": "No noroeste do Paraná, a água tomou a rua e arrastou veículos. Se a rua estiver alagada, não atravesse."
+  },
+  {
+    "id": "f3",
+    "fala": "Em Santa Cruz do Sul, parte da estrutura do autódromo caiu. Os bombeiros atenderam feridos. Também caiu granizo em pontos do Rio Grande do Sul.",
+    "legenda": "Em Santa Cruz do Sul, parte da estrutura do autódromo caiu. Os bombeiros atenderam feridos. Também caiu granizo em pontos do Rio Grande do Sul."
+  },
+  {
+    "id": "f4",
+    "fala": "Áreas de instabilidade concentraram chuva forte em pontos isolados. Nesta noite, o Instituto Nacional de Meteorologia mantém avisos nos três estados até perto da meia-noite.",
+    "legenda": "Áreas de instabilidade concentraram chuva forte em pontos isolados. Nesta noite, o Instituto Nacional de Meteorologia mantém avisos nos 3 estados até perto da meia-noite."
+  },
+  {
+    "id": "f5",
+    "fala": "Na segunda, deve chover menos no geral. Porto Alegre e Florianópolis ficam em aviso amarelo, com até cinquenta milímetros no dia na área do aviso.",
+    "legenda": "Na segunda, deve chover menos no geral. Porto Alegre e Florianópolis ficam em aviso amarelo, com até 50 mm no dia na área do aviso."
+  },
+  {
+    "id": "f6",
+    "fala": "No Paraná, Paranavaí segue em aviso laranja na segunda. Na área do alerta, o vento pode chegar a cem quilômetros por hora.",
+    "legenda": "No Paraná, Paranavaí segue em aviso laranja na segunda. Na área do alerta, o vento pode chegar a 100 km/h."
+  },
+  {
+    "id": "f7",
+    "fala": "Atenção à quarta-feira. Vendaval e chuva forte podem voltar aos três estados. Em Curitiba, a previsão para quarta é de cerca de quarenta e dois milímetros.",
+    "legenda": "Atenção à quarta-feira. Vendaval e chuva forte podem voltar aos 3 estados. Em Curitiba, a previsão para quarta é de cerca de 42 mm."
+  },
+  {
+    "id": "f8",
+    "fala": "De que cidade do Sul você está assistindo? E como está o tempo aí agora? Comenta aqui.",
+    "legenda": "De que cidade do Sul você está assistindo? E como está o tempo aí agora? Comenta aqui."
+  },
+  {
+    "id": "f9",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]
