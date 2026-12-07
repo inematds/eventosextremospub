@@ -1,0 +1,62 @@
+[
+  {
+    "id": "f1",
+    "fala": "A chuva pode chegar a trezentos milímetros no oeste do Sul até dia quatorze. Previsão desta segunda, sete de dezembro.",
+    "legenda": "A chuva pode chegar a 300 milímetros no oeste do Sul até dia 14. Previsão desta segunda, 7 de dezembro."
+  },
+  {
+    "id": "f2",
+    "fala": "A projeção aponta de duzentos a trezentos milímetros em pontos do oeste do Sul, com a chuva ganhando força a partir de quarta.",
+    "legenda": "A projeção aponta de 200 a 300 milímetros em pontos do oeste do Sul, com a chuva ganhando força a partir de quarta."
+  },
+  {
+    "id": "f3",
+    "fala": "Hoje, o Sul deve ter sol entre nuvens, pancadas isoladas e máximas perto de trinta graus. Pode ter temporal no Paraná.",
+    "legenda": "Hoje, o Sul deve ter sol entre nuvens, pancadas isoladas e máximas perto de 30 graus. Pode ter temporal no Paraná."
+  },
+  {
+    "id": "f4",
+    "fala": "Hoje, o Inmet alerta para tempestades em oitocentas e trinta e duas cidades, do Paraná a áreas do Sudeste e Centro-Oeste.",
+    "legenda": "Hoje, o INMET alerta para tempestades em 832 cidades, do Paraná a áreas do Sudeste e Centro-Oeste."
+  },
+  {
+    "id": "f5",
+    "fala": "Amanhã, podem ocorrer pancadas com trovoadas no Sudeste, no Centro-Oeste e no norte do Paraná.",
+    "legenda": "Amanhã, podem ocorrer pancadas com trovoadas no Sudeste, no Centro-Oeste e no norte do Paraná."
+  },
+  {
+    "id": "f6",
+    "fala": "Na quarta, uma frente fria ligada a um ciclone deve encontrar ar quente e úmido da Amazônia e reforçar a chuva no Sul.",
+    "legenda": "Na quarta, uma frente fria ligada a um ciclone deve encontrar ar quente e úmido da Amazônia e reforçar a chuva no Sul."
+  },
+  {
+    "id": "f7",
+    "fala": "Atenção no oeste gaúcho, no oeste e meio-oeste catarinense e no sudoeste e oeste do Paraná.",
+    "legenda": "Atenção no oeste gaúcho, no oeste e meio-oeste catarinense e no sudoeste e oeste do Paraná."
+  },
+  {
+    "id": "f8",
+    "fala": "Nessas áreas, pode ter granizo e vendavais. Se você estiver na rua, procure abrigo quando a tempestade se aproximar.",
+    "legenda": "Nessas áreas, pode ter granizo e vendavais. Se você estiver na rua, procure abrigo quando a tempestade se aproximar."
+  },
+  {
+    "id": "f9",
+    "fala": "De sexta a domingo, as pancadas devem se espalhar pelo Sul e podem ser mais fortes no oeste.",
+    "legenda": "De sexta a domingo, as pancadas devem se espalhar pelo Sul e podem ser mais fortes no oeste."
+  },
+  {
+    "id": "f10",
+    "fala": "Com o solo encharcado, aumenta o risco de enxurradas e deslizamentos no fim de semana.",
+    "legenda": "Com o solo encharcado, aumenta o risco de enxurradas e deslizamentos no fim de semana."
+  },
+  {
+    "id": "f11",
+    "fala": "De onde você está assistindo? E como está o tempo aí agora? Comenta aqui.",
+    "legenda": "De onde você está assistindo? E como está o tempo aí agora? Comenta aqui."
+  },
+  {
+    "id": "f12",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]
