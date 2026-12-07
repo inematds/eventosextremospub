@@ -1,0 +1,57 @@
+[
+  {
+    "id": "f1",
+    "fala": "Atenção, noroeste gaúcho. Até duzentos e quarenta vírgula oito milímetros de chuva previstos até segunda, segundo o Open Meteo. Se prepare. Hoje é sete de dezembro.",
+    "legenda": "Atenção, noroeste gaúcho. Até 240,8 mm de chuva previstos até segunda, segundo o Open-Meteo. Se prepare. Hoje é 7 de dezembro."
+  },
+  {
+    "id": "f2",
+    "fala": "Nesse ponto, o pico previsto é no domingo, com cinquenta e sete vírgula nove milímetros. A chuva ganha força já na sexta.",
+    "legenda": "Nesse ponto, o pico previsto é no domingo, com 57,9 mm. A chuva ganha força já na sexta."
+  },
+  {
+    "id": "f3",
+    "fala": "Quarta tem alerta laranja no Sul e em Mato Grosso do Sul. O Instituto Nacional de Meteorologia lista mil e sessenta e quatro municípios com risco de tempestade.",
+    "legenda": "Quarta tem alerta laranja no Sul e em Mato Grosso do Sul. O Instituto Nacional de Meteorologia lista 1.064 municípios com risco de tempestade."
+  },
+  {
+    "id": "f4",
+    "fala": "Em Porto Alegre, o modelo prevê cinquenta e seis vírgula um milímetros só no domingo. Atenção às ruas que costumam alagar.",
+    "legenda": "Em Porto Alegre, o modelo prevê 56,1 mm só no domingo. Atenção às ruas que costumam alagar."
+  },
+  {
+    "id": "f5",
+    "fala": "No Norte, Manaus pode somar setenta e seis milímetros até segunda. Quinta é o dia com mais chuva prevista na capital.",
+    "legenda": "No Norte, Manaus pode somar 76 mm até segunda. Quinta é o dia com mais chuva prevista na capital."
+  },
+  {
+    "id": "f6",
+    "fala": "Na quinta, o modelo indica rajadas de até setenta vírgula dois quilômetros por hora num ponto do interior do Rio de Janeiro.",
+    "legenda": "Na quinta, o modelo indica rajadas de até 70,2 km/h num ponto do interior do Rio de Janeiro."
+  },
+  {
+    "id": "f7",
+    "fala": "Em Teresina, o calor pode chegar a quarenta vírgula quatro graus na segunda. Tenha água por perto.",
+    "legenda": "Em Teresina, o calor pode chegar a 40,4 °C na segunda. Tenha água por perto."
+  },
+  {
+    "id": "f8",
+    "fala": "Na quarta, Curitiba pode amanhecer com quinze vírgula dois graus. Separe um casaco.",
+    "legenda": "Na quarta, Curitiba pode amanhecer com 15,2 °C. Separe um casaco."
+  },
+  {
+    "id": "f9",
+    "fala": "Se a rua alagar, mude de caminho. Nunca atravesse a pé nem de carro.",
+    "legenda": "Se a rua alagar, mude de caminho. Nunca atravesse a pé nem de carro."
+  },
+  {
+    "id": "f10",
+    "fala": "De que cidade você é? Comenta aqui como está o tempo aí.",
+    "legenda": "De que cidade você é? Comenta aqui como está o tempo aí."
+  },
+  {
+    "id": "f11",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]

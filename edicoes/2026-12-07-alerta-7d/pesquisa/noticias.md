@@ -1,0 +1,7 @@
+# Fontes consultadas em 07/12/2026
+
+- **MetSul, 07/12/2026, 11h29.** Prevê chuva frequente e localmente intensa sobretudo na metade norte do Rio Grande do Sul na segunda metade da semana. Destaca domingo 13 e segunda 14 como a janela de maior risco, com possibilidade de enxurradas e alagamentos. Os totais da MetSul cobrem outros períodos. O número da manchete é o do Open-Meteo para 8 a 14/12. https://metsul.com/2026-12-07-alerta-chuv-rs/
+- **MetSul, 06/12/2026, 19h29.** Indica aumento da instabilidade na quarta 9 e novo reforço na sexta 11, com risco de chuva intensa na metade norte gaúcha. https://metsul.com/2026-12-06-tempo-chuva-semana/
+- **Climatempo, 07/12/2026, 10h22.** Para terça 8, prevê instabilidades com risco de temporais no Sul e chuva forte em pontos do Sudeste e Centro-Oeste. https://www.climatempo.com.br/noticia/primavera/previsao-brasil-08-12-calor-abafamento-e-temporais-marcam-a-previsao-do-tempo-desta-terca-feira-no-brasil
+- **INMET, coleta de 07/12/2026 às 14h de Brasília.** Aviso laranja de tempestade 56629 (id_aviso 28840), válido na quarta 9. Foram contados 1.064 códigos municipais únicos em PR, SC, RS e MS. O boletim inclui risco de granizo. Fonte primária https://apiprevmet3.inmet.gov.br/avisos/ativos e cópia em `pesquisa/bruto/inmet_avisos_ativos.json`.
+- **Defesa Civil Nacional, orientação pública consultada em 07/12/2026.** Evitar atravessar vias alagadas. https://www.gov.br/mdr/pt-br/noticias/conheca-medidas-de-autoprotecao-que-a-populacao-deve-tomar-em-casos-de-chuvas-intensas/
