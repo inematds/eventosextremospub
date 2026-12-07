@@ -1,0 +1,47 @@
+[
+  {
+    "id": "f1",
+    "fala": "Terremoto grande. O tremor mais forte das últimas vinte e quatro horas foi de magnitude cinco vírgula seis, perto da costa de Papua-Nova Guiné.",
+    "legenda": "Terremoto grande. O tremor mais forte das últimas 24 horas foi de magnitude 5,6, perto da costa de Papua-Nova Guiné."
+  },
+  {
+    "id": "f2",
+    "fala": "No dia seis de dezembro, às nove e vinte e um da manhã no horário de Brasília, o tremor começou a dez quilômetros de profundidade, na região das ilhas D’Entrecasteaux.",
+    "legenda": "No dia 06/12, às 9h21 da manhã no horário de Brasília, o tremor começou a 10 quilômetros de profundidade, na região das ilhas D’Entrecasteaux."
+  },
+  {
+    "id": "f3",
+    "fala": "O serviço geológico dos Estados Unidos catalogou duzentos e dezesseis terremotos em vinte e quatro horas. Dezoito chegaram a quatro e meio ou mais, incluindo dois de cinco vírgula dois, na Indonésia e perto da Nova Caledônia.",
+    "legenda": "O Serviço Geológico dos Estados Unidos catalogou 216 terremotos em 24 horas. 18 chegaram a 4,5 ou mais, incluindo 2 de 5,2, na Indonésia e perto da Nova Caledônia."
+  },
+  {
+    "id": "f4",
+    "fala": "Veja o corte. O tremor de magnitude seis vírgula quatro na região de Fiji, no dia quatro de dezembro, começou a quinhentos e setenta e um quilômetros de profundidade. No dia cinco, o de seis vírgula um na Dorsal do Pacífico Leste começou a dez quilômetros.",
+    "legenda": "Veja o corte. O tremor de magnitude 6,4 na região de Fiji, no dia 04/12, começou a 571 quilômetros de profundidade. No dia 05/12, o de 6,1 na Dorsal do Pacífico Leste começou a 10 quilômetros."
+  },
+  {
+    "id": "f5",
+    "fala": "Magnitude mede o tamanho do terremoto. Intensidade diz quanto o solo treme em cada lugar. As linhas do mapa do serviço geológico mostram a intensidade estimada para o terremoto da Dorsal, em pleno oceano.",
+    "legenda": "Magnitude mede o tamanho do terremoto. Intensidade diz quanto o solo treme em cada lugar. As linhas do mapa do Serviço Geológico mostram a intensidade estimada para o terremoto da Dorsal, em pleno oceano."
+  },
+  {
+    "id": "f6",
+    "fala": "Já perto de Tosya, na Turquia, o terremoto de magnitude cinco vírgula quatro de três de dezembro teve catorze relatos de percepção no serviço geológico americano até a consulta.",
+    "legenda": "Já perto de Tosya, na Turquia, o terremoto de magnitude 5,4 de 03/12 teve 14 relatos de percepção no Serviço Geológico americano até a consulta."
+  },
+  {
+    "id": "f7",
+    "fala": "Em sete dias, foram cento e dezessete terremotos de quatro e meio ou mais. Três chegaram a seis. O maior foi de seis vírgula oito, em Chiapas, no México, em trinta de novembro.",
+    "legenda": "Em 7 dias, foram 117 terremotos de 4,5 ou mais. 3 chegaram a 6,0. O maior foi de 6,8, em Chiapas, no México, em 30/11."
+  },
+  {
+    "id": "f8",
+    "fala": "De que região e de que cidade você é?",
+    "legenda": "De que região e de que cidade você é?"
+  },
+  {
+    "id": "f9",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]

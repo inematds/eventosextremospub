@@ -1,0 +1,18 @@
+Terremoto grande | M 5,6 em Papua-Nova Guiné | 07/12/2026
+
+Boletim de 07/12/2026, com coleta às 04h no horário de Brasília. O USGS catalogou 216 terremotos nas últimas 24 horas, 18 de magnitude 4,5 ou mais. O maior ocorreu na região das ilhas D’Entrecasteaux, em Papua-Nova Guiné, em 06/12 às 09h21 BRT. Magnitude 5,6, a 10 km de profundidade. Houve também dois de magnitude 5,2, na Indonésia e ao largo da Nova Caledônia, em 06/12.
+
+Em sete dias, o USGS catalogou 117 terremotos de magnitude 4,5 ou mais. Três chegaram a 6,0 ou mais. Chiapas, México, teve magnitude 6,8 em 30/11, a 138,61 km de profundidade. Na região de Fiji, o M 6,4 de 04/12 em Brasília ocorreu a 571 km. Na Dorsal do Pacífico Leste, o M 6,1 de 05/12 ocorreu a 10 km. Perto de Tosya, na Turquia, o M 5,4 de 03/12 tinha 14 relatos de percepção no USGS até a consulta. Os contornos dos ShakeMaps mostram intensidade estimada.
+
+Fontes oficiais do USGS
+Catálogo de 24 h: https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson
+Catálogo de 7 dias: https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_week.geojson
+Papua-Nova Guiné: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug3j
+Indonésia: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug4r
+Nova Caledônia: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug3n
+Fiji: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufsm
+Dorsal do Pacífico Leste: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufvn
+Tosya: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufap
+Chiapas: https://earthquake.usgs.gov/earthquakes/eventpage/us6000uei4
+
+Aprenda de graça sobre inteligência artificial em https://inema.club.
