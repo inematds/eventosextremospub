@@ -1,0 +1,62 @@
+[
+  {
+    "id": "f1",
+    "fala": "Terça-feira, oito de dezembro. Cruzeiro do Sul registrou cento e vinte e três vírgula dois milímetros. São Paulo teve desalojados. Amanhã tem aviso laranja.",
+    "legenda": "Terça-feira, 8 de dezembro. Cruzeiro do Sul registrou 123,2 milímetros. São Paulo teve desalojados. Amanhã tem aviso laranja."
+  },
+  {
+    "id": "f2",
+    "fala": "Em Regente Feijó, cinco pessoas ficaram desalojadas. Em Monte Mor, o rio Capivari transbordou.",
+    "legenda": "Em Regente Feijó, 5 pessoas ficaram desalojadas. Em Monte Mor, o rio Capivari transbordou."
+  },
+  {
+    "id": "f3",
+    "fala": "A estação gaúcha do Cemaden mediu essa chuva em vinte e quatro horas.",
+    "legenda": "A estação gaúcha do Cemaden mediu essa chuva em 24 horas."
+  },
+  {
+    "id": "f4",
+    "fala": "Em Mineiros, Goiás, o Cemaden mediu oitenta e quatro vírgula oito milímetros.",
+    "legenda": "Em Mineiros, Goiás, o Cemaden mediu 84,8 milímetros."
+  },
+  {
+    "id": "f5",
+    "fala": "Calçoene, no Amapá, registrou oitenta milímetros em vinte e quatro horas.",
+    "legenda": "Calçoene, no Amapá, registrou 80 milímetros em 24 horas."
+  },
+  {
+    "id": "f6",
+    "fala": "Na segunda, o satélite detectou seiscentos e sessenta e quatro focos no Maranhão. No Brasil, foram mil novecentas e setenta e duas detecções.",
+    "legenda": "Na segunda, o satélite detectou 664 focos no Maranhão. No Brasil, foram 1.972 detecções."
+  },
+  {
+    "id": "f7",
+    "fala": "E hoje? Aviso amarelo do Inmet para três mil e oitenta e sete municípios. Em São Paulo, deve chover hoje e amanhã.",
+    "legenda": "E hoje? Aviso amarelo do INMET para 3.087 municípios. Em São Paulo, deve chover hoje e amanhã."
+  },
+  {
+    "id": "f8",
+    "fala": "Amanhã, aviso laranja no Sul e em parte de Mato Grosso do Sul. Pode ter granizo e vento de até cem quilômetros por hora.",
+    "legenda": "Amanhã, aviso laranja no Sul e em parte de Mato Grosso do Sul. Pode ter granizo e vento de até 100 quilômetros por hora."
+  },
+  {
+    "id": "f9",
+    "fala": "Os próximos sete dias. Segunda deve ser mais chuvosa nas capitais. O Norte deve somar mais chuva. Teresina pode passar dos quarenta graus.",
+    "legenda": "Os próximos 7 dias. Segunda deve ser mais chuvosa nas capitais. O Norte deve somar mais chuva. Teresina pode passar dos 40 graus."
+  },
+  {
+    "id": "f10",
+    "fala": "Volumes somados. Os pluviômetros somaram doze mil duzentos e onze milímetros em vinte e quatro horas. A previsão soma novecentos e dois milímetros nas capitais em sete dias.",
+    "legenda": "Volumes somados. Os pluviômetros somaram 12.211 milímetros em 24 horas. A previsão soma 902 milímetros nas capitais em 7 dias."
+  },
+  {
+    "id": "f11",
+    "fala": "De que região e de que cidade você é? Comenta aqui.",
+    "legenda": "De que região e de que cidade você é? Comenta aqui."
+  },
+  {
+    "id": "f12",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]

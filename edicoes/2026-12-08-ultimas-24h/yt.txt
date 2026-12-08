@@ -1,0 +1,7 @@
+Clima 24 h 08/12 | 123,2 mm no RS, desalojados em SP e aviso laranja
+Regente Feijó (SP): 5 pessoas desalojadas. Em Monte Mor, o Rio Capivari transbordou. Fontes: CNN Brasil e Agência Brasil, 07/12.
+Cemaden: 123,2 mm em Cruzeiro do Sul (RS), 84,8 mm em Mineiros (GO) e 80 mm em Calçoene (AP), por pluviômetro em 24 h.
+INPE Queimadas: o GOES-19 detectou 664 focos de calor no Maranhão e 1.972 no Brasil em 07/12 UTC.
+INMET: aviso amarelo para 3.087 municípios em 08/12. Na quarta, aviso laranja para 1.064 municípios do Sul e de MS, com risco de granizo e vento de até 100 km/h.
+Open-Meteo: São Paulo tem chuva prevista hoje e amanhã. Nas capitais, segunda (14/12) deve ter a maior soma diária, o Norte lidera a soma prevista e Teresina pode chegar a 40,4 °C.
+Soma dos pluviômetros em 24 h: 12.211 mm·estação (Cemaden). Previsão de 7 dias: 902 mm somados nas 27 capitais (Open-Meteo).
