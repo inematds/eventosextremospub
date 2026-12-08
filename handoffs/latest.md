@@ -3,7 +3,7 @@
 Cada linha é um assunto em andamento: leia o snapshot do assunto que for continuar. Gravado por handoff-grava.py.
 
 <!-- handoff-indice:inicio -->
-- `painel-semanal` · handoffs/history/2026-11-29T073935Z-painel-semanal.md · 29/11 04:39
+- `previsao-do-dia` · handoffs/history/2026-12-08T140226Z-previsao-do-dia.md · 08/12 11:02
 <!-- handoff-indice:fim -->
 
 ## Parados (sem handoff há mais de 3 dias)
@@ -11,6 +11,7 @@ Cada linha é um assunto em andamento: leia o snapshot do assunto que for contin
 Fora dos abertos: o /prime não lista. Gravar um handoff com o mesmo slug volta o assunto para os abertos; `--fechado` tira daqui. Snapshots continuam em handoffs/history/.
 
 <!-- handoff-parados:inicio -->
+- `painel-semanal` · handoffs/history/2026-11-29T073935Z-painel-semanal.md · 29/11 04:39
 - `filme-blender-claude` · handoffs/history/2026-11-28T194425Z-filme-blender-claude.md · 28/11 16:44
 - `placar-ia-2027` · handoffs/history/2026-11-28T085955Z-placar-ia-2027.md · 28/11 05:59
 - `rede-inema-parceiros` · handoffs/history/2026-11-28T082425Z-rede-inema-parceiros.md · 28/11 05:24
@@ -39,12 +40,11 @@ Fora dos abertos: o /prime não lista. Gravar um handoff com o mesmo slug volta 
 - `refaz-viral-queimadas-itaipu` · handoffs/history/2026-10-15T185758Z-refaz-viral-queimadas-itaipu.md · 15/10 15:57
 - `queimadas-reel-3d` · handoffs/history/2026-10-15T180233Z-queimadas-reel-3d.md · 15/10 15:02
 - `itaipu-ruptura` · handoffs/history/2026-10-15T120855Z-itaipu-ruptura.md · 15/10 09:08
-- `previsao-do-dia` · handoffs/history/2026-10-15T100300Z-previsao-do-dia.md · 15/10 07:03
 - `clima24h-2026-10-15` · handoffs/history/2026-10-15T095957Z-clima24h-2026-10-15.md · 15/10 06:59
 <!-- handoff-parados:fim -->
 
 ---
 
-Mais recente: `handoffs/history/2026-11-29T073935Z-painel-semanal.md` — 2026-11-29 — Proposta de painel semanal (falhas, lições, recusas, o que foi criado)
+Mais recente: `handoffs/history/2026-12-08T140226Z-previsao-do-dia.md` — previsao-do-dia (revisão do Short 08/12/2026)
 
 O conteúdo de cada trabalho fica no snapshot citado: abra o do assunto que for continuar (o /prime faz isso).
