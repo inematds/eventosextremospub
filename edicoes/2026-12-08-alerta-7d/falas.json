@@ -1,0 +1,57 @@
+[
+  {
+    "id": "f1",
+    "fala": "Atenção, oeste do Paraná. Até sessenta e um vírgula sete milímetros de chuva previstos amanhã, quarta, pelo Open Meteo. Se prepare. Hoje é oito de dezembro.",
+    "legenda": "Atenção, oeste do Paraná. Até 61,7 mm de chuva previstos amanhã, quarta, pelo Open-Meteo. Se prepare. Hoje é 8 de dezembro."
+  },
+  {
+    "id": "f2",
+    "fala": "Amanhã, o INMET tem alerta laranja de tempestade com risco de granizo no Sul e em Mato Grosso do Sul. Na quinta, outro alerta laranja abrange trezentos e sessenta e seis municípios.",
+    "legenda": "Amanhã, o INMET tem alerta laranja de tempestade com risco de granizo no Sul e em Mato Grosso do Sul. Na quinta, outro alerta laranja abrange 366 municípios."
+  },
+  {
+    "id": "f3",
+    "fala": "Na sexta, o Open Meteo prevê até sessenta e cinco vírgula cinco milímetros num ponto do oeste catarinense.",
+    "legenda": "Na sexta, o Open-Meteo prevê até 65,5 mm num ponto do oeste catarinense."
+  },
+  {
+    "id": "f4",
+    "fala": "Na segunda, um ponto do noroeste gaúcho pode receber oitenta e três vírgula quatro milímetros só nesse dia.",
+    "legenda": "Na segunda, um ponto do noroeste gaúcho pode receber 83,4 mm só nesse dia."
+  },
+  {
+    "id": "f5",
+    "fala": "No norte do Amapá, o modelo prevê cinquenta e três vírgula quatro milímetros num ponto, também na segunda.",
+    "legenda": "No norte do Amapá, o modelo prevê 53,4 mm num ponto, também na segunda."
+  },
+  {
+    "id": "f6",
+    "fala": "Na segunda, rajadas podem chegar a sessenta e oito vírgula oito quilômetros por hora num ponto do leste sul-mato-grossense.",
+    "legenda": "Na segunda, rajadas podem chegar a 68,8 km/h num ponto do leste sul-mato-grossense."
+  },
+  {
+    "id": "f7",
+    "fala": "Na segunda, atenção ao calor no interior do Piauí. A previsão chega a quarenta e dois vírgula um graus.",
+    "legenda": "Na segunda, atenção ao calor no interior do Piauí. A previsão chega a 42,1 °C."
+  },
+  {
+    "id": "f8",
+    "fala": "Na terça, um ponto da serra gaúcha pode amanhecer com treze vírgula sete graus.",
+    "legenda": "Na terça, um ponto da serra gaúcha pode amanhecer com 13,7 °C."
+  },
+  {
+    "id": "f9",
+    "fala": "Se a rua alagar, mude de caminho. Com vento forte, fique longe de árvores.",
+    "legenda": "Se a rua alagar, mude de caminho. Com vento forte, fique longe de árvores."
+  },
+  {
+    "id": "f10",
+    "fala": "Como está o clima na sua cidade? Comenta aqui.",
+    "legenda": "Como está o clima na sua cidade? Comenta aqui."
+  },
+  {
+    "id": "f11",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]

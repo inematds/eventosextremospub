@@ -1,0 +1,181 @@
+{
+ "dias": [
+  "2026-12-08",
+  "2026-12-09",
+  "2026-12-10",
+  "2026-12-11",
+  "2026-12-12",
+  "2026-12-13",
+  "2026-12-14"
+ ],
+ "por_dia": [
+  {
+   "dia": "2026-12-08",
+   "soma_chuva_mm": 87.6,
+   "por_regiao_mm": {
+    "N": 24.1,
+    "NE": 17.4,
+    "CO": 20.2,
+    "SE": 14.9,
+    "S": 11.0
+   },
+   "capitais_ge_30mm": [],
+   "tmax_media": 30.4,
+   "tmax_pico": [
+    38.8,
+    "Teresina"
+   ]
+  },
+  {
+   "dia": "2026-12-09",
+   "soma_chuva_mm": 143.5,
+   "por_regiao_mm": {
+    "N": 24.3,
+    "NE": 15.0,
+    "CO": 15.6,
+    "SE": 30.7,
+    "S": 57.9
+   },
+   "capitais_ge_30mm": [
+    "Porto Alegre"
+   ],
+   "tmax_media": 30.2,
+   "tmax_pico": [
+    37.1,
+    "Teresina"
+   ]
+  },
+  {
+   "dia": "2026-12-10",
+   "soma_chuva_mm": 114.4,
+   "por_regiao_mm": {
+    "N": 26.8,
+    "NE": 29.8,
+    "CO": 22.1,
+    "SE": 17.7,
+    "S": 18.0
+   },
+   "capitais_ge_30mm": [],
+   "tmax_media": 31.1,
+   "tmax_pico": [
+    38.2,
+    "Teresina"
+   ]
+  },
+  {
+   "dia": "2026-12-11",
+   "soma_chuva_mm": 144.8,
+   "por_regiao_mm": {
+    "N": 40.2,
+    "NE": 30.3,
+    "CO": 17.8,
+    "SE": 24.1,
+    "S": 32.4
+   },
+   "capitais_ge_30mm": [],
+   "tmax_media": 30.9,
+   "tmax_pico": [
+    37.9,
+    "Teresina"
+   ]
+  },
+  {
+   "dia": "2026-12-12",
+   "soma_chuva_mm": 119.1,
+   "por_regiao_mm": {
+    "N": 34.4,
+    "NE": 29.2,
+    "CO": 10.2,
+    "SE": 14.5,
+    "S": 30.8
+   },
+   "capitais_ge_30mm": [],
+   "tmax_media": 30.6,
+   "tmax_pico": [
+    38.3,
+    "Teresina"
+   ]
+  },
+  {
+   "dia": "2026-12-13",
+   "soma_chuva_mm": 129.8,
+   "por_regiao_mm": {
+    "N": 34.6,
+    "NE": 11.8,
+    "CO": 12.6,
+    "SE": 12.8,
+    "S": 58.0
+   },
+   "capitais_ge_30mm": [
+    "Porto Alegre"
+   ],
+   "tmax_media": 31.1,
+   "tmax_pico": [
+    39.8,
+    "Teresina"
+   ]
+  },
+  {
+   "dia": "2026-12-14",
+   "soma_chuva_mm": 179.8,
+   "por_regiao_mm": {
+    "N": 64.8,
+    "NE": 22.5,
+    "CO": 28.1,
+    "SE": 8.6,
+    "S": 55.8
+   },
+   "capitais_ge_30mm": [
+    "Porto Alegre"
+   ],
+   "tmax_media": 31.4,
+   "tmax_pico": [
+    40.4,
+    "Teresina"
+   ]
+  }
+ ],
+ "soma_7d_mm": 919.0,
+ "soma_7d_por_regiao_mm": {
+  "N": 249.2,
+  "NE": 156.0,
+  "CO": 126.6,
+  "SE": 123.3,
+  "S": 263.9
+ },
+ "acumulado_7d_top": [
+  [
+   "Porto Alegre",
+   113.9
+  ],
+  [
+   "Curitiba",
+   83.6
+  ],
+  [
+   "Florianópolis",
+   66.4
+  ],
+  [
+   "Manaus",
+   62.5
+  ],
+  [
+   "São Paulo",
+   56.6
+  ],
+  [
+   "Campo Grande",
+   49.1
+  ],
+  [
+   "Palmas",
+   47.1
+  ],
+  [
+   "Belo Horizonte",
+   45.4
+  ]
+ ],
+ "rotulo": "soma da chuva prevista nas 27 capitais (mm somados), Open-Meteo best_match; não é lâmina média do país"
+}
