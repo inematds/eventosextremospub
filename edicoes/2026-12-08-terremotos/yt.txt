@@ -1,0 +1,19 @@
+Terremoto grande | 08/12/2026 | 4 tremores de magnitude 5,0 em 24 horas
+
+Na coleta de 08/12/2026 às 04h BRT, o USGS registrava 224 terremotos nas últimas 24 horas, 15 deles de magnitude 4,5 ou mais. Os quatro de magnitude 5,0 ocorreram no norte do Chile, perto de Lombok (Indonésia) e ao largo de Tonga em 07/12, e perto de Kokopo (Papua-Nova Guiné) em 08/12.
+
+De 01/12 a 08/12, o catálogo reuniu 110 terremotos de magnitude 4,5 ou mais. Entre os destaques, região de Fiji (04/12, magnitude 6,4 e 571 km de profundidade), sul da Dorsal do Pacífico Leste (05/12, magnitude 6,1 e 10 km de profundidade) e Tosya, Turquia (03/12, magnitude 5,4 e 14 relatos de percepção recebidos pelo USGS). Datas e horários de Brasília.
+
+Fontes oficiais
+USGS 24 h https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson
+USGS 7 dias https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_week.geojson
+Chile https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug9m
+Lombok https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugww
+Tonga https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugx6
+Kokopo https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugxt
+Fiji https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufsm
+Dorsal, ShakeMap https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufvn/shakemap/intensity
+Tosya, relatos https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufap/dyfi/intensity
+
+Aprenda de graça sobre inteligência artificial no inema.club.
+https://inema.club/

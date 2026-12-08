@@ -1,0 +1,52 @@
+[
+  {
+    "id": "f1",
+    "fala": "Oito de dezembro de dois mil e vinte e seis. Terremoto grande. Em vinte e quatro horas, quatro terremotos chegaram à magnitude cinco, do Chile à Indonésia.",
+    "legenda": "08/12/2026. Terremoto grande. Em 24 horas, 4 terremotos chegaram à magnitude 5,0, do Chile à Indonésia."
+  },
+  {
+    "id": "f2",
+    "fala": "Em sete de dezembro, o tremor no norte do Chile começou a quase cento e sete quilômetros de profundidade. Em Lombok, na Indonésia, outro de magnitude cinco começou a dez quilômetros.",
+    "legenda": "Em 07/12, o tremor no norte do Chile começou a quase 107 quilômetros de profundidade. Em Lombok, na Indonésia, outro de magnitude 5,0 começou a 10 quilômetros."
+  },
+  {
+    "id": "f3",
+    "fala": "Também no dia sete, houve um de magnitude cinco ao largo de Tonga. Já no dia oito, outro de mesma magnitude ocorreu perto de Kokopo, na Papua-Nova Guiné. As datas são pelo horário de Brasília.",
+    "legenda": "Também no dia 07/12, houve um de magnitude 5,0 ao largo de Tonga. Já no dia 08/12, outro de mesma magnitude ocorreu perto de Kokopo, na Papua-Nova Guiné. As datas são pelo horário de Brasília."
+  },
+  {
+    "id": "f4",
+    "fala": "No total, o serviço geológico dos Estados Unidos catalogou duzentos e vinte e quatro terremotos em vinte e quatro horas. Quinze chegaram a quatro vírgula cinco ou mais. As linhas no mapa mostram os limites das placas tectônicas.",
+    "legenda": "No total, o serviço geológico dos Estados Unidos catalogou 224 terremotos em 24 horas. 15 chegaram a 4,5 ou mais. As linhas no mapa mostram os limites das placas tectônicas."
+  },
+  {
+    "id": "f5",
+    "fala": "No balanço de sete dias, foram cento e dez terremotos de magnitude quatro vírgula cinco ou mais. Dois passaram de seis: um perto de Fiji e outro no sul da Dorsal do Pacífico Leste.",
+    "legenda": "No balanço de 7 dias, foram 110 terremotos de magnitude 4,5 ou mais. 2 passaram de 6: um perto de Fiji e outro no sul da Dorsal do Pacífico Leste."
+  },
+  {
+    "id": "f6",
+    "fala": "Veja onde os dois começaram. Em quatro de dezembro, o de Fiji foi de magnitude seis vírgula quatro, a quinhentos e setenta e um quilômetros de profundidade. No dia cinco, o da Dorsal teve magnitude seis vírgula um, a dez quilômetros.",
+    "legenda": "Veja onde os 2 começaram. Em 04/12, o de Fiji foi de magnitude 6,4, a 571 quilômetros de profundidade. No dia 05/12, o da Dorsal teve magnitude 6,1, a 10 quilômetros."
+  },
+  {
+    "id": "f7",
+    "fala": "A magnitude é uma só para cada terremoto. A intensidade muda de lugar para lugar. Na Dorsal, estas linhas do ShakeMap mostram a intensidade estimada no fundo do oceano.",
+    "legenda": "A magnitude é uma só para cada terremoto. A intensidade muda de lugar para lugar. Na Dorsal, estas linhas do ShakeMap mostram a intensidade estimada no fundo do oceano."
+  },
+  {
+    "id": "f8",
+    "fala": "Em três de dezembro, o terremoto perto de Tosya, na Turquia, foi de magnitude cinco vírgula quatro. Catorze pessoas enviaram relatos de percepção ao serviço geológico dos Estados Unidos.",
+    "legenda": "Em 03/12, o terremoto perto de Tosya, na Turquia, foi de magnitude 5,4. 14 pessoas enviaram relatos de percepção ao serviço geológico dos Estados Unidos."
+  },
+  {
+    "id": "f9",
+    "fala": "De que região e de que cidade você é?",
+    "legenda": "De que região e de que cidade você é?"
+  },
+  {
+    "id": "f10",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]
