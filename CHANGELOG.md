@@ -1,3 +1,8 @@
+## 08/12/2026 — Um terremoto por dia
+
+- Pedido do Nei: "nos eventos extremos eu quero apenas um terremoto por dia". O vigia não gera alerta se o diário do dia já começou ou se outro alerta do dia já está na fila; o diário das 04h pula se um alerta do dia já entrou na fila. Evento barrado fica marcado como visto.
+- Testes novos em `auto/test_sismos.py` (10 passam).
+
 ## 01/12/2026 — Terremoto grande aprovado e automatizado
 
 - Piloto com avatar aprovado, x3 4186, publicação a partir de 06:15 no lives10 e redes.

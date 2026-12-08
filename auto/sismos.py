@@ -71,6 +71,19 @@ def enfileirado(origem):
         return con.execute('SELECT id FROM itens WHERE canal=? AND origem=?', ('lives10', origem)).fetchone()
 
 
+def terremoto_do_dia(dia, exceto=None):
+    """Um Terremoto grande por dia (Nei, 08/12/2026). Devolve o nome da edição que já ocupa o dia.
+
+    Conta o diário que já começou (a pasta existe) e qualquer alerta do dia que já entrou na fila do x3.
+    `exceto` é a pasta do próprio alerta, para a retomada de uma tentativa que falhou."""
+    for p in sorted((RAIZ / 'edicoes').glob(f'{dia}-terremotos*')):
+        if exceto and p.name == Path(exceto).name:
+            continue
+        if p.name == f'{dia}-terremotos' or enfileirado('clima/' + p.name):
+            return p.name
+    return None
+
+
 def vigiar(a):
     estado = Path(a.estado)
     estado.parent.mkdir(parents=True, exist_ok=True)
@@ -100,6 +113,14 @@ def vigiar(a):
             chave = f'{eid}-n{nivel(e)}'
             ed = Path(anterior.get('edicoes', {}).get(chave, RAIZ / f'edicoes/{dia}-terremotos-alerta-{ident}'))
             print(f'Alerta: {eid}, magnitude {e["properties"].get("mag")}, nível {nivel(e)}', flush=True)
+            ocupado = terremoto_do_dia(dia, exceto=ed)
+            if ocupado:
+                # Já tem o terremoto de hoje: registra o evento sem vídeo; o diário seguinte cobre os últimos dias.
+                print(f'Sem vídeo: o terremoto de hoje já é {ocupado}', flush=True)
+                if not a.dry_run:
+                    anterior['vistos'][eid] = nivel(e)
+                    salvar(estado, anterior)
+                continue
             if a.dry_run:
                 continue
             anterior.setdefault('edicoes', {})[chave] = str(ed)
@@ -124,12 +145,15 @@ def main():
     g.add_argument('--coletar', type=Path)
     g.add_argument('--vigiar', action='store_true')
     g.add_argument('--item', help='consulta local por origem, sem APIs')
+    g.add_argument('--alerta-do-dia', metavar='AAAA-MM-DD', help='imprime o alerta do dia já na fila (o diário então não sai)')
     p.add_argument('--estado', default=str(RAIZ / 'auto/sismos-estado.json'))
     p.add_argument('--fixture')
     p.add_argument('--dry-run', action='store_true')
     a = p.parse_args()
     if a.quando:
         print(quando())
+    elif a.alerta_do_dia:
+        print(terremoto_do_dia(a.alerta_do_dia, exceto=f'{a.alerta_do_dia}-terremotos') or '')
     elif a.item:
         item = enfileirado(a.item)
         print(item[0] if item else '')

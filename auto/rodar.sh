@@ -54,6 +54,10 @@ else flock -w 10800 8 || { echo "outra rodada segurou a trava por horas"; fim oc
 export PATH="$HOME/.local/bin:$HOME/.npm-global/bin:$PATH" DISPLAY="${DISPLAY:-:99}"
 echo "=== $(date '+%F %T') $ROT $DIA"
 grep -qx "$DIA$(case "$MODO" in semana|alerta|mundo|dia|previsao|sul|terremotos|sismo-alerta) echo " $MODO";; esac)" "$RAIZ/auto/pular.txt" 2>/dev/null && { echo "pulado (auto/pular.txt)"; fim sem_pauta --motivo "pulado (auto/pular.txt)"; exit 0; }
+if [ "$MODO" = terremotos ]; then  # um Terremoto grande por dia (Nei, 08/12/2026): alerta do dia já na fila = sem diário
+  JA=$(python3 "$RAIZ/auto/sismos.py" --alerta-do-dia "$DIA" 2>/dev/null || true)
+  [ -n "$JA" ] && { echo "pulado: o terremoto de hoje já é $JA"; fim sem_pauta --motivo "um terremoto por dia: já saiu $JA"; exit 0; }
+fi
 BOT="$HOME/projetos/refazvideo/ferramentas/enviar_bot_v3.mjs"
 DRY=""; [ "${SEM_BOT:-}" = 1 ] && DRY=--dry-run
 DATA_BR=$(date -d "$DIA" +%d/%m/%Y)

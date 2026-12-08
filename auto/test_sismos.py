@@ -79,6 +79,29 @@ class SismosTest(unittest.TestCase):
                 run.assert_not_called()
             self.assertEqual(antes,estado.read_bytes())
 
+    def test_um_terremoto_por_dia_alerta_nao_sai_se_diario_ja_comecou(self):
+        with tempfile.TemporaryDirectory() as td:
+            estado=Path(td)/'estado.json'
+            sismos.salvar(estado,{'vistos':{},'tentativas':{}})
+            dia=datetime.now(sismos.TZ).strftime('%Y-%m-%d')
+            (Path(td)/f'edicoes/{dia}-terremotos').mkdir(parents=True)
+            args=argparse.Namespace(estado=str(estado),fixture=None,dry_run=False)
+            with patch.object(sismos,'RAIZ',Path(td)), patch.object(sismos,'obter',return_value={'features':[evento()]}), patch.object(sismos.time,'time',return_value=10000), patch.object(sismos,'enfileirado',return_value=None), patch.object(sismos.subprocess,'run') as run:
+                sismos.vigiar(args)
+                run.assert_not_called()
+            self.assertEqual(json.loads(estado.read_text())['vistos'],{'usnovo':1})  # não volta amanhã como alerta
+
+    def test_um_terremoto_por_dia_segundo_alerta_e_diario(self):
+        with tempfile.TemporaryDirectory() as td:
+            dia='2026-12-08'
+            for nome in (f'{dia}-terremotos-alerta-a-n1', f'{dia}-terremotos-alerta-b-n1'):
+                (Path(td)/'edicoes'/nome).mkdir(parents=True)
+            fila=lambda origem: (1,) if origem.endswith('alerta-a-n1') else None
+            with patch.object(sismos,'RAIZ',Path(td)), patch.object(sismos,'enfileirado',side_effect=fila):
+                self.assertEqual(sismos.terremoto_do_dia(dia, exceto=f'{dia}-terremotos'), f'{dia}-terremotos-alerta-a-n1')  # diário pula
+                self.assertEqual(sismos.terremoto_do_dia(dia, exceto=Path(td)/f'edicoes/{dia}-terremotos-alerta-b-n1'), f'{dia}-terremotos-alerta-a-n1')
+                self.assertIsNone(sismos.terremoto_do_dia(dia, exceto=Path(td)/f'edicoes/{dia}-terremotos-alerta-a-n1'))  # retomada do próprio alerta
+
 
 if __name__=='__main__':
     unittest.main()

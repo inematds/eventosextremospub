@@ -102,6 +102,8 @@ Aprovação de 01/12/2026 registrada em `edicoes/2026-12-01-terremotos/APROVADO_
 4. ⚙️ Avatar do Nei pelo estúdio HeyGen e composição pelo fluxo existente.
 5. ⚙️ `auto/sismos.py --quando` escolhe o próximo horário entre 06:15 e 21:15. Fila x3 no lives10 e Instagram/TikTok Eventos Extremos. Edição já no x3 não é regenerada.
 6. ⚙️ `clima-sismo-alertas.timer` → `auto/sismos.py --vigiar`, a cada 5 min após a consulta anterior. Dispara para evento nas últimas 2h com M≥6,5, flag tsunami ou PAGER laranja/vermelho, inclusive escalada. Flag tsunami exige confirmação do alerta no NOAA antes de narrar. Primeira consulta apenas registra o histórico. Falha não consome o evento; nova tentativa após 30 min, reaproveitando a edição.
+**Um terremoto por dia (Nei, 08/12/2026):** só sai um vídeo de Terremoto grande por dia. Se o diário das 04h já começou, o alerta do dia não vira vídeo (o evento fica registrado e entra no diário seguinte). Se um alerta já entrou na fila antes das 04h, o diário do dia não sai (`auto/sismos.py --alerta-do-dia <dia>`).
+
 7. 🧠 `python3 -m unittest discover -s auto -p test_sismos.py` verifica horários, repetição, escalada, simulação e retomada sem consumir alertas que falharam. `python3 auto/sismos.py --vigiar --dry-run` confere o feed sem gerar vídeo.
 
 Instalação: copiar `auto/systemd/clima-terremotos.*` e `clima-sismo-alertas.*` para `~/.config/systemd/user/`, rodar `systemctl --user daemon-reload` e `systemctl --user enable --now clima-terremotos.timer clima-sismo-alertas.timer`. Estado local em `auto/sismos-estado.json`, fora do git. A geração e a publicação podem atrasar conforme as filas existentes; a aprovação não depende de nova confirmação diária.
