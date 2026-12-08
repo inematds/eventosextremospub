@@ -1,0 +1,52 @@
+[
+  {
+    "id": "f1",
+    "fala": "Vento acima de oitenta quilômetros por hora deixou estragos em Santa Cruz do Sul. É o Impacto Sul desta segunda, sete de dezembro.",
+    "legenda": "Vento acima de 80 km/h deixou estragos em Santa Cruz do Sul. É o Impacto Sul desta segunda, 7 de dezembro."
+  },
+  {
+    "id": "f2",
+    "fala": "A avaliação de hoje mostra os danos. Parte da estrutura do autódromo caiu. Granizo e vento castigaram lavouras de tabaco e milho.",
+    "legenda": "A avaliação de hoje mostra os danos. Parte da estrutura do autódromo caiu. Granizo e vento castigaram lavouras de tabaco e milho."
+  },
+  {
+    "id": "f3",
+    "fala": "Em Paranavaí, a enxurrada arrastou carros. Choveu forte de madrugada no norte paranaense e no leste gaúcho. Evite atravessar ruas alagadas.",
+    "legenda": "Em Paranavaí, a enxurrada arrastou carros. Choveu forte de madrugada no norte paranaense e no leste gaúcho. Evite atravessar ruas alagadas."
+  },
+  {
+    "id": "f4",
+    "fala": "Em Piracicaba, em São Paulo, a cheia encobriu ruas e cercou casas. No Sul, o El Niño favorece mais chuva.",
+    "legenda": "Em Piracicaba, em São Paulo, a cheia encobriu ruas e cercou casas. No Sul, o El Niño favorece mais chuva."
+  },
+  {
+    "id": "f5",
+    "fala": "Tempestades já avançam pela Argentina. Entre terça e quarta, a instabilidade deve chegar ao Rio Grande do Sul, inclusive à metade sul.",
+    "legenda": "Tempestades já avançam pela Argentina. Entre terça e quarta, a instabilidade deve chegar ao Rio Grande do Sul, inclusive à metade sul."
+  },
+  {
+    "id": "f6",
+    "fala": "No Paraná, o aviso de chuva intensa cobre duzentos e dez municípios nesta noite, até meia-noite. Amanhã, Curitiba pode ter três milímetros.",
+    "legenda": "No Paraná, o aviso de chuva intensa cobre 210 municípios nesta noite, até meia-noite. Amanhã, Curitiba pode ter 3 mm."
+  },
+  {
+    "id": "f7",
+    "fala": "Em Florianópolis, a máxima pode chegar a vinte e sete graus amanhã. Porto Alegre pode ter vinte e oito graus amanhã e quinze milímetros na quarta.",
+    "legenda": "Em Florianópolis, a máxima pode chegar a 27 °C amanhã. Porto Alegre pode ter 28 °C amanhã e 15 mm na quarta."
+  },
+  {
+    "id": "f8",
+    "fala": "Na quarta, o aviso laranja prevê até cem quilômetros por hora em áreas dos três estados. A partir de sexta, aumenta o risco de cheias.",
+    "legenda": "Na quarta, o aviso laranja prevê até 100 km/h em áreas dos 3 estados. A partir de sexta, aumenta o risco de cheias."
+  },
+  {
+    "id": "f9",
+    "fala": "De que cidade do Sul você está assistindo? E como está o tempo aí agora? Comenta aqui.",
+    "legenda": "De que cidade do Sul você está assistindo? E como está o tempo aí agora? Comenta aqui."
+  },
+  {
+    "id": "f10",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]
