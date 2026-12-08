@@ -26,7 +26,7 @@ alerta em panorama longo. Se não há confirmação, diga isso; nunca inventar r
 3. falas.json no formato do modelo: id, fala por extenso e legenda com algarismos.
 Abertura com data dd/mm/aaaa na tela e fato forte confirmado. "Terremoto grande" na manchete.
 Trate por você, nunca tu. Nunca a palavra morte/morto/óbito; use vítimas quando confirmadas.
-Nunca termo de alívio em tragédia. Pergunta: "De que região e de que cidade você é?".
+Nunca termo de alívio em tragédia. Pergunta: "Como está o clima na sua cidade?".
 Fecho: "No inema ponto club você pode aprender de graça sobre inteligência artificial e se
 preparar para o futuro. É direto na internet." No alerta mantenha fatos e orientação concisos.
 

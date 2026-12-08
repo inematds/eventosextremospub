@@ -26,7 +26,7 @@ Raiz do projeto: {RAIZ} (leia CLAUDE.md e README.md antes de tudo; as Lessons do
    - f1 abre com a data por extenso + os 2 ou 3 fatos mais fortes da semana no mundo (gancho com número).
    - falas do meio: um evento por fala, com número, país e lugar, do mais grave ao menos grave; diga quando foi ("na quinta", "desde domingo").
    - uma fala "E agora?" com o que continua em andamento ou o que vem (tempestade prevista, alerta oficial vigente), dito como previsão.
-   - penúltima: "De que região e de que cidade você é? Comenta aqui."
+   - penúltima: "Como está o clima na sua cidade? Comenta aqui."
    - última, sempre: "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet." com legenda "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet." (card: "APRENDA IA" / "inema.club").
    - CTA só o inema.club (nunca "segue o canal", "se inscreva"). Tratar por "você", nunca "tu/teu/tua/ti". Tragédia: nunca termo positivo ou de alívio ("por sorte", "felizmente", "ainda bem", "melhor", "boa notícia").
    - no campo "fala" números por extenso (a voz lê, ano também por extenso); no campo "legenda" com algarismos.

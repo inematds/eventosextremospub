@@ -32,7 +32,7 @@ A pessoa precisa saber o que vem para se preparar. O Nei fala como quem dá um A
 2. Roteiro em falas.json (mesmo formato do modelo): 10 a 12 falas, 190 a 230 palavras (uns 80 s na voz do avatar). É PREVISÃO: tudo dito como previsão ("deve", "a previsão é", "pode"), nunca como certeza.
    - f1: começa PELO gancho (o fato forte, com número, lugar e quando) e só depois a data curta. Ex.: "Até trezentos milímetros de chuva no Paraná até domingo. É a previsão desta terça, vinte de outubro." Nunca abrir com "Previsão do dia, terça-feira..." (gasta os primeiros segundos).
    - falas do meio: o porquê (o sistema) em frase simples; depois HOJE, região por região, com lugar e número; depois amanhã e os próximos dias (quando chega a chuva, quando muda a temperatura, onde está o risco).
-   - penúltima (engajamento): "De onde você está assistindo? E como está o tempo aí agora? Comenta aqui." (card: "DE ONDE VOCÊ É?" / "COMO ESTÁ AÍ?").
+   - penúltima (engajamento): "Como está o clima na sua cidade? Comenta aqui." Nunca perguntar de onde a pessoa é. (card: "COMO ESTÁ O CLIMA" / "NA SUA CIDADE?").
    - última, sempre (CTA): "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet." com legenda "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet." (card: "APRENDA IA" / "inema.club").
    - CTA só o inema.club. Tratar por "você", nunca "tu/teu/tua/ti". Nunca termo de alívio ("por sorte", "felizmente", "ainda bem", "melhor", "boa notícia").
    - no campo "fala" números por extenso (ano também); no campo "legenda" com algarismos. Escreva "mensagem de texto", nunca "SMS".

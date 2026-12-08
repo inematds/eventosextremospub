@@ -28,6 +28,10 @@ When I correct you, or you catch yourself making a mistake: before continuing, a
 
 ## Lessons
 
+- Pergunta de comentário em TODOS os modos: "Como está o clima na sua cidade? Comenta aqui." Substitui "De que região/cidade você é?" e "De onde você está assistindo?" citados em regras antigas abaixo e acima. (Nei, 08/12/2026)
+
+- USGS: o GeoJSON detalhado pode não trazer `properties.detail`. Para citar o detalhe, guardar a URL usada na coleta. (03/12/2026)
+
 - Espera e novas tentativas na fila x3 não são falha: só avisar resultado definitivo; conciliar pelo banco local com `auto/conferir-publicacoes.py` (timer `clima-publicacoes`). (Nei, 20/11/2026)
 
 - Exceção aprovada em 01/12/2026: alertas sísmicos emergenciais miram ~30 s, sem bloqueio por duração maior ou menor.

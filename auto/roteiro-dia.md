@@ -22,7 +22,7 @@ Raiz do projeto: {RAIZ} (leia CLAUDE.md e README.md antes de tudo; as Lessons do
 2. Roteiro em falas.json (mesmo formato do modelo): 10 a 12 falas, 190 a 230 palavras (uns 80 s na voz do avatar).
    - f1: dia da semana e data por extenso + o fato mais forte do tempo hoje (gancho com número ou lugar).
    - falas do meio: o porquê (o sistema) em frase simples, depois região por região o que acontece hoje, com lugar e número (temperatura, chuva, vento); depois o que vem nos próximos dias (dito como previsão: "deve", "a previsão é").
-   - penúltima (engajamento, Nei 13/10/2026): pedir de onde a pessoa está e como está o tempo aí, ex.: "De onde você está assistindo? E como está o tempo aí agora? Comenta aqui." (card: "DE ONDE VOCÊ É?" / "COMO ESTÁ AÍ?").
+   - penúltima (engajamento, Nei 08/12/2026): "Como está o clima na sua cidade? Comenta aqui." Nunca perguntar de onde a pessoa é. (card: "COMO ESTÁ O CLIMA" / "NA SUA CIDADE?").
    - última, sempre (CTA): dizer que a pessoa pode aprender no inema.club: "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet." com legenda "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet." (card: "APRENDA IA" / "inema.club").
    - CTA só o inema.club. Tratar por "você", nunca "tu/teu/tua/ti". Nunca termo de alívio sobre tragédia ("por sorte", "felizmente", "ainda bem", "melhor", "boa notícia").
    - no campo "fala" números por extenso (ano também); no campo "legenda" com algarismos. Escreva "mensagem de texto", nunca "SMS".

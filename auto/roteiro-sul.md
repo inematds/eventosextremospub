@@ -51,8 +51,8 @@ nas próximas horas e dias. Nome na tela: "INEMA · IMPACTO SUL". Tom de ALERTA 
      gaúcho esta noite. É o impacto no Sul desta quinta, seis de novembro." Nunca abrir com "Impacto Sul de hoje...".
    - meio: o que já aconteceu hoje (lugar + número); o porquê (o sistema) em frase simples; o que vem esta noite e amanhã,
      estado por estado (RS, SC, PR), com lugar e número; o dia do pico do risco.
-   - penúltima (engajamento): "De que cidade do Sul você está assistindo? E como está o tempo aí agora? Comenta aqui."
-     (card: "DE ONDE VOCÊ É?" / "COMO ESTÁ AÍ?").
+   - penúltima (engajamento): "Como está o clima na sua cidade? Comenta aqui."
+     (card: "COMO ESTÁ O CLIMA" / "NA SUA CIDADE?").
    - última, sempre (CTA): "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet." com legenda
      "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet." (card: "APRENDA IA" / "inema.club").
    - CTA só o inema.club. Tratar por "você", nunca "tu/teu/tua/ti". Nunca termo de alívio ("por sorte", "felizmente",
@@ -119,7 +119,7 @@ nas próximas horas e dias. Nome na tela: "INEMA · IMPACTO SUL". Tom de ALERTA 
    - Painéis e contadores por cima das cenas (faixa escura, número em amarelo), chegando ao número QUANDO a palavra é dita
      (`ini = em(palavra) - 1.0`, `dur = 1.0`). Cuidado para o painel não cobrir o centro da cena real.
 4. Versão mapa, na pasta da edição:
-   `bash {RAIZ}/motor/vaga.sh gpu eventosextremospub-tts python3 narrar.py` → tempos.json e narração (voz do Nei, local; entra na vaga gpu da máquina e pode esperar a vez até 30 min: rode com timeout longo ou em segundo plano e espere terminar. Se ele ou o montar.sh saírem com código 75 ou com "ocupada além do tempo de espera", a máquina está ocupada: grave OCUPADO.txt com essa linha e PARE, sem tentar de novo nem rodar fora da vaga); logo depois `python3 {RAIZ}/motor/pausa_pergunta.py {ED}`
+   `bash {RAIZ}/motor/vaga.sh gpu eventosextremospub-tts python3 narrar.py` → tempos.json e narração (voz do Nei, local; entra na vaga gpu da máquina e pode esperar a vez até 30 min: rode com timeout longo ou em segundo plano e espere terminar. Se sair com código 143 (SIGTERM) ou a chamada morrer antes do fim, NÃO pare: rode o mesmo comando de novo (as falas ficam em cache em .obra/voz, é rápido), até 2 vezes. Rode sempre em segundo plano (nohup … > narrar.log 2>&1 &) e espere aparecer tempos.json, em vez de uma chamada longa só. Se ele ou o montar.sh saírem com código 75 ou com "ocupada além do tempo de espera", a máquina está ocupada: grave OCUPADO.txt com essa linha e PARE, sem tentar de novo nem rodar fora da vaga); logo depois `python3 {RAIZ}/motor/pausa_pergunta.py {ED}`
    `python3 gerar_cena.py`
    `cd {RAIZ} && GEO=geo-br.js motor-sul/montar.sh {ED}` (motor PRÓPRIO do Impacto Sul; nunca mexa em {RAIZ}/motor/, que é dos outros vídeos diários) → video.mp4
    Confira: ffprobe (1080x1920), extraia uns 8 quadros (abertura, cada estado, cta) e OLHE as imagens (Read): data na
