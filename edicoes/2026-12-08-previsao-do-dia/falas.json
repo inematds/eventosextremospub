@@ -1,0 +1,57 @@
+[
+  {
+    "id": "f1",
+    "fala": "Duzentos milímetros de chuva podem cair no oeste de Santa Catarina até domingo. É a previsão desta terça, oito de dezembro.",
+    "legenda": "200 milímetros de chuva podem cair no oeste de Santa Catarina até domingo. É a previsão desta terça, 8 de dezembro."
+  },
+  {
+    "id": "f2",
+    "fala": "Mesmo no cenário de menor volume, a faixa vai de cento e cinquenta a duzentos milímetros. O sudoeste do Paraná e o noroeste gaúcho também podem ter chuva volumosa.",
+    "legenda": "Mesmo no cenário de menor volume, a faixa vai de 150 a 200 milímetros. O sudoeste do Paraná e o noroeste gaúcho também podem ter chuva volumosa."
+  },
+  {
+    "id": "f3",
+    "fala": "Uma área de baixa pressão deve ganhar força amanhã e dar origem a uma frente fria.",
+    "legenda": "Uma área de baixa pressão deve ganhar força amanhã e dar origem a uma frente fria."
+  },
+  {
+    "id": "f4",
+    "fala": "Hoje, você pode pegar calor abafado e pancadas isoladas à tarde e à noite no Paraná, sul de São Paulo e sudoeste de Mato Grosso do Sul.",
+    "legenda": "Hoje, você pode pegar calor abafado e pancadas isoladas à tarde e à noite no Paraná, sul de São Paulo e sudoeste de Mato Grosso do Sul."
+  },
+  {
+    "id": "f5",
+    "fala": "Ainda hoje, cento e oitenta e três cidades estão sob aviso amarelo do Inmet para chuvas intensas, sobretudo no Tocantins e no Pará.",
+    "legenda": "Ainda hoje, 183 cidades estão sob aviso amarelo do INMET para chuvas intensas, sobretudo no Tocantins e no Pará."
+  },
+  {
+    "id": "f6",
+    "fala": "De quarta para quinta, a frente deve espalhar chuva e trovoadas pelo Sul, com risco de temporais isolados.",
+    "legenda": "De quarta para quinta, a frente deve espalhar chuva e trovoadas pelo Sul, com risco de temporais isolados."
+  },
+  {
+    "id": "f7",
+    "fala": "Da sexta até domingo, a umidade da Amazônia deve reforçar a chuva no oeste do Sul.",
+    "legenda": "Da sexta até domingo, a umidade da Amazônia deve reforçar a chuva no oeste do Sul."
+  },
+  {
+    "id": "f8",
+    "fala": "Se você mora nessa faixa, atenção aos temporais. As pancadas podem vir com granizo e vendavais.",
+    "legenda": "Se você mora nessa faixa, atenção aos temporais. As pancadas podem vir com granizo e vendavais."
+  },
+  {
+    "id": "f9",
+    "fala": "Com o solo encharcado, pode haver enxurradas e deslizamentos. A chuva ainda pode seguir no início da próxima semana.",
+    "legenda": "Com o solo encharcado, pode haver enxurradas e deslizamentos. A chuva ainda pode seguir no início da próxima semana."
+  },
+  {
+    "id": "f10",
+    "fala": "De onde você está assistindo? E como está o tempo aí agora? Comenta aqui.",
+    "legenda": "De onde você está assistindo? E como está o tempo aí agora? Comenta aqui."
+  },
+  {
+    "id": "f11",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]
