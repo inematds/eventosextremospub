@@ -115,6 +115,11 @@ class SismosTest(unittest.TestCase):
             (b/'usgs_all_day.geojson').write_text(json.dumps({'features':[evento('pager',mag=5.9,idade=60,alert='yellow')]}))
             self.assertEqual(ids(sismos.pauta(b, desde=9000)), ['alerta','pager'])  # PAGER amarelo conta mesmo abaixo de 6
 
+    def test_pauta_america_do_sul_corte_5(self):
+        chile=dict(evento('chile',mag=5.0), geometry={'coordinates':[-70.5,-23.6,107]})
+        japao=dict(evento('japao',mag=5.4), geometry={'coordinates':[140.1,36.2,10]})
+        self.assertTrue(sismos.relevante(chile)); self.assertFalse(sismos.relevante(japao))
+
 
 if __name__=='__main__':
     unittest.main()

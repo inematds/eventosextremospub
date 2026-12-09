@@ -87,12 +87,21 @@ def terremoto_do_dia(dia, exceto=None):
 # Pauta do diário (Nei, 09/12/2026): "analise se está repetindo fatos do terremoto; se não tem nenhuma informação
 # nova relevante, ou seja, terremotos fracos, não publique no dia". Relevante = magnitude >= 6,0 ou PAGER amarelo+.
 # (A flag tsunami do USGS sozinha não conta: vem marcada até em tremor 3,9 na Califórnia.)
+# Na América do Sul (Brasil incluso) o corte é 5,0: perto do público já é notícia (Nei, 09/12/2026).
 MAG_PAUTA = 6.0
+MAG_PAUTA_SUL = 5.0
+
+
+def na_america_do_sul(evento):
+    c = (evento.get('geometry') or {}).get('coordinates') or []
+    return len(c) >= 2 and -82 <= c[0] <= -34 and -56 <= c[1] <= 13
 
 
 def relevante(evento):
     p = evento['properties']
-    return (p.get('mag') or 0) >= MAG_PAUTA or p.get('alert') in ('yellow', 'orange', 'red')
+    mag = p.get('mag') or 0
+    return (mag >= MAG_PAUTA or (mag >= MAG_PAUTA_SUL and na_america_do_sul(evento))
+            or p.get('alert') in ('yellow', 'orange', 'red'))
 
 
 def ultima_publicada(ed_atual):
@@ -138,7 +147,7 @@ def checar_pauta(ed):
     resumo = {
         'desde': datetime.fromtimestamp(desde, TZ).isoformat(),
         'edicao_anterior': ant.name if ant else None,
-        'criterio': f'magnitude >= {MAG_PAUTA} ou PAGER amarelo/laranja/vermelho, depois da edição anterior',
+        'criterio': f'magnitude >= {MAG_PAUTA} (América do Sul >= {MAG_PAUTA_SUL}) ou PAGER amarelo/laranja/vermelho, depois da edição anterior',
         'eventos': [{'id': e['id'], 'mag': e['properties'].get('mag'), 'alert': e['properties'].get('alert'),
                      'lugar': e['properties'].get('place'),
                      'hora': datetime.fromtimestamp(e['properties']['time'] / 1000, TZ).isoformat()} for e in novos],

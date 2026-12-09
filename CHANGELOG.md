@@ -1,6 +1,6 @@
 ## 09/12/2026 — Terremoto só com novidade
 
-- Pedido do Nei: "analise se você está repetindo fatos do terremoto; se não tem nenhuma informação nova relevante, ou seja, terremotos fracos, não publique no dia". Trava `auto/sismos.py --pauta` no `rodar.sh` (M ≥ 6,0 ou PAGER amarelo+ depois da última edição publicada) e regra de não repetição no `auto/roteiro-terremotos.md`, com saída `SEM_PAUTA.txt`.
+- Pedido do Nei: "analise se você está repetindo fatos do terremoto; se não tem nenhuma informação nova relevante, ou seja, terremotos fracos, não publique no dia". Trava `auto/sismos.py --pauta` no `rodar.sh` (M ≥ 6,0, América do Sul ≥ 5,0, ou PAGER amarelo+ depois da última edição publicada; tremor forte pode ser contado por inteiro, com réplicas, danos e histórico, e depois dele os outros tremores entram como panorama) e regra de não repetição no `auto/roteiro-terremotos.md`, com saída `SEM_PAUTA.txt`.
 - Simulação nos diários de 02 a 09/12: só o de 05/12 (Fiji 6,4) teria saído.
 
 ## 08/12/2026 — Um terremoto por dia

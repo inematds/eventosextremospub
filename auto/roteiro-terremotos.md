@@ -18,11 +18,16 @@ falar em alerta, dizer quando foi emitido ou cancelado. Distinguir magnitude e i
 7 dias, datas explícitas. Use o piloto aprovado de 01/12 como modelo visual e de duração
 (cerca de 107 s), sem repetir fatos antigos como novos.
 SEM REPETIÇÃO (Nei, 09/12/2026): pesquisa/pauta.json lista os eventos NOVOS e relevantes
-(magnitude 6,0 ou mais, ou PAGER amarelo+) desde a última edição publicada. A manchete e a
+(magnitude 6,0 ou mais; na América do Sul 5,0 ou mais; ou PAGER amarelo+) desde a última edição publicada. A manchete e a
 abertura são o mais forte deles. Leia o falas.json das edições anteriores de terremoto em
 {RAIZ}/edicoes (pelo menos as 3 últimas): número, tremor ou balanço já dito lá não volta como
 destaque. Evento antigo só entra em uma frase curta de contexto, e só se ajudar a entender o
 novo. Tremor fraco (abaixo de 6,0 sem PAGER amarelo) não é destaque nem enche o vídeo.
+Quando há um tremor forte, conte o que aconteceu com ele por inteiro: onde, como foi
+sentido, réplicas, tsunami, danos e vítimas confirmados, e histórico da região. Depois dele
+pode citar o que aconteceu nos outros tremores do período (os fracos e os dos dias
+anteriores) como panorama, sem que virem destaque. Isso não é repetição, mesmo que algum
+desses fatos já tenha aparecido antes.
 Se, analisando de verdade, não houver informação nova relevante para o público, não faça
 vídeo: grave SEM_PAUTA.txt com o motivo em uma linha e pare.
 Modo sismo-alerta: leia pesquisa/evento-alerta.json. Só esse evento e informação útil imediata.
