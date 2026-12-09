@@ -1,0 +1,62 @@
+[
+  {
+    "id": "f1",
+    "fala": "Quarta-feira, nove de dezembro. Maragogi passou de cento e sessenta e seis milímetros de chuva. Capivari tem famílias em abrigos. E o Sul tem aviso laranja.",
+    "legenda": "Quarta-feira, 9 de dezembro. Maragogi passou de 166 milímetros de chuva. Capivari tem famílias em abrigos. E o Sul tem aviso laranja."
+  },
+  {
+    "id": "f2",
+    "fala": "Em Capivari, duzentas e vinte e uma pessoas estavam em abrigos ontem de manhã.",
+    "legenda": "Em Capivari, 221 pessoas estavam em abrigos ontem de manhã."
+  },
+  {
+    "id": "f3",
+    "fala": "Em Simonésia, Minas Gerais, uma estação passou de cento e trinta milímetros.",
+    "legenda": "Em Simonésia, Minas Gerais, uma estação passou de 130 milímetros."
+  },
+  {
+    "id": "f4",
+    "fala": "Em Itaquiraí, Mato Grosso do Sul, a chuva passou de cento e vinte e quatro milímetros.",
+    "legenda": "Em Itaquiraí, Mato Grosso do Sul, a chuva passou de 124 milímetros."
+  },
+  {
+    "id": "f5",
+    "fala": "Em Maria Helena, Paraná, o pluviômetro passou de cento e vinte e um milímetros.",
+    "legenda": "Em Maria Helena, Paraná, o pluviômetro passou de 121 milímetros."
+  },
+  {
+    "id": "f6",
+    "fala": "Ontem, o satélite registrou quinhentas e noventa detecções de focos no Pará. No Brasil, foram mil setecentas e oitenta e quatro detecções.",
+    "legenda": "Ontem, o satélite registrou 590 detecções de focos no Pará. No Brasil, foram 1.784 detecções."
+  },
+  {
+    "id": "f7",
+    "fala": "E hoje? O aviso laranja do Inmet prevê risco de granizo e rajadas de até cem quilômetros por hora.",
+    "legenda": "E hoje? O aviso laranja do INMET prevê risco de granizo e rajadas de até 100 quilômetros por hora."
+  },
+  {
+    "id": "f8",
+    "fala": "Amanhã, o aviso laranja cobre trezentos e sessenta e seis municípios, com áreas de São Paulo.",
+    "legenda": "Amanhã, o aviso laranja cobre 366 municípios, com áreas de São Paulo."
+  },
+  {
+    "id": "f9",
+    "fala": "Os próximos sete dias. Sexta deve somar mais chuva nas capitais. O Norte deve liderar e Teresina pode chegar a trinta e nove vírgula nove graus.",
+    "legenda": "Os próximos 7 dias. Sexta deve somar mais chuva nas capitais. O Norte deve liderar e Teresina pode chegar a 39,9 graus."
+  },
+  {
+    "id": "f10",
+    "fala": "Volumes somados. Em vinte e quatro horas, os pluviômetros somaram nove mil cento e setenta e seis milímetros. Nas capitais, a previsão de sete dias soma novecentos e cinquenta e dois milímetros.",
+    "legenda": "Volumes somados. Em 24 horas, os pluviômetros somaram 9.176 milímetros. Nas capitais, a previsão de 7 dias soma 952 milímetros."
+  },
+  {
+    "id": "f11",
+    "fala": "Como está o clima na sua cidade? Comenta aqui.",
+    "legenda": "Como está o clima na sua cidade? Comenta aqui."
+  },
+  {
+    "id": "f12",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]
