@@ -1,0 +1,20 @@
+Terremoto grande | Aleutas M 5,4 e o balanço de 09/12/2026
+
+Em 08/12/2026 às 19h13, um terremoto de magnitude 5,4 ocorreu no mar, a sudeste de Attu Station, no Alasca. O USGS registrou 10 km de profundidade. Às 19h21, o NOAA/NTWC emitiu um boletim informativo indicando ausência de ameaça de tsunami para o evento.
+
+No balanço de 24 horas coletado às 04h de 09/12, o USGS catalogou 262 terremotos. Sete tiveram magnitude 4,5 ou mais. O vídeo também localiza os tremores perto de Camargo, na Bolívia, em 08/12, e de Güiria, na Venezuela, em 09/12.
+
+De 02 a 09/12, o USGS listou 95 terremotos de magnitude 4,5 ou mais. Os dois maiores foram o de Fiji (04/12, M 6,4, 571 km de profundidade) e o do sul da Dorsal do Pacífico Leste (05/12, M 6,1, 10 km). O tremor perto de Tosya, na Turquia (03/12, M 5,4), teve 14 relatos de percepção no USGS até a consulta. Horários de Brasília.
+
+USGS, catálogo de 24 horas: https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson
+USGS, catálogo de 7 dias: https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_week.geojson
+USGS, Aleutas e ShakeMap: https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh2w/shakemap
+USGS, Bolívia: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugyx
+USGS, Venezuela: https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh5u
+USGS, Fiji: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufsm
+USGS, Dorsal do Pacífico Leste: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufvn
+USGS, relatos de Tosya: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufap/dyfi
+NOAA/NTWC, boletim de 08/12: https://www.tsunami.gov/events/PAAQ/2026/12/08/tpqz38/1/WEAK53/WEAK53.txt
+
+Como está o clima na sua cidade?
+Aprenda inteligência artificial de graça em https://inema.club.

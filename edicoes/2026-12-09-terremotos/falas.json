@@ -1,0 +1,52 @@
+[
+  {
+    "id": "f1",
+    "fala": "Terremoto grande. Um abalo de magnitude cinco vírgula quatro atingiu a região das ilhas Aleutas. Foi o maior registrado pelo serviço geológico dos Estados Unidos nas últimas vinte e quatro horas.",
+    "legenda": "Terremoto grande. Um abalo de magnitude 5,4 atingiu a região das ilhas Aleutas. Foi o maior registrado pelo Serviço Geológico dos Estados Unidos nas últimas 24 horas."
+  },
+  {
+    "id": "f2",
+    "fala": "Foi no dia oito de dezembro, às sete e treze da noite, no horário de Brasília. O terremoto começou a dez quilômetros de profundidade, no mar, a sudeste da ilha de Attu, no Alasca.",
+    "legenda": "Foi no dia 08/12, às 19h13, no horário de Brasília. O terremoto começou a 10 quilômetros de profundidade, no mar, a sudeste da ilha de Attu, no Alasca."
+  },
+  {
+    "id": "f3",
+    "fala": "As linhas do mapa mostram onde o solo pode ter tremido mais. Às sete e vinte e um da noite, o centro de alerta dos Estados Unidos informou que esse tremor não oferecia risco de tsunami.",
+    "legenda": "As linhas do mapa mostram onde o solo pode ter tremido mais. Às 19h21, o centro de alerta dos Estados Unidos informou que esse tremor não oferecia risco de tsunami."
+  },
+  {
+    "id": "f4",
+    "fala": "Até as quatro da manhã de nove de dezembro, o catálogo somou duzentos e sessenta e dois terremotos em vinte e quatro horas. Sete tiveram magnitude quatro vírgula cinco ou mais.",
+    "legenda": "Até as 04h de 09/12, o catálogo somou 262 terremotos em 24 horas. 7 tiveram magnitude 4,5 ou mais."
+  },
+  {
+    "id": "f5",
+    "fala": "Na Bolívia, um abalo de magnitude quatro vírgula cinco começou a trezentos e vinte e cinco quilômetros de profundidade no dia oito. Na madrugada do dia nove, houve outro de magnitude quatro vírgula seis perto de Güiria, na Venezuela.",
+    "legenda": "Na Bolívia, um abalo de magnitude 4,5 começou a 325 quilômetros de profundidade no dia 08/12. Na madrugada de 09/12, houve outro de magnitude 4,6 perto de Güiria, na Venezuela."
+  },
+  {
+    "id": "f6",
+    "fala": "Em sete dias, de dois a nove de dezembro, foram noventa e cinco abalos de magnitude quatro vírgula cinco ou mais. Os dois maiores tiveram magnitude acima de seis.",
+    "legenda": "Em 7 dias, de 02/12 a 09/12, foram 95 abalos de magnitude 4,5 ou mais. Os 2 maiores tiveram magnitude acima de 6."
+  },
+  {
+    "id": "f7",
+    "fala": "Veja onde cada um começou. No dia quatro, perto de Fiji, o maior foi de seis vírgula quatro, a quinhentos e setenta e um quilômetros de profundidade. No dia cinco, o da Dorsal do Pacífico Leste foi de seis vírgula um, a dez quilômetros.",
+    "legenda": "Veja onde cada um começou. Em 04/12, perto de Fiji, o maior foi de 6,4, a 571 quilômetros de profundidade. Em 05/12, o da Dorsal do Pacífico Leste foi de 6,1, a 10 quilômetros."
+  },
+  {
+    "id": "f8",
+    "fala": "Magnitude mede o tamanho do terremoto. Intensidade mede quanto o chão treme em cada lugar. Em três de dezembro, perto de Tosya, na Turquia, um abalo também de magnitude cinco vírgula quatro teve catorze relatos de percepção no catálogo.",
+    "legenda": "Magnitude mede o tamanho do terremoto. Intensidade mede quanto o chão treme em cada lugar. Em 03/12, perto de Tosya, na Turquia, um abalo também de magnitude 5,4 teve 14 relatos de percepção no catálogo."
+  },
+  {
+    "id": "f9",
+    "fala": "Como está o clima na sua cidade?",
+    "legenda": "Como está o clima na sua cidade?"
+  },
+  {
+    "id": "f10",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]
