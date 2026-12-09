@@ -1,3 +1,8 @@
+## 09/12/2026 — Terremoto só com novidade
+
+- Pedido do Nei: "analise se você está repetindo fatos do terremoto; se não tem nenhuma informação nova relevante, ou seja, terremotos fracos, não publique no dia". Trava `auto/sismos.py --pauta` no `rodar.sh` (M ≥ 6,0 ou PAGER amarelo+ depois da última edição publicada) e regra de não repetição no `auto/roteiro-terremotos.md`, com saída `SEM_PAUTA.txt`.
+- Simulação nos diários de 02 a 09/12: só o de 05/12 (Fiji 6,4) teria saído.
+
 ## 08/12/2026 — Um terremoto por dia
 
 - Pedido do Nei: "nos eventos extremos eu quero apenas um terremoto por dia". O vigia não gera alerta se o diário do dia já começou ou se outro alerta do dia já está na fila; o diário das 04h pula se um alerta do dia já entrou na fila. Evento barrado fica marcado como visto.

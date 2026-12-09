@@ -28,6 +28,8 @@ When I correct you, or you catch yourself making a mistake: before continuing, a
 
 ## Lessons
 
+- Terremoto grande só sai com fato novo relevante (M ≥ 6,0 ou PAGER amarelo+ depois do último publicado); repetido ou tremor fraco = não publica no dia, aviso no v3 (`sismos.py --pauta`, `SEM_PAUTA.txt`). (Nei, 09/12/2026)
+
 - Pergunta de comentário em TODOS os modos: "Como está o clima na sua cidade? Comenta aqui." Substitui "De que região/cidade você é?" e "De onde você está assistindo?" citados em regras antigas abaixo e acima. (Nei, 08/12/2026)
 
 - USGS: o GeoJSON detalhado pode não trazer `properties.detail`. Para citar o detalhe, guardar a URL usada na coleta. (03/12/2026)

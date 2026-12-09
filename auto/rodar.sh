@@ -138,13 +138,19 @@ fi
 if [ "$MOTOR" = motor-sismo ] && ! { [ "${REUSAR_ROTEIRO:-}" = 1 ] && [ -s "$ED/video.mp4" ]; }; then
   timeout 120 python3 "$RAIZ/auto/sismos.py" --coletar "$ED/pesquisa/bruto" > "$ED/pesquisa/coleta.log" 2>&1 \
     || avisar "falhou a coleta USGS: $(tail -1 "$ED/pesquisa/coleta.log")"
+  # sem fato novo relevante desde o último Terremoto grande publicado = não sai no dia (Nei, 09/12/2026); SISMO_FORCAR=1 ignora
+  if [ "$MODO" = terremotos ] && [ "${SISMO_FORCAR:-}" != 1 ]; then
+    python3 "$RAIZ/auto/sismos.py" --pauta "$ED" > "$ED/pesquisa/pauta.log" 2>&1; RC=$?
+    [ "$RC" = 3 ] && avisar "sem terremoto novo relevante: $(tail -1 "$ED/pesquisa/pauta.log"). Nada publicado hoje." 0
+    [ "$RC" = 0 ] || avisar "falhou a checagem da pauta: $(tail -1 "$ED/pesquisa/pauta.log")"
+  fi
 fi
 
 # 2. pesquisa + roteiro + cena + versão mapa pelo Claude (assinatura, claude -p)
 if [ "${REUSAR_ROTEIRO:-}" = 1 ] && [ -s "$ED/falas.json" ] && [ -s "$ED/video.mp4" ]; then
   echo "reusando falas.json e video.mp4 da edição"
 else
-  rm -f "$ED/ERRO.txt" "$ED/OCUPADO.txt" "$ED/falas.json" "$ED/yt.txt" "$ED/video.mp4"
+  rm -f "$ED/ERRO.txt" "$ED/OCUPADO.txt" "$ED/SEM_PAUTA.txt" "$ED/falas.json" "$ED/yt.txt" "$ED/video.mp4"
   PROMPT=$(sed -e "s|{MODO}|$MODO|g" -e "s|{SISMO_ID}|${SISMO_ID:-}|g" -e "s|{ED}|$ED|g" -e "s|{PREV}|$PREV|g" -e "s|{RAIZ}|$RAIZ|g" -e "s|{DATA_BR}|$DATA_BR|g" -e "s|{DIA}|$DIA|g" "$RAIZ/auto/$PROMPT_MD")
   ( cd "$ED" && timeout 10800 python3 "$RAIZ/auto/ia-agente.py" "roteiro_$MODO" "$PROMPT" --permission-mode bypassPermissions \
       --add-dir "$RAIZ" > "$ED/claude.log" 2>&1 ) || echo "claude -p saiu com erro"
@@ -170,6 +176,7 @@ $PROMPT"
         --add-dir "$RAIZ" > "$ED/claude-retoma$TENT.log" 2>&1 ) || echo "claude -p (retomada $TENT) saiu com erro"
   done
   [ -f "$ED/OCUPADO.txt" ] && ocupado "a voz/render da versão mapa (claude -p: $(head -c 150 "$ED/OCUPADO.txt" | tr '\n' ' '))"
+  [ -f "$ED/SEM_PAUTA.txt" ] && avisar "sem terremoto novo relevante (roteirista): $(head -c 300 "$ED/SEM_PAUTA.txt"). Nada publicado hoje." 0
   [ -f "$ED/ERRO.txt" ] && avisar "o roteiro não saiu: $(head -c 400 "$ED/ERRO.txt")"
 fi
 for f in falas.json yt.txt video.mp4 tempos.json; do

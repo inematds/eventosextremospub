@@ -84,6 +84,69 @@ def terremoto_do_dia(dia, exceto=None):
     return None
 
 
+# Pauta do diário (Nei, 09/12/2026): "analise se está repetindo fatos do terremoto; se não tem nenhuma informação
+# nova relevante, ou seja, terremotos fracos, não publique no dia". Relevante = magnitude >= 6,0 ou PAGER amarelo+.
+# (A flag tsunami do USGS sozinha não conta: vem marcada até em tremor 3,9 na Califórnia.)
+MAG_PAUTA = 6.0
+
+
+def relevante(evento):
+    p = evento['properties']
+    return (p.get('mag') or 0) >= MAG_PAUTA or p.get('alert') in ('yellow', 'orange', 'red')
+
+
+def ultima_publicada(ed_atual):
+    """Edição de terremoto mais recente (diário ou alerta) que entrou na fila do x3, sem contar a atual."""
+    for p in sorted((RAIZ / 'edicoes').glob('*-terremotos*'), reverse=True):
+        if p.name != Path(ed_atual).name and p.is_dir() and enfileirado('clima/' + p.name):
+            return p
+    return None
+
+
+def inicio_janela(ed):
+    """Momento (epoch) da coleta da última edição publicada; eventos depois dele são novos."""
+    f = ed / 'pesquisa/bruto/baixado_em.txt'
+    if f.exists():
+        return datetime.fromisoformat(f.read_text().strip()).timestamp()
+    yt = ed / 'yt.txt'
+    return yt.stat().st_mtime if yt.exists() else None
+
+
+def pauta(bruto, desde, ja_cobertos=()):
+    """Eventos relevantes ocorridos depois de `desde`, sem os já cobertos por alerta. Mais fortes primeiro."""
+    eventos = {}
+    for nome in ['all_day', '4.5_week', 'significant_month']:
+        f = Path(bruto) / f'usgs_{nome}.geojson'
+        if f.exists():
+            for e in json.loads(f.read_text())['features']:
+                eventos[e['id']] = e
+    novos = [e for e in eventos.values()
+             if e['properties']['time'] / 1000 > desde and e['id'] not in ja_cobertos and relevante(e)]
+    return sorted(novos, key=lambda e: (e['properties'].get('mag') or 0), reverse=True)
+
+
+def checar_pauta(ed):
+    ed = Path(ed)
+    ant = ultima_publicada(ed)
+    desde = inicio_janela(ant) if ant else None
+    if desde is None:
+        desde = time.time() - 86400
+    cobertos = set()
+    for p in (RAIZ / 'edicoes').glob('*-terremotos-alerta-*/pesquisa/evento-alerta.json'):
+        cobertos.add(json.loads(p.read_text())['id'])
+    novos = pauta(ed / 'pesquisa/bruto', desde, cobertos)
+    resumo = {
+        'desde': datetime.fromtimestamp(desde, TZ).isoformat(),
+        'edicao_anterior': ant.name if ant else None,
+        'criterio': f'magnitude >= {MAG_PAUTA} ou PAGER amarelo/laranja/vermelho, depois da edição anterior',
+        'eventos': [{'id': e['id'], 'mag': e['properties'].get('mag'), 'alert': e['properties'].get('alert'),
+                     'lugar': e['properties'].get('place'),
+                     'hora': datetime.fromtimestamp(e['properties']['time'] / 1000, TZ).isoformat()} for e in novos],
+    }
+    salvar(ed / 'pesquisa/pauta.json', resumo)
+    return resumo
+
+
 def vigiar(a):
     estado = Path(a.estado)
     estado.parent.mkdir(parents=True, exist_ok=True)
@@ -146,6 +209,7 @@ def main():
     g.add_argument('--vigiar', action='store_true')
     g.add_argument('--item', help='consulta local por origem, sem APIs')
     g.add_argument('--alerta-do-dia', metavar='AAAA-MM-DD', help='imprime o alerta do dia já na fila (o diário então não sai)')
+    g.add_argument('--pauta', type=Path, metavar='EDICAO', help='grava pesquisa/pauta.json; sai 3 se não há evento novo relevante')
     p.add_argument('--estado', default=str(RAIZ / 'auto/sismos-estado.json'))
     p.add_argument('--fixture')
     p.add_argument('--dry-run', action='store_true')
@@ -154,6 +218,13 @@ def main():
         print(quando())
     elif a.alerta_do_dia:
         print(terremoto_do_dia(a.alerta_do_dia, exceto=f'{a.alerta_do_dia}-terremotos') or '')
+    elif a.pauta:
+        r = checar_pauta(a.pauta)
+        for e in r['eventos']:
+            print(f"{e['mag']} {e['alert'] or '-'} {e['lugar']} {e['hora']}")
+        if not r['eventos']:
+            print(f"sem evento novo relevante desde {r['desde']} ({r['criterio']})")
+            raise SystemExit(3)
     elif a.item:
         item = enfileirado(a.item)
         print(item[0] if item else '')

@@ -102,6 +102,19 @@ class SismosTest(unittest.TestCase):
                 self.assertEqual(sismos.terremoto_do_dia(dia, exceto=Path(td)/f'edicoes/{dia}-terremotos-alerta-b-n1'), f'{dia}-terremotos-alerta-a-n1')
                 self.assertIsNone(sismos.terremoto_do_dia(dia, exceto=Path(td)/f'edicoes/{dia}-terremotos-alerta-a-n1'))  # retomada do próprio alerta
 
+    def test_pauta_sem_novidade_ou_fraco_nao_sai(self):
+        # Nei, 09/12/2026: repetido ou fraco não publica no dia
+        with tempfile.TemporaryDirectory() as td:
+            b=Path(td)
+            feats=[evento('velho',mag=6.4,idade=5000), evento('fraco',mag=5.6,idade=60),
+                   evento('flag',mag=3.9,idade=60,tsunami=1), evento('alerta',mag=6.8,idade=60)]
+            (b/'usgs_4.5_week.geojson').write_text(json.dumps({'features':feats}))
+            ids=lambda r:[e['id'] for e in r]
+            self.assertEqual(ids(sismos.pauta(b, desde=9000)), ['alerta'])          # velho antes da janela, fraco e flag não contam
+            self.assertEqual(ids(sismos.pauta(b, desde=9000, ja_cobertos={'alerta'})), [])  # já saiu como alerta
+            (b/'usgs_all_day.geojson').write_text(json.dumps({'features':[evento('pager',mag=5.9,idade=60,alert='yellow')]}))
+            self.assertEqual(ids(sismos.pauta(b, desde=9000)), ['alerta','pager'])  # PAGER amarelo conta mesmo abaixo de 6
+
 
 if __name__=='__main__':
     unittest.main()

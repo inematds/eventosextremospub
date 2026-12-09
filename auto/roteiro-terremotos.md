@@ -17,6 +17,14 @@ falar em alerta, dizer quando foi emitido ou cancelado. Distinguir magnitude e i
 2. Modo terremotos: panorama das últimas 24 horas com os destaques impactantes dos últimos
 7 dias, datas explícitas. Use o piloto aprovado de 01/12 como modelo visual e de duração
 (cerca de 107 s), sem repetir fatos antigos como novos.
+SEM REPETIÇÃO (Nei, 09/12/2026): pesquisa/pauta.json lista os eventos NOVOS e relevantes
+(magnitude 6,0 ou mais, ou PAGER amarelo+) desde a última edição publicada. A manchete e a
+abertura são o mais forte deles. Leia o falas.json das edições anteriores de terremoto em
+{RAIZ}/edicoes (pelo menos as 3 últimas): número, tremor ou balanço já dito lá não volta como
+destaque. Evento antigo só entra em uma frase curta de contexto, e só se ajudar a entender o
+novo. Tremor fraco (abaixo de 6,0 sem PAGER amarelo) não é destaque nem enche o vídeo.
+Se, analisando de verdade, não houver informação nova relevante para o público, não faça
+vídeo: grave SEM_PAUTA.txt com o motivo em uma linha e pare.
 Modo sismo-alerta: leia pesquisa/evento-alerta.json. Só esse evento e informação útil imediata.
 Objetivo cerca de 30 segundos, aproximadamente 65 a 85 palavras incluindo o fecho.
 Duração é referência editorial: pode ser menor ou maior; não reprovar, cortar informação
