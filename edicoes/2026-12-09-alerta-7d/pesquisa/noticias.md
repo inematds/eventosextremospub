@@ -1,0 +1,13 @@
+# Boletins e avisos · consulta em 09/12/2026
+
+| Fonte e data | Fato dentro da janela de 10 a 16/12 |
+|---|---|
+| [INMET · avisos ativos](https://apiprevmet3.inmet.gov.br/avisos/ativos), coleta em 09/12 às 14h | Aviso 56654, nível laranja, quinta 10/12 das 00h às 23h59. São 1.100 geocódigos municipais distintos em PR (384), SP (571), MG (103), MS (38), RJ (2) e SC (2). O aviso prevê granizo e traz risco de alagamentos. Bruto: `bruto/inmet_avisos_ativos.json`, lista `futuro`. |
+| [INMET · avisos ativos](https://apiprevmet3.inmet.gov.br/avisos/ativos), coleta em 09/12 às 14h | Aviso 56663, nível vermelho, onda de calor até segunda 14/12 às 23h59. São 147 geocódigos distintos em BA (104), TO (7), PI (8), MG (20) e GO (8). Vigente desde 09/12 às 10h55. O mesmo bruto contém o polígono do aviso. |
+| [Defesa Civil RS · boletim hidrometeorológico diurno de 09/12](https://defesacivil.rs.gov.br/upload/arquivos/202612/09093028-boletim-hidrometeorologico-diurno-09-12-2026.pdf), página 1 | Quinta 10/12: rajadas podem superar 80 km/h no litoral sul e médio. O boletim também prevê tempestades isoladas em áreas da metade norte, da Região Metropolitana de Porto Alegre e do oeste. O número de vento do vídeo é deste boletim. |
+| [IRGA · previsão de 07 a 22/12](https://irga.rs.gov.br/previsao-do-tempo-de-07-a-22-dezembro-de-2026-para-a-metade-sul-do-rs), 07/12 | Domingo 13 e segunda 14: instabilidade no RS, com acumulados previstos de 50 a 90 mm/dia, em média, e risco de temporais isolados. Contextualiza o pulso gaúcho, com volumes do vídeo retirados da grade Open-Meteo. |
+| [MetSul · cenário de chuva excessiva no RS](https://metsul.com/2026-12-07-alerta-chuv-rs/), 07/12 | A MetSul destaca a segunda metade da semana e sobretudo domingo 13 a segunda 14, com potencial de chuva forte. A janela dos totais numéricos do artigo é diferente da janela desta edição. |
+| [INMET · previsão nacional de 07 a 14/12](https://portal.inmet.gov.br/noticias/inmet-divulga-previs%C3%A3o-para-semana-de-07-a-14-de-dezembro-de-2026), 07/12 | Boletim nacional aponta os maiores acumulados no Sul para a janela que começa em 07/12. Os totais para a janela da edição são do Open-Meteo. |
+| [Defesa Civil RS · cuidados durante avisos](https://www.defesacivil.rs.gov.br/durante-a-vigencia-de-avisos-e-alertas-tome-alguns-cuidados), consultado em 09/12 | Evite passar por ruas alagadas. As instruções do aviso INMET 56654 também orientam a evitar abrigo sob árvores com rajadas. |
+
+A coleta observacional teve HTTP 204 nas estações do INMET e HTTP 502 no NOAA METAR, conforme `bruto/resumo.json`. A edição usa previsão e avisos. Os brutos oficiais de aviso e a grade Open-Meteo foram coletados normalmente.

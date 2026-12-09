@@ -1,0 +1,57 @@
+[
+  {
+    "id": "f1",
+    "fala": "Atenção, oeste do Rio Grande do Sul: até cento e setenta e um vírgula seis milímetros de chuva previstos, de dez a dezesseis de dezembro. É o alerta da semana, quarta, nove de dezembro.",
+    "legenda": "Atenção, oeste do Rio Grande do Sul: até 171,6 mm de chuva previstos, de 10 a 16 de dezembro. É o alerta da semana, quarta, 9 de dezembro."
+  },
+  {
+    "id": "f2",
+    "fala": "Amanhã, o Inmet põe mil e cem municípios em alerta laranja de tempestade. Há risco de granizo e alagamentos em áreas do Centro-Oeste, Sudeste e Sul.",
+    "legenda": "Amanhã, o INMET põe 1.100 municípios em alerta laranja de tempestade. Há risco de granizo e alagamentos em áreas do Centro-Oeste, Sudeste e Sul."
+  },
+  {
+    "id": "f3",
+    "fala": "Amanhã, no litoral sul e médio gaúcho, a Defesa Civil prevê rajadas que podem superar oitenta quilômetros por hora.",
+    "legenda": "Amanhã, no litoral sul e médio gaúcho, a Defesa Civil prevê rajadas que podem superar 80 km/h."
+  },
+  {
+    "id": "f4",
+    "fala": "Na sexta, o modelo prevê sessenta vírgula três milímetros no oeste gaúcho. No domingo, pode bater oitenta e oito vírgula oito milímetros no centro-leste gaúcho.",
+    "legenda": "Na sexta, o modelo prevê 60,3 mm no oeste gaúcho. No domingo, pode bater 88,8 mm no centro-leste gaúcho."
+  },
+  {
+    "id": "f5",
+    "fala": "Na outra quarta, o modelo indica noventa e três milímetros num ponto do interior do Rio de Janeiro. A previsão pode mudar.",
+    "legenda": "Na outra quarta, o modelo indica 93 mm num ponto do interior do Rio de Janeiro. A previsão pode mudar."
+  },
+  {
+    "id": "f6",
+    "fala": "Até segunda, o Inmet mantém aviso vermelho de onda de calor em cento e quarenta e sete municípios.",
+    "legenda": "Até segunda, o INMET mantém aviso vermelho de onda de calor em 147 municípios."
+  },
+  {
+    "id": "f7",
+    "fala": "No interior do Piauí, a máxima prevista pelo modelo chega a quarenta e um vírgula três graus na segunda.",
+    "legenda": "No interior do Piauí, a máxima prevista pelo modelo chega a 41,3 °C na segunda."
+  },
+  {
+    "id": "f8",
+    "fala": "Na quarta, a serra gaúcha pode amanhecer com doze vírgula quatro graus.",
+    "legenda": "Na quarta, a serra gaúcha pode amanhecer com 12,4 °C."
+  },
+  {
+    "id": "f9",
+    "fala": "Se a rua alagar, mude de caminho. Com vento forte, evite árvores.",
+    "legenda": "Se a rua alagar, mude de caminho. Com vento forte, evite árvores."
+  },
+  {
+    "id": "f10",
+    "fala": "Como está o clima na sua cidade? Comenta aqui.",
+    "legenda": "Como está o clima na sua cidade? Comenta aqui."
+  },
+  {
+    "id": "f11",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]
