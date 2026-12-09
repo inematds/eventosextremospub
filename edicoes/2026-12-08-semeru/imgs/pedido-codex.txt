@@ -1,0 +1,4 @@
+Use a ferramenta image_gen (não escreva código para desenhar) e salve na pasta atual 3 imagens PNG VERTICAIS 1024x1536, fotorrealistas, estilo fotojornalismo, luz natural neutra, SEM texto, SEM marca, SEM rosto reconhecível, sem pessoas feridas:
+1. codex_capa.png — um estratovulcão cônico íngreme em Java, Indonesia, ao amanhecer, coluna densa de cinza cinza-esbranquiçada subindo do topo (altura moderada, sem jatos de lava gigantes), arrozais e telhados de uma vila em primeiro plano. O vulcão e a coluna no terço central; parte de cima com céu limpo para receber um título.
+2. codex_fluxo.png — nuvem de cinza e rocha (fluxo piroclástico) descendo pelo vale de um rio seco na encosta de um vulcão coberto de mata, vista de longe.
+3. codex_vila.png — moradores de uma vila javanesa vistos de costas, com máscaras, rua coberta por fina camada de cinza, vulcão ao fundo encoberto.
