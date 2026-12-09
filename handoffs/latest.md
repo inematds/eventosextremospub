@@ -3,7 +3,6 @@
 Cada linha é um assunto em andamento: leia o snapshot do assunto que for continuar. Gravado por handoff-grava.py.
 
 <!-- handoff-indice:inicio -->
-- `semeru-avulso` · handoffs/history/2026-12-08T213755Z-semeru-avulso.md · 08/12 18:37
 - `previsao-do-dia` · handoffs/history/2026-12-08T140226Z-previsao-do-dia.md · 08/12 11:02
 <!-- handoff-indice:fim -->
 
@@ -46,6 +45,6 @@ Fora dos abertos: o /prime não lista. Gravar um handoff com o mesmo slug volta 
 
 ---
 
-Mais recente: `handoffs/history/2026-12-08T213755Z-semeru-avulso.md` — 2026-12-08 — Semeru avulso: avatar no estúdio, vigia registrado
+Mais recente: `handoffs/history/2026-12-08T140226Z-previsao-do-dia.md` — previsao-do-dia (revisão do Short 08/12/2026)
 
 O conteúdo de cada trabalho fica no snapshot citado: abra o do assunto que for continuar (o /prime faz isso).
