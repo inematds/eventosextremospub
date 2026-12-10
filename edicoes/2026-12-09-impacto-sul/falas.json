@@ -1,0 +1,57 @@
+[
+  {
+    "id": "f1",
+    "fala": "Um desaparecido em Ivaté nesta quarta. É o Impacto Sul de nove de dezembro.",
+    "legenda": "1 desaparecido em Ivaté nesta quarta. É o Impacto Sul de 9 de dezembro."
+  },
+  {
+    "id": "f2",
+    "fala": "No noroeste do Paraná, a enxurrada arrastou uma ponte e danificou a rodovia. Um veículo caiu no trecho.",
+    "legenda": "No noroeste do Paraná, a enxurrada arrastou uma ponte e danificou a rodovia. 1 veículo caiu no trecho."
+  },
+  {
+    "id": "f3",
+    "fala": "No oeste gaúcho, choveu forte em Uruguaiana e São Borja. Em Uruguaiana, postes e cabos caíram e casas ficaram destelhadas.",
+    "legenda": "No oeste gaúcho, choveu forte em Uruguaiana e São Borja. Em Uruguaiana, postes e cabos caíram e casas ficaram destelhadas."
+  },
+  {
+    "id": "f4",
+    "fala": "Em Assunção, no Paraguai, a tempestade da noite passada teve dez vítimas. O vento passou de cento e vinte quilômetros por hora, e a possibilidade de tornado está sob investigação.",
+    "legenda": "Em Assunção, no Paraguai, a tempestade da noite passada teve 10 vítimas. O vento passou de 120 km/h, e a possibilidade de tornado está sob investigação."
+  },
+  {
+    "id": "f5",
+    "fala": "A chuva que vem da Argentina deve avançar para o centro gaúcho. Um ciclone deve se organizar no litoral entre o Uruguai e o Rio Grande do Sul.",
+    "legenda": "A chuva que vem da Argentina deve avançar para o centro gaúcho. Um ciclone deve se organizar no litoral entre o Uruguai e o Rio Grande do Sul."
+  },
+  {
+    "id": "f6",
+    "fala": "Até a virada do dia, vale o aviso laranja nos três estados. Em Santa Maria o vento pode bater cem quilômetros por hora.",
+    "legenda": "Até 23h59, vale o aviso laranja nos 3 estados. Em Santa Maria, o vento pode bater 100 km/h."
+  },
+  {
+    "id": "f7",
+    "fala": "Na quinta, o aviso de vendaval abrange cento e noventa e dois municípios gaúchos e cinquenta e dois catarinenses, incluindo Florianópolis.",
+    "legenda": "Na quinta, o aviso de vendaval abrange 192 municípios gaúchos e 52 catarinenses, incluindo Florianópolis."
+  },
+  {
+    "id": "f8",
+    "fala": "No Paraná, o alerta de tempestade de quinta abrange trezentos e oitenta e quatro municípios, incluindo Ivaté.",
+    "legenda": "No Paraná, o alerta de tempestade de quinta abrange 384 municípios, incluindo Ivaté."
+  },
+  {
+    "id": "f9",
+    "fala": "Na sexta, o aviso laranja de tempestade volta a abranger áreas dos três estados.",
+    "legenda": "Na sexta, o aviso laranja de tempestade volta a abranger áreas dos 3 estados."
+  },
+  {
+    "id": "f10",
+    "fala": "Como está o clima na sua cidade? Comenta aqui.",
+    "legenda": "Como está o clima na sua cidade? Comenta aqui."
+  },
+  {
+    "id": "f11",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]
