@@ -1,0 +1,62 @@
+[
+  {
+    "id": "f1",
+    "fala": "Até trinta e oito graus em Santa Catarina hoje. É a previsão desta quinta, dez de dezembro.",
+    "legenda": "Até 38 graus em Santa Catarina hoje. É a previsão desta quinta, 10 de dezembro."
+  },
+  {
+    "id": "f2",
+    "fala": "Com a frente fria mais longe, o vento que desce a serra deve esquentar o litoral sul e o Vale do Itajaí.",
+    "legenda": "Com a frente fria mais longe, o vento que desce a serra deve esquentar o litoral sul e o Vale do Itajaí."
+  },
+  {
+    "id": "f3",
+    "fala": "Perto do Uruguai, um ciclone no Atlântico pode provocar rajadas de até cem quilômetros por hora no sudeste gaúcho.",
+    "legenda": "Perto do Uruguai, um ciclone no Atlântico pode provocar rajadas de até 100 quilômetros por hora no sudeste gaúcho."
+  },
+  {
+    "id": "f4",
+    "fala": "Atenção aos temporais de hoje. Eles podem se organizar no centro-norte do Paraná, em Mato Grosso do Sul, São Paulo e sul de Minas.",
+    "legenda": "Atenção aos temporais de hoje. Eles podem se organizar no centro-norte do Paraná, em Mato Grosso do Sul, São Paulo e sul de Minas."
+  },
+  {
+    "id": "f5",
+    "fala": "O aviso laranja de tempestade vale para mil e cem municípios até o fim da noite.",
+    "legenda": "O aviso laranja de tempestade vale para 1.100 municípios até o fim da noite."
+  },
+  {
+    "id": "f6",
+    "fala": "Em Santa Catarina e no norte gaúcho, as pancadas devem ser isoladas. Onde apertar, pode cair granizo.",
+    "legenda": "Em Santa Catarina e no norte gaúcho, as pancadas devem ser isoladas. Onde apertar, pode cair granizo."
+  },
+  {
+    "id": "f7",
+    "fala": "Na sexta, uma baixa pressão deve reforçar a chuva no oeste do Sul. A instabilidade pode continuar no sábado.",
+    "legenda": "Na sexta, uma baixa pressão deve reforçar a chuva no oeste do Sul. A instabilidade pode continuar no sábado."
+  },
+  {
+    "id": "f8",
+    "fala": "Até segunda, pontos do oeste catarinense, do Paraná e do Rio Grande do Sul podem acumular trezentos milímetros de chuva.",
+    "legenda": "Até segunda, pontos do oeste catarinense, do Paraná e do Rio Grande do Sul podem acumular 300 milímetros de chuva."
+  },
+  {
+    "id": "f9",
+    "fala": "No domingo, as trovoadas podem avançar pelo Rio Grande do Sul. Se você mora no oeste, atenção ao risco de enxurradas.",
+    "legenda": "No domingo, as trovoadas podem avançar pelo Rio Grande do Sul. Se você mora no oeste, atenção ao risco de enxurradas."
+  },
+  {
+    "id": "f10",
+    "fala": "Segunda e terça ainda devem ter chuva. A previsão indica trégua na quarta-feira.",
+    "legenda": "Segunda e terça ainda devem ter chuva. A previsão indica trégua na quarta-feira."
+  },
+  {
+    "id": "f11",
+    "fala": "Como está o clima na sua cidade? Comenta aqui.",
+    "legenda": "Como está o clima na sua cidade? Comenta aqui."
+  },
+  {
+    "id": "f12",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]
