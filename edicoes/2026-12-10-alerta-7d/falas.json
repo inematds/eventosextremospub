@@ -1,0 +1,57 @@
+[
+  {
+    "id": "f1",
+    "fala": "Atenção, noroeste do Rio Grande do Sul! Domingo pode ter até cento e trinta e dois vírgula seis milímetros de chuva, pelo Open Meteo. Alerta desta quinta, dez de dezembro.",
+    "legenda": "Atenção, noroeste do Rio Grande do Sul! Domingo pode ter até 132,6 mm de chuva, pelo Open-Meteo. Alerta desta quinta, 10 de dezembro."
+  },
+  {
+    "id": "f2",
+    "fala": "No mesmo ponto, são previstos duzentos e trinta e cinco vírgula cinco milímetros de sexta a quinta. Domingo concentra mais da metade.",
+    "legenda": "No mesmo ponto, são previstos 235,5 mm de sexta a quinta. Domingo concentra mais da metade."
+  },
+  {
+    "id": "f3",
+    "fala": "No domingo, são previstas rajadas de setenta e um vírgula três quilômetros por hora no norte gaúcho.",
+    "legenda": "No domingo, são previstas rajadas de 71,3 km/h no norte gaúcho."
+  },
+  {
+    "id": "f4",
+    "fala": "Na terça, o modelo prevê setenta e sete vírgula cinco milímetros no sul de Mato Grosso do Sul e, na segunda, quarenta e três milímetros no leste do Amapá.",
+    "legenda": "Na terça, o modelo prevê 77,5 mm no sul de Mato Grosso do Sul e, na segunda, 43 mm no leste do Amapá."
+  },
+  {
+    "id": "f5",
+    "fala": "Amanhã, o Inmet tem aviso laranja de tempestade para seiscentos e cinquenta e nove municípios de cinco estados, com risco de granizo.",
+    "legenda": "Amanhã, o INMET tem aviso laranja de tempestade para 659 municípios de 5 estados, com risco de granizo."
+  },
+  {
+    "id": "f6",
+    "fala": "Até segunda, há aviso vermelho de onda de calor em partes da Bahia, Goiás, Minas Gerais, Piauí e Tocantins.",
+    "legenda": "Até segunda, há aviso vermelho de onda de calor em partes da Bahia, Goiás, Minas Gerais, Piauí e Tocantins."
+  },
+  {
+    "id": "f7",
+    "fala": "Na quinta, o interior do Piauí pode atingir quarenta e um vírgula sete graus, pelo modelo.",
+    "legenda": "Na quinta, o interior do Piauí pode atingir 41,7 °C, pelo modelo."
+  },
+  {
+    "id": "f8",
+    "fala": "Na quinta, o meio-oeste catarinense pode amanhecer com doze vírgula nove graus.",
+    "legenda": "Na quinta, o meio-oeste catarinense pode amanhecer com 12,9 °C."
+  },
+  {
+    "id": "f9",
+    "fala": "Se a rua alagar, mude de caminho. Com vento forte, evite se abrigar sob árvores.",
+    "legenda": "Se a rua alagar, mude de caminho. Com vento forte, evite se abrigar sob árvores."
+  },
+  {
+    "id": "f10",
+    "fala": "Como está o clima na sua cidade? Comenta aqui.",
+    "legenda": "Como está o clima na sua cidade? Comenta aqui."
+  },
+  {
+    "id": "f11",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]
