@@ -1,0 +1,62 @@
+[
+  {
+    "id": "f1",
+    "fala": "Quinta-feira, dez de dezembro. Enxurrada arrastou carros em São Paulo. Reserva passou de cento e quatro milímetros. E tem aviso vermelho de calor.",
+    "legenda": "Quinta-feira, 10 de dezembro. Enxurrada arrastou carros em São Paulo. Reserva passou de 104 milímetros. E tem aviso vermelho de calor."
+  },
+  {
+    "id": "f2",
+    "fala": "Os bombeiros apontaram pelo menos sete pontos de inundação. No Capão Redondo, carros ficaram empilhados.",
+    "legenda": "Os bombeiros apontaram pelo menos 7 pontos de inundação. No Capão Redondo, carros ficaram empilhados."
+  },
+  {
+    "id": "f3",
+    "fala": "No Paraná, um pluviômetro em Reserva marcou cento e quatro vírgula dois milímetros em vinte e quatro horas.",
+    "legenda": "No Paraná, um pluviômetro em Reserva marcou 104,2 milímetros em 24 horas."
+  },
+  {
+    "id": "f4",
+    "fala": "Bataguassu, no Mato Grosso do Sul, passou de sessenta e três milímetros.",
+    "legenda": "Bataguassu, no Mato Grosso do Sul, passou de 63 milímetros."
+  },
+  {
+    "id": "f5",
+    "fala": "A onda de calor tem aviso vermelho em cento e quarenta e sete municípios, inclusive na Bahia e no Piauí.",
+    "legenda": "A onda de calor tem aviso vermelho em 147 municípios, inclusive na Bahia e no Piauí."
+  },
+  {
+    "id": "f6",
+    "fala": "Ontem, o satélite detectou trezentos e trinta e um focos de calor no Pará. No Brasil, foram mil setecentas e trinta e oito detecções.",
+    "legenda": "Ontem, o satélite detectou 331 focos de calor no Pará. No Brasil, foram 1.738 detecções."
+  },
+  {
+    "id": "f7",
+    "fala": "E hoje? O Inmet prevê granizo e rajadas de até cem quilômetros por hora no aviso laranja de tempestade.",
+    "legenda": "E hoje? O INMET prevê granizo e rajadas de até 100 quilômetros por hora no aviso laranja de tempestade."
+  },
+  {
+    "id": "f8",
+    "fala": "Amanhã, o aviso laranja cobre seiscentos e cinquenta e nove municípios.",
+    "legenda": "Amanhã, o aviso laranja cobre 659 municípios."
+  },
+  {
+    "id": "f9",
+    "fala": "Os próximos sete dias. Quarta deve somar mais chuva nas capitais. O Norte deve liderar. Teresina pode chegar a trinta e nove vírgula seis graus.",
+    "legenda": "Os próximos 7 dias. Quarta deve somar mais chuva nas capitais. O Norte deve liderar. Teresina pode chegar a 39,6 graus."
+  },
+  {
+    "id": "f10",
+    "fala": "Volumes somados. Os pluviômetros somaram vinte e oito mil duzentos e oitenta e cinco milímetros em vinte e quatro horas. Nas capitais, a previsão semanal soma novecentos e onze milímetros.",
+    "legenda": "Volumes somados. Os pluviômetros somaram 28.285 milímetros em 24 horas. Nas capitais, a previsão semanal soma 911 milímetros."
+  },
+  {
+    "id": "f11",
+    "fala": "Como está o clima na sua cidade? Comenta aqui.",
+    "legenda": "Como está o clima na sua cidade? Comenta aqui."
+  },
+  {
+    "id": "f12",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]
