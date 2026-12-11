@@ -1,0 +1,57 @@
+[
+  {
+    "id": "f1",
+    "fala": "Atenção! Neste sábado, mil e noventa e quatro municípios do Centro-Sul estão em aviso laranja de tempestade do Inmet. Alerta desta sexta, onze de dezembro.",
+    "legenda": "Atenção! Neste sábado, 1.094 municípios do Centro-Sul estão em aviso laranja de tempestade do INMET. Alerta desta sexta, 11 de dezembro."
+  },
+  {
+    "id": "f2",
+    "fala": "No noroeste gaúcho, perto de Ijuí, o Open Meteo prevê cento e oitenta e oito vírgula cinco milímetros de sábado a sexta, com o maior volume no domingo.",
+    "legenda": "No noroeste gaúcho, perto de Ijuí, o Open-Meteo prevê 188,5 mm de sábado a sexta, com o maior volume no domingo."
+  },
+  {
+    "id": "f3",
+    "fala": "No mesmo ponto, o vento de domingo pode chegar a setenta e seis vírgula três quilômetros por hora em rajadas.",
+    "legenda": "No mesmo ponto, o vento de domingo pode chegar a 76,3 km/h em rajadas."
+  },
+  {
+    "id": "f4",
+    "fala": "No domingo, o Inmet tem outro aviso laranja, para setecentos e sessenta e nove municípios do Sul e de Mato Grosso do Sul. Pode cair granizo.",
+    "legenda": "No domingo, o INMET tem outro aviso laranja, para 769 municípios do Sul e de Mato Grosso do Sul. Pode cair granizo."
+  },
+  {
+    "id": "f5",
+    "fala": "No leste do Amapá, o modelo prevê trinta e quatro vírgula oito milímetros na terça, o dia mais chuvoso naquele ponto.",
+    "legenda": "No leste do Amapá, o modelo prevê 34,8 mm na terça, o dia mais chuvoso naquele ponto."
+  },
+  {
+    "id": "f6",
+    "fala": "Até segunda, o aviso vermelho de onda de calor segue em áreas da Bahia, Goiás, Minas Gerais, Piauí e Tocantins.",
+    "legenda": "Até segunda, o aviso vermelho de onda de calor segue em áreas da Bahia, Goiás, Minas Gerais, Piauí e Tocantins."
+  },
+  {
+    "id": "f7",
+    "fala": "Na quinta, no interior do Piauí, a previsão chega a quarenta e um vírgula três graus.",
+    "legenda": "Na quinta, no interior do Piauí, a previsão chega a 41,3 °C."
+  },
+  {
+    "id": "f8",
+    "fala": "Na mesma quinta, na serra gaúcha, a mínima prevista é de quatorze graus.",
+    "legenda": "Na mesma quinta, na serra gaúcha, a mínima prevista é de 14 °C."
+  },
+  {
+    "id": "f9",
+    "fala": "Evite ruas alagadas. Se o vento apertar, procure abrigo longe de árvores.",
+    "legenda": "Evite ruas alagadas. Se o vento apertar, procure abrigo longe de árvores."
+  },
+  {
+    "id": "f10",
+    "fala": "Como está o clima na sua cidade? Comenta aqui.",
+    "legenda": "Como está o clima na sua cidade? Comenta aqui."
+  },
+  {
+    "id": "f11",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]

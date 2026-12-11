@@ -1,0 +1,13 @@
+# Fontes públicas consultadas em 11/12/2026
+
+| Publicação ou consulta | Fonte | Fato e período | Referência |
+|---|---|---|---|
+| 11/12, consulta às 14h de Brasília | INMET | Aviso laranja de tempestade n.º 28872, registro 56675, no sábado 12/12, das 00h às 23h59. São 1.094 municípios distintos: PR 399, SP 313, SC 194, RS 130 e MS 58. O aviso inclui granizo. | [Feed oficial](https://apiprevmet3.inmet.gov.br/avisos/ativos) e `bruto/inmet_avisos_ativos.json` |
+| 11/12, mesma consulta | INMET | Aviso laranja n.º 28869, registro 56671, domingo 13/12, das 00h01 às 23h59. São 769 municípios distintos: RS 481, PR 157, SC 117 e MS 14. Inclui granizo. Contagem do aviso de domingo, sem somar com a de sábado. | [Feed oficial](https://apiprevmet3.inmet.gov.br/avisos/ativos) e `bruto/inmet_avisos_ativos.json` |
+| 11/12, mesma consulta | INMET | Aviso vermelho de onda de calor n.º 28863, registro 56663, até segunda-feira 14/12 às 23h59, em áreas de BA, GO, MG, PI e TO. | [Feed oficial](https://apiprevmet3.inmet.gov.br/avisos/ativos) e `bruto/inmet_avisos_ativos.json` |
+| 11/12 | Climatempo via Canal Rural | Prevê temporais no fim de semana, maior preocupação no RS e possibilidade de raios e temporais em partes de SP, RJ e MG no sábado. | [Canal Rural](https://www.canalrural.com.br/diversos/chuva-forte-e-ventos-acima-80km-h-veja-a-previsao-para-o-fim-de-semana/) |
+| 10/12 | Defesa Civil RS | O boletim noturno projeta granizo, chuva intensa e rajadas que podem superar 80 km/h em áreas gaúchas no domingo. Esse cenário regional é diferente da rajada pontual de 76,3 km/h do Open-Meteo citada no vídeo. | [Boletim noturno](https://www.defesacivil.rs.gov.br/upload/arquivos/202612/10191450-boletim-hidrometeorologico-noturno-10-12-2026.pdf#page=1) |
+| 07/12 | MetSul | Destaca a janela de domingo a segunda (13–14/12) para chuva intensa e acumulados na metade norte do RS. | [MetSul](https://metsul.com/2026-12-07-alerta-chuv-rs/) |
+| 07/12 | INMET | O boletim de 7 a 14/12 aponta os maiores acumulados no Sul, com destaque para o RS. A janela do boletim começa antes da edição. | [Informativo 49/2026](https://portal.inmet.gov.br/noticias/inmet-divulga-previs%C3%A3o-para-semana-de-07-a-14-de-dezembro-de-2026) |
+| 10/12 | CCEE | Os mapas ECMWF e GEFS de 12 a 18/12 projetam um núcleo de chuva acumulada no Sul, com posição e intensidade variáveis entre os modelos. | [InfoPLD, p. 75](https://www.ccee.org.br/documents/80415/37727888/InfoPLD_Diario10122026.pdf/7a312485-cb65-5108-b852-7b86cd46fe85#page=75) |
+| 29/06 | Defesa Civil RS | Orienta a evitar ruas alagadas e buscar abrigo longe de árvores durante temporais. | [Orientações oficiais](https://defesacivil.rs.gov.br/durante-a-vigencia-de-avisos-e-alertas-tome-alguns-cuidados) |
