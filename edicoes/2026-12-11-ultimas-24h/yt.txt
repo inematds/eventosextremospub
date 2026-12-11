@@ -1,0 +1,7 @@
+Clima 24 h | 11/12: 6 rodovias com bloqueios no PR e rajada de 88 km/h no RS
+DER/PR: 6 rodovias no noroeste do Paraná tinham trechos totalmente interditados no balanço de 10/12.
+MetSul: rajada medida de 88 km/h em Santa Vitória do Palmar (RS), em 10/12.
+CEMADEN: 77,8 mm em Guajará-Mirim (RO) e 65,2 mm em Campo Belo (MG) e Itaquiraí (MS), em medições de 24 h.
+INPE/GOES-19: 913 detecções de focos de calor no Maranhão e 2.018 no Brasil em 10/12 UTC.
+INMET: aviso laranja com risco de granizo e rajadas de até 100 km/h nesta sexta. No sábado, o aviso laranja cobre 715 municípios.
+CEMADEN: soma de 10.818 mm·estação em 24 h. Open-Meteo: 920,9 mm somados previstos nas 27 capitais de 11 a 17/12, com pico na quinta e máxima prevista de 39,6 °C em Teresina.

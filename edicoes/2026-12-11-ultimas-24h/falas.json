@@ -1,0 +1,62 @@
+[
+  {
+    "id": "f1",
+    "fala": "Sexta-feira, onze de dezembro. Chuva mantém rodovias bloqueadas no Paraná. Vento de oitenta e oito quilômetros por hora no Rio Grande do Sul.",
+    "legenda": "Sexta-feira, 11 de dezembro. Chuva mantém rodovias bloqueadas no Paraná. Vento de 88 quilômetros por hora no Rio Grande do Sul."
+  },
+  {
+    "id": "f2",
+    "fala": "Ontem, seis rodovias do noroeste paranaense tinham interdições totais. Em São Jorge do Ivaí, a água tomou a pista.",
+    "legenda": "Ontem, 6 rodovias do noroeste paranaense tinham interdições totais. Em São Jorge do Ivaí, a água tomou a pista."
+  },
+  {
+    "id": "f3",
+    "fala": "Campo Belo, em Minas Gerais, teve sessenta e cinco vírgula dois milímetros em vinte e quatro horas.",
+    "legenda": "Campo Belo, em Minas Gerais, teve 65,2 milímetros em 24 horas."
+  },
+  {
+    "id": "f4",
+    "fala": "Em Rondônia, Guajará-Mirim registrou setenta e sete vírgula oito milímetros em vinte e quatro horas.",
+    "legenda": "Em Rondônia, Guajará-Mirim registrou 77,8 milímetros em 24 horas."
+  },
+  {
+    "id": "f5",
+    "fala": "Itaquiraí, no Mato Grosso do Sul, registrou sessenta e cinco vírgula dois milímetros no Centro.",
+    "legenda": "Itaquiraí, no Mato Grosso do Sul, registrou 65,2 milímetros no Centro."
+  },
+  {
+    "id": "f6",
+    "fala": "Ontem, o satélite registrou novecentas e treze detecções de focos no Maranhão. No Brasil, foram duas mil e dezoito detecções.",
+    "legenda": "Ontem, o satélite registrou 913 detecções de focos no Maranhão. No Brasil, foram 2.018 detecções."
+  },
+  {
+    "id": "f7",
+    "fala": "E hoje? O Inmet alerta para granizo e rajadas de até cem quilômetros por hora. Segue o aviso vermelho de calor.",
+    "legenda": "E hoje? O INMET alerta para granizo e rajadas de até 100 quilômetros por hora. Segue o aviso vermelho de calor."
+  },
+  {
+    "id": "f8",
+    "fala": "Amanhã, o aviso laranja cobre setecentos e quinze municípios. Curitiba deve ter menos chuva que hoje.",
+    "legenda": "Amanhã, o aviso laranja cobre 715 municípios. Curitiba deve ter menos chuva que hoje."
+  },
+  {
+    "id": "f9",
+    "fala": "Os próximos sete dias. Quinta deve somar mais chuva. O Sudeste deve liderar. Teresina pode chegar a trinta e nove vírgula seis graus.",
+    "legenda": "Os próximos 7 dias. Quinta deve somar mais chuva. O Sudeste deve liderar. Teresina pode chegar a 39,6 graus."
+  },
+  {
+    "id": "f10",
+    "fala": "Volumes somados. Dez mil oitocentos e dezoito milímetros nos pluviômetros em vinte e quatro horas. Nas capitais, estão previstos novecentos e vinte milímetros.",
+    "legenda": "Volumes somados. 10.818 milímetros nos pluviômetros em 24 horas. Nas capitais, estão previstos 920 milímetros."
+  },
+  {
+    "id": "f11",
+    "fala": "Como está o clima na sua cidade? Comenta aqui.",
+    "legenda": "Como está o clima na sua cidade? Comenta aqui."
+  },
+  {
+    "id": "f12",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]
