@@ -1,0 +1,62 @@
+[
+  {
+    "id": "f1",
+    "fala": "Sábado, doze de dezembro de dois mil e vinte e seis. Chuva forte em Santa Catarina, rajada em São Paulo e alerta de tempestade neste fim de semana.",
+    "legenda": "Sábado, 12 de dezembro de 2026. Chuva forte em Santa Catarina, rajada em São Paulo e alerta de tempestade neste fim de semana."
+  },
+  {
+    "id": "f2",
+    "fala": "Doutor Pedrinho, em Santa Catarina, registrou oitenta e oito vírgula oito milímetros em vinte e quatro horas.",
+    "legenda": "Doutor Pedrinho, em Santa Catarina, registrou 88,8 milímetros em 24 horas."
+  },
+  {
+    "id": "f3",
+    "fala": "Em Itaquiraí, Mato Grosso do Sul, foram oitenta e sete vírgula quatro milímetros em vinte e quatro horas.",
+    "legenda": "Em Itaquiraí, Mato Grosso do Sul, foram 87,4 milímetros em 24 horas."
+  },
+  {
+    "id": "f4",
+    "fala": "Em Pirassununga, São Paulo, uma trovoada trouxe rajada de oitenta e um quilômetros por hora.",
+    "legenda": "Em Pirassununga, São Paulo, uma trovoada trouxe rajada de 81 quilômetros por hora."
+  },
+  {
+    "id": "f5",
+    "fala": "Paulo Afonso, na Bahia, registrou trinta e oito graus no aeroporto.",
+    "legenda": "Paulo Afonso, na Bahia, registrou 38 graus no aeroporto."
+  },
+  {
+    "id": "f6",
+    "fala": "No Pará, o satélite detectou seiscentos e quarenta e cinco focos de calor. No Brasil, dois mil oitocentos e trinta e cinco registros.",
+    "legenda": "No Pará, o satélite detectou 645 focos de calor. No Brasil, 2.835 registros."
+  },
+  {
+    "id": "f7",
+    "fala": "E hoje? Aviso laranja em cinco estados, com risco de granizo e rajadas de até cem quilômetros por hora.",
+    "legenda": "E hoje? Aviso laranja em 5 estados, com risco de granizo e rajadas de até 100 quilômetros por hora."
+  },
+  {
+    "id": "f8",
+    "fala": "Amanhã, aviso laranja em quatro estados. Curitiba deve ter sete vírgula seis milímetros de chuva.",
+    "legenda": "Amanhã, aviso laranja em 4 estados. Curitiba deve ter 7,6 milímetros de chuva."
+  },
+  {
+    "id": "f9",
+    "fala": "Os próximos sete dias. Quarta deve concentrar mais chuva nas capitais. O Norte deve liderar. Teresina pode chegar a trinta e nove vírgula seis graus.",
+    "legenda": "Os próximos 7 dias. Quarta deve concentrar mais chuva nas capitais. O Norte deve liderar. Teresina pode chegar a 39,6 graus."
+  },
+  {
+    "id": "f10",
+    "fala": "Volumes somados. Pluviômetros: dezesseis mil quatrocentos e vinte e um milímetros em vinte e quatro horas. Capitais devem somar oitocentos e vinte e três milímetros na semana.",
+    "legenda": "Volumes somados. Pluviômetros: 16.421 milímetros em 24 horas. Capitais devem somar 823 milímetros na semana."
+  },
+  {
+    "id": "f11",
+    "fala": "Como está o clima na sua cidade? Comenta aqui.",
+    "legenda": "Como está o clima na sua cidade? Comenta aqui."
+  },
+  {
+    "id": "f12",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]

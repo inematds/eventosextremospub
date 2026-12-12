@@ -1,0 +1,7 @@
+Clima 24 h | 12/12: 88,8 mm em SC, rajada em SP e alerta de granizo
+CEMADEN: 88,8 mm em Doutor Pedrinho (SC) e 87,4 mm em Itaquiraí (MS), em 24 h.
+NOAA/METAR: rajada de 81 km/h em Pirassununga (SP) e 38 °C no aeroporto de Paulo Afonso (BA).
+INPE/GOES-19: 645 detecções de focos de calor no Pará e 2.835 no Brasil em 11/12 UTC.
+INMET: aviso laranja em 5 estados no sábado, com risco de granizo e rajadas de até 100 km/h. No domingo, o aviso laranja abrange áreas de 4 estados.
+Open-Meteo: previsão de 7,6 mm em Curitiba no domingo e de 823,1 mm somados nas 27 capitais de 12 a 18/12. Quarta lidera a soma diária. Teresina pode chegar a 39,6 °C.
+CEMADEN: soma dos pluviômetros de 16.421 mm·estação em 24 h. Open-Meteo: 197,2 mm somados nas capitais do Norte na previsão de 7 dias.
