@@ -1,0 +1,57 @@
+[
+  {
+    "id": "f1",
+    "fala": "Atenção, noroeste gaúcho! Neste domingo, a chuva pode passar de cento e vinte milímetros em doze horas, segundo a Defesa Civil. É o alerta deste sábado, doze de dezembro.",
+    "legenda": "Atenção, noroeste gaúcho! Neste domingo, a chuva pode passar de 120 mm em 12 horas, segundo a Defesa Civil. É o alerta deste sábado, 12 de dezembro."
+  },
+  {
+    "id": "f2",
+    "fala": "Domingo tem risco de granizo nas Missões e no Noroeste. A Defesa Civil prevê risco de alagamentos e cheias em arroios até segunda.",
+    "legenda": "Domingo tem risco de granizo nas Missões e no Noroeste. A Defesa Civil prevê risco de alagamentos e cheias em arroios até segunda."
+  },
+  {
+    "id": "f3",
+    "fala": "O Inmet tem aviso laranja de tempestade domingo em áreas do Sul e de Mato Grosso do Sul. Segunda de manhã, segue em áreas do Sul.",
+    "legenda": "O Inmet tem aviso laranja de tempestade domingo em áreas do Sul e de Mato Grosso do Sul. Segunda de manhã, segue em áreas do Sul."
+  },
+  {
+    "id": "f4",
+    "fala": "No centro-sul do Paraná, o Open Meteo prevê cento e trinta e seis vírgula nove milímetros de domingo a sábado, com pico na terça.",
+    "legenda": "No centro-sul do Paraná, o Open-Meteo prevê 136,9 mm de domingo a sábado, com pico na terça."
+  },
+  {
+    "id": "f5",
+    "fala": "O aviso vermelho de calor segue até segunda em cinco estados. Na terça, o modelo aponta quarenta vírgula oito graus no interior do Piauí.",
+    "legenda": "O aviso vermelho de calor segue até segunda em 5 estados. Na terça, o modelo aponta 40,8 °C no interior do Piauí."
+  },
+  {
+    "id": "f6",
+    "fala": "Na segunda, há previsão de vinte e nove vírgula nove milímetros num ponto do leste do Amapá.",
+    "legenda": "Na segunda, há previsão de 29,9 mm num ponto do leste do Amapá."
+  },
+  {
+    "id": "f7",
+    "fala": "Na quinta, em Treviso, na encosta da Serra Geral, a mínima prevista é de doze graus.",
+    "legenda": "Na quinta, em Treviso, na encosta da Serra Geral, a mínima prevista é de 12 °C."
+  },
+  {
+    "id": "f8",
+    "fala": "Sábado, no oeste gaúcho, o modelo prevê rajadas de setenta e três vírgula oito quilômetros por hora.",
+    "legenda": "Sábado, no oeste gaúcho, o modelo prevê rajadas de 73,8 km/h."
+  },
+  {
+    "id": "f9",
+    "fala": "Na chuva forte, evite ruas alagadas e procure abrigo longe de árvores.",
+    "legenda": "Na chuva forte, evite ruas alagadas e procure abrigo longe de árvores."
+  },
+  {
+    "id": "f10",
+    "fala": "Como está o clima na sua cidade? Comenta aqui.",
+    "legenda": "Como está o clima na sua cidade? Comenta aqui."
+  },
+  {
+    "id": "f11",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]
