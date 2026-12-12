@@ -1,0 +1,52 @@
+[
+  {
+    "id": "f1",
+    "fala": "Setecentas e vinte e três cidades do Sul em alerta de temporal hoje. É a previsão deste sábado, doze de dezembro.",
+    "legenda": "723 cidades do Sul em alerta de temporal hoje. É a previsão deste sábado, 12 de dezembro."
+  },
+  {
+    "id": "f2",
+    "fala": "No Brasil, o aviso laranja do Inmet cobre mil e noventa e quatro municípios. Pode chover até cem milímetros no dia em pontos da área do aviso.",
+    "legenda": "No Brasil, o aviso laranja do INMET cobre 1.094 municípios. Pode chover até 100 milímetros no dia em pontos da área do aviso."
+  },
+  {
+    "id": "f3",
+    "fala": "Uma baixa pressão deve concentrar o ar quente e úmido que desce da Amazônia. É esse encontro que alimenta os temporais.",
+    "legenda": "Uma baixa pressão deve concentrar o ar quente e úmido que desce da Amazônia. É esse encontro que alimenta os temporais."
+  },
+  {
+    "id": "f4",
+    "fala": "Atenção no oeste e noroeste do Paraná, no sul e sudeste de Mato Grosso do Sul e no Paraguai. A chuva pode vir com trovoadas fortes.",
+    "legenda": "Atenção no oeste e noroeste do Paraná, no sul e sudeste de Mato Grosso do Sul e no Paraguai. A chuva pode vir com trovoadas fortes."
+  },
+  {
+    "id": "f5",
+    "fala": "Onde a chuva apertar, pode haver alagamento e enxurrada. Se você encontrar uma via alagada, não tente atravessar.",
+    "legenda": "Onde a chuva apertar, pode haver alagamento e enxurrada. Se você encontrar uma via alagada, não tente atravessar."
+  },
+  {
+    "id": "f6",
+    "fala": "No oeste catarinense e no noroeste gaúcho, espere pancadas isoladas. À noite, elas podem se organizar no norte do Rio Grande do Sul.",
+    "legenda": "No oeste catarinense e no noroeste gaúcho, espere pancadas isoladas. À noite, elas podem se organizar no norte do Rio Grande do Sul."
+  },
+  {
+    "id": "f7",
+    "fala": "Amanhã, o risco de temporais aumenta no noroeste gaúcho, no oeste de Santa Catarina e no sudoeste e centro do Paraná.",
+    "legenda": "Amanhã, o risco de temporais aumenta no noroeste gaúcho, no oeste de Santa Catarina e no sudoeste e centro do Paraná."
+  },
+  {
+    "id": "f8",
+    "fala": "Na segunda e na terça, uma frente fria pode reforçar a chuva no oeste da região Sul. O ponto de maior acumulado ainda pode mudar.",
+    "legenda": "Na segunda e na terça, uma frente fria pode reforçar a chuva no oeste da região Sul. O ponto de maior acumulado ainda pode mudar."
+  },
+  {
+    "id": "f9",
+    "fala": "Como está o clima na sua cidade? Comenta aqui.",
+    "legenda": "Como está o clima na sua cidade? Comenta aqui."
+  },
+  {
+    "id": "f10",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]
