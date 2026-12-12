@@ -1,0 +1,47 @@
+[
+  {
+    "id": "f1",
+    "fala": "Três impactos da enxurrada em Major Gersino hoje. É o Impacto Sul desta sexta, onze de dezembro.",
+    "legenda": "3 impactos da enxurrada em Major Gersino hoje. É o Impacto Sul desta sexta, 11 de dezembro."
+  },
+  {
+    "id": "f2",
+    "fala": "A água tomou ruas, invadiu casas e atingiu propriedades rurais. Riachos subiram na região da Grande Florianópolis.",
+    "legenda": "A água tomou ruas, invadiu casas e atingiu propriedades rurais. Riachos subiram na região da Grande Florianópolis."
+  },
+  {
+    "id": "f3",
+    "fala": "Áreas de instabilidade despejaram chuva forte em pontos do leste catarinense. A chuva deve continuar por lá nesta noite.",
+    "legenda": "Áreas de instabilidade despejaram chuva forte em pontos do leste catarinense. A chuva deve continuar por lá nesta noite."
+  },
+  {
+    "id": "f4",
+    "fala": "Para amanhã, o Inmet alerta para tempestades no Sul. A previsão nas áreas em alerta chega a cem milímetros no dia.",
+    "legenda": "Para amanhã, o INMET alerta para tempestades no Sul. A previsão nas áreas em alerta chega a 100 milímetros no dia."
+  },
+  {
+    "id": "f5",
+    "fala": "No Paraná, oeste, sudoeste e noroeste devem ter instabilidade. O aviso laranja de sábado abrange trezentos e noventa e nove municípios paranaenses.",
+    "legenda": "No Paraná, oeste, sudoeste e noroeste devem ter instabilidade. O aviso laranja de sábado abrange 399 municípios paranaenses."
+  },
+  {
+    "id": "f6",
+    "fala": "Em Santa Catarina, cento e noventa e quatro municípios estão no aviso laranja de sábado. Nas áreas em alerta, o vento pode chegar a cem quilômetros por hora.",
+    "legenda": "Em Santa Catarina, 194 municípios estão no aviso laranja de sábado. Nas áreas em alerta, o vento pode chegar a 100 km/h."
+  },
+  {
+    "id": "f7",
+    "fala": "No Rio Grande do Sul, o alerta se amplia no domingo. O aviso laranja passa de cento e trinta para quatrocentos e oitenta e um municípios.",
+    "legenda": "No Rio Grande do Sul, o alerta se amplia no domingo. O aviso laranja passa de 130 para 481 municípios."
+  },
+  {
+    "id": "f8",
+    "fala": "Como está o clima na sua cidade? Comenta aqui.",
+    "legenda": "Como está o clima na sua cidade? Comenta aqui."
+  },
+  {
+    "id": "f9",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]
