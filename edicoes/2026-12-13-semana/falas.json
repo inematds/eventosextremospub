@@ -1,0 +1,62 @@
+[
+  {
+    "id": "f1",
+    "fala": "Até cento e noventa e um milímetros de chuva previstos num ponto do oeste do Paraná até domingo. Sua rua fica debaixo d’água? Hoje é treze de dezembro.",
+    "legenda": "Até 191 mm de chuva previstos num ponto do oeste do Paraná até domingo. Sua rua fica debaixo d’água? Hoje é 13 de dezembro."
+  },
+  {
+    "id": "f2",
+    "fala": "O Open Meteo prevê noventa vírgula três milímetros só na terça nesse mesmo ponto.",
+    "legenda": "O Open-Meteo prevê 90,3 mm só na terça nesse mesmo ponto."
+  },
+  {
+    "id": "f3",
+    "fala": "No Rio Grande do Sul, o INMET emitiu aviso vermelho de tempestade para cento e quarenta e cinco municípios, até as nove da manhã de segunda.",
+    "legenda": "No Rio Grande do Sul, o INMET emitiu aviso vermelho de tempestade para 145 municípios, até as 9h de segunda."
+  },
+  {
+    "id": "f4",
+    "fala": "Segundo o INMET, a frente fria pode espalhar chuva pelo Centro-Oeste e Sudeste entre terça e quarta. Em Belo Horizonte, o modelo prevê setenta e nove vírgula cinco milímetros na semana.",
+    "legenda": "Segundo o INMET, a frente fria pode espalhar chuva pelo Centro-Oeste e Sudeste entre terça e quarta. Em Belo Horizonte, o modelo prevê 79,5 mm na semana."
+  },
+  {
+    "id": "f5",
+    "fala": "No oeste do Amazonas, podem cair oitenta e seis vírgula nove milímetros na semana num ponto, com pico na quarta.",
+    "legenda": "No oeste do Amazonas, podem cair 86,9 mm na semana num ponto, com pico na quarta."
+  },
+  {
+    "id": "f6",
+    "fala": "No norte da Bahia, o calor pode atingir quarenta e um vírgula um graus na quarta.",
+    "legenda": "No norte da Bahia, o calor pode atingir 41,1 °C na quarta."
+  },
+  {
+    "id": "f7",
+    "fala": "Na serra catarinense, a mínima prevista para quinta cai a onze vírgula quatro graus.",
+    "legenda": "Na serra catarinense, a mínima prevista para quinta cai a 11,4 °C."
+  },
+  {
+    "id": "f8",
+    "fala": "No norte de Minas, quinta pode ter rajada de setenta e dois vírgula sete quilômetros por hora.",
+    "legenda": "No norte de Minas, quinta pode ter rajada de 72,7 km/h."
+  },
+  {
+    "id": "f9",
+    "fala": "E nos próximos quinze dias? De vinte e um a vinte e oito de dezembro, é tendência. Pode mudar.",
+    "legenda": "E nos próximos 15 dias? De 21 a 28/12, é tendência. Pode mudar."
+  },
+  {
+    "id": "f10",
+    "fala": "Em Goiás, o modelo projeta cento e quarenta e nove vírgula dois milímetros num ponto nesse período.",
+    "legenda": "Em Goiás, o modelo projeta 149,2 mm num ponto nesse período."
+  },
+  {
+    "id": "f11",
+    "fala": "Como está o clima na sua cidade? Comenta aqui.",
+    "legenda": "Como está o clima na sua cidade? Comenta aqui."
+  },
+  {
+    "id": "f12",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]
