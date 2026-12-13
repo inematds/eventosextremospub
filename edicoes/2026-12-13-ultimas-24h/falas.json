@@ -1,0 +1,62 @@
+[
+  {
+    "id": "f1",
+    "fala": "Domingo, treze de dezembro de dois mil e vinte e seis. Chuva forte em Salvador e risco de temporal no Sul.",
+    "legenda": "Domingo, 13 de dezembro de 2026. Chuva forte em Salvador e risco de temporal no Sul."
+  },
+  {
+    "id": "f2",
+    "fala": "Em Salvador, Doron registrou oitenta e sete milímetros em vinte e quatro horas.",
+    "legenda": "Em Salvador, Doron registrou 87 milímetros em 24 horas."
+  },
+  {
+    "id": "f3",
+    "fala": "Quaraí, no Rio Grande do Sul, registrou setenta e cinco vírgula dois milímetros em vinte e quatro horas.",
+    "legenda": "Quaraí, no Rio Grande do Sul, registrou 75,2 milímetros em 24 horas."
+  },
+  {
+    "id": "f4",
+    "fala": "O rio Paraitinga transbordou em São Paulo. Rio Preto, em Minas, registrou cinquenta e seis milímetros.",
+    "legenda": "O rio Paraitinga transbordou em São Paulo. Rio Preto, em Minas, registrou 56 milímetros."
+  },
+  {
+    "id": "f5",
+    "fala": "Em Petrolina de Goiás, o Cemaden mediu cinquenta e seis vírgula quatro milímetros.",
+    "legenda": "Em Petrolina de Goiás, o Cemaden mediu 56,4 milímetros."
+  },
+  {
+    "id": "f6",
+    "fala": "Em Santarém, setenta e dois atendimentos por sintomas ligados à fumaça no sábado. No Brasil, o satélite detectou três mil quatrocentos e vinte e três focos.",
+    "legenda": "Em Santarém, 72 atendimentos por sintomas ligados à fumaça no sábado. No Brasil, o satélite detectou 3.423 focos."
+  },
+  {
+    "id": "f7",
+    "fala": "E hoje? Aviso laranja de tempestade em quatro estados, com risco de granizo. Onda de calor em aviso vermelho.",
+    "legenda": "E hoje? Aviso laranja de tempestade em 4 estados, com risco de granizo. Onda de calor em aviso vermelho."
+  },
+  {
+    "id": "f8",
+    "fala": "Amanhã, a Defesa Civil prevê chuva acima de cento e vinte milímetros em doze horas em pontos do Rio Grande do Sul.",
+    "legenda": "Amanhã, a Defesa Civil prevê chuva acima de 120 milímetros em 12 horas em pontos do Rio Grande do Sul."
+  },
+  {
+    "id": "f9",
+    "fala": "Os próximos sete dias. Quarta deve somar mais chuva nas capitais. Centro-Oeste deve liderar. Teresina pode chegar a trinta e nove vírgula nove graus.",
+    "legenda": "Os próximos 7 dias. Quarta deve somar mais chuva nas capitais. Centro-Oeste deve liderar. Teresina pode chegar a 39,9 graus."
+  },
+  {
+    "id": "f10",
+    "fala": "Volumes somados. Pluviômetros: doze mil cento e sessenta e quatro milímetros em vinte e quatro horas. Nas capitais, oitocentos e cinquenta e cinco milímetros previstos na semana.",
+    "legenda": "Volumes somados. Pluviômetros: 12.164 milímetros em 24 horas. Nas capitais, 855 milímetros previstos na semana."
+  },
+  {
+    "id": "f11",
+    "fala": "Como está o clima na sua cidade? Comenta aqui.",
+    "legenda": "Como está o clima na sua cidade? Comenta aqui."
+  },
+  {
+    "id": "f12",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]
