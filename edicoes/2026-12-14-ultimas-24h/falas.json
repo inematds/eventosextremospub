@@ -1,0 +1,62 @@
+[
+  {
+    "id": "f1",
+    "fala": "Segunda-feira, quatorze de dezembro de dois mil e vinte e seis. Alerta vermelho de tempestade no Sul. Reforço contra a fumaça no Pará.",
+    "legenda": "Segunda-feira, 14 de dezembro de 2026. Alerta vermelho de tempestade no Sul. Reforço contra a fumaça no Pará."
+  },
+  {
+    "id": "f2",
+    "fala": "Porto Vera Cruz, no Rio Grande do Sul, registrou duzentos e vinte e três vírgula quatro milímetros em vinte e quatro horas. Uruguaiana teve alagamentos.",
+    "legenda": "Porto Vera Cruz, no Rio Grande do Sul, registrou 223,4 milímetros em 24 horas. Uruguaiana teve alagamentos."
+  },
+  {
+    "id": "f3",
+    "fala": "Em Santarém, trinta e quatro profissionais reforçam o atendimento. No Brasil, três mil trezentas e seis detecções de calor no domingo.",
+    "legenda": "Em Santarém, 34 profissionais reforçam o atendimento. No Brasil, 3.306 detecções de calor no domingo."
+  },
+  {
+    "id": "f4",
+    "fala": "No Espírito Santo, Ibatiba registrou setenta e cinco vírgula seis milímetros de chuva em vinte e quatro horas.",
+    "legenda": "No Espírito Santo, Ibatiba registrou 75,6 milímetros de chuva em 24 horas."
+  },
+  {
+    "id": "f5",
+    "fala": "No Ceará, o aeroporto de Juazeiro do Norte marcou trinta e nove graus no domingo.",
+    "legenda": "No Ceará, o aeroporto de Juazeiro do Norte marcou 39 graus no domingo."
+  },
+  {
+    "id": "f6",
+    "fala": "Em Goiás, Novo Gama registrou trinta e dois vírgula seis milímetros de chuva.",
+    "legenda": "Em Goiás, Novo Gama registrou 32,6 milímetros de chuva."
+  },
+  {
+    "id": "f7",
+    "fala": "E hoje? Alerta vermelho de tempestade no Rio Grande do Sul até as nove da manhã. Onda de calor em cinco estados até a noite.",
+    "legenda": "E hoje? Alerta vermelho de tempestade no Rio Grande do Sul até as 9 da manhã. Onda de calor em 5 estados até a noite."
+  },
+  {
+    "id": "f8",
+    "fala": "Amanhã, o Open-Meteo prevê treze vírgula oito milímetros em Porto Alegre.",
+    "legenda": "Amanhã, o Open-Meteo prevê 13,8 milímetros em Porto Alegre."
+  },
+  {
+    "id": "f9",
+    "fala": "Os próximos sete dias. Quarta deve somar mais chuva nas capitais. Norte lidera a previsão. Teresina pode chegar a trinta e nove vírgula nove graus.",
+    "legenda": "Os próximos 7 dias. Quarta deve somar mais chuva nas capitais. Norte lidera a previsão. Teresina pode chegar a 39,9 graus."
+  },
+  {
+    "id": "f10",
+    "fala": "Volumes somados. Pluviômetros: dezoito mil cento e um milímetros em vinte e quatro horas. Nas capitais, novecentos e dezenove milímetros previstos na semana.",
+    "legenda": "Volumes somados. Pluviômetros: 18.101 milímetros em 24 horas. Nas capitais, 919 milímetros previstos na semana."
+  },
+  {
+    "id": "f11",
+    "fala": "Como está o clima na sua cidade? Comenta aqui.",
+    "legenda": "Como está o clima na sua cidade? Comenta aqui."
+  },
+  {
+    "id": "f12",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]

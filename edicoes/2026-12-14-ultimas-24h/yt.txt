@@ -1,0 +1,8 @@
+Clima 24 h 14/12 | 223,4 mm no RS, alerta vermelho e fumaça no Pará
+O CEMADEN mediu em 24 h 223,4 mm em Porto Vera Cruz (RS), 75,6 mm em Ibatiba (ES) e 32,6 mm em Novo Gama (GO).
+A Prefeitura de Uruguaiana registrou alagamentos em ruas e residências após 140 mm de chuva em 24 h.
+Segundo o Ministério da Saúde, 34 profissionais reforçam o atendimento em Santarém (PA). O INPE registrou com o GOES-19 3.306 detecções de calor no Brasil, 1.919 no Pará em 13/12 UTC.
+O aeroporto de Juazeiro do Norte (CE) marcou 39 °C no domingo, segundo o METAR divulgado pela NOAA.
+O INMET emitiu alerta vermelho de tempestade em áreas de 145 municípios gaúchos até 9h e aviso vermelho de calor em 147 municípios até 23h59.
+O Open-Meteo prevê 37,8 mm em Porto Alegre na segunda e 13,8 mm na terça. Na soma das capitais, quarta tem a maior chuva prevista, o Norte lidera a semana e Teresina pode chegar a 39,9 °C.
+A soma dos pluviômetros do CEMADEN chega a 18.101 mm·estação em 24 h. O Open-Meteo prevê 919 mm somados nos pontos das 27 capitais em 7 dias. Valores inteiros truncados.
