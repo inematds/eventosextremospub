@@ -1,0 +1,52 @@
+[
+  {
+    "id": "f1",
+    "fala": "Um terremoto derrubou casas na província de Gansu, na China. As autoridades confirmaram sessenta e uma vítimas e cento e vinte e um feridos. O resgate continuava sob neve.",
+    "legenda": "Um terremoto derrubou casas na província de Gansu, na China. As autoridades confirmaram 61 vítimas e 121 feridos. O resgate continuava sob neve."
+  },
+  {
+    "id": "f2",
+    "fala": "O tremor atingiu Huining às cinco e treze da manhã do dia catorze, na China. Em Brasília, eram seis e treze da tarde do dia treze. A rede chinesa mediu magnitude cinco vírgula oito. O serviço geológico americano registrou cinco vírgula quatro de magnitude.",
+    "legenda": "O tremor atingiu Huining às 05h13 do dia 14, na China. Em Brasília, eram 18h13 do dia 13. A rede chinesa mediu magnitude 5,8. O Serviço Geológico americano registrou 5,4 de magnitude."
+  },
+  {
+    "id": "f3",
+    "fala": "O abalo começou a dez quilômetros de profundidade. Veja no corte como as ondas sobem até a superfície. Em Baiyin, o chão tremeu forte. O abalo também foi sentido em Lanzhou e Dingxi.",
+    "legenda": "O abalo começou a 10 quilômetros de profundidade. Veja no corte como as ondas sobem até a superfície. Em Baiyin, o chão tremeu forte. O abalo também foi sentido em Lanzhou e Dingxi."
+  },
+  {
+    "id": "f4",
+    "fala": "Aqui você vê a intensidade estimada em cada lugar. A magnitude mede o tamanho do terremoto. O modelo de impacto do serviço americano ficou no nível amarelo e estimou quase quarenta e quatro mil pessoas expostas a tremor forte.",
+    "legenda": "Aqui você vê a intensidade estimada em cada lugar. A magnitude mede o tamanho do terremoto. O modelo de impacto do serviço americano ficou no nível amarelo e estimou quase 44 mil pessoas expostas a tremor forte."
+  },
+  {
+    "id": "f5",
+    "fala": "Até as oito da manhã na China, o instituto de Gansu registrou quarenta e sete réplicas. O terremoto foi em terra e a consulta ao centro americano não mostrou boletim de tsunami para Gansu.",
+    "legenda": "Até as 08h na China, o instituto de Gansu registrou 47 réplicas. O terremoto foi em terra e a consulta ao centro americano não mostrou boletim de tsunami para Gansu."
+  },
+  {
+    "id": "f6",
+    "fala": "A província já tinha registrado outro terremoto raso em dezoito de dezembro de dois mil e vinte e três, em Jishishan.",
+    "legenda": "A província já tinha registrado outro terremoto raso em 18/12/2023, em Jishishan."
+  },
+  {
+    "id": "f7",
+    "fala": "No mundo, de treze a catorze de dezembro, o catálogo americano registrou duzentos e dezessete terremotos em vinte e quatro horas. Dezessete tiveram magnitude quatro e meio ou mais.",
+    "legenda": "No mundo, de 13 a 14/12, o catálogo americano registrou 217 terremotos em 24 horas. 17 tiveram magnitude 4,5 ou mais."
+  },
+  {
+    "id": "f8",
+    "fala": "De sete a catorze de dezembro, foram cento e quatro abalos de quatro e meio ou mais. O maior, de cinco vírgula nove, foi no dia nove, numa dorsal entre o oceano Índico e a Antártida.",
+    "legenda": "De 07 a 14/12, foram 104 abalos de 4,5 ou mais. O maior, de 5,9, foi no dia 09, numa dorsal entre o oceano Índico e a Antártida."
+  },
+  {
+    "id": "f9",
+    "fala": "Como está o clima na sua cidade?",
+    "legenda": "Como está o clima na sua cidade?"
+  },
+  {
+    "id": "f10",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]

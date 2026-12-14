@@ -1,0 +1,18 @@
+Terremoto grande: 61 vítimas em Gansu, na China | 14/12/2026
+
+O terremoto atingiu Huining, na província de Gansu, às 05h13 de 14/12 na China (18h13 de 13/12 no horário de Brasília). A rede sísmica chinesa registrou magnitude 5,8. O USGS registrou 5,4. As duas fontes indicam 10 km de profundidade.
+
+As autoridades locais confirmaram 61 vítimas e 121 feridos até as 13h locais de 14/12. O instituto sísmico de Gansu confirmou desabamentos e registrou 47 réplicas até as 08h locais. O PAGER amarelo do USGS é uma estimativa de impacto.
+
+No catálogo USGS, a coleta das 04h de Brasília somou 217 terremotos de 13 a 14/12, 17 de magnitude 4,5 ou maior. De 07 a 14/12, foram 104 nessa faixa.
+
+Fontes
+USGS, evento, ShakeMap e PAGER: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t
+Instituto Sísmico de Gansu, abalo sentido e danos: https://www.gsdzj.gov.cn/info/1026/30716.htm
+Rede sísmica chinesa e informe de réplicas: https://www.gsdzj.gov.cn/info/1026/30717.htm
+Balanço das autoridades locais via Xinhua: https://www.news.cn/20261214/67d81ca7b4d8463682b25774894c5204/c.html
+NOAA: https://www.tsunami.gov/
+GDACS/ECHO, histórico de Jishishan: https://www.gdacs.org/report.aspx?episodeid=1543048&eventid=1406601&eventtype=EQ
+USGS, últimos 7 dias: https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_week.geojson
+
+Aprenda IA de graça em https://inema.club/
