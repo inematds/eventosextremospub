@@ -1,0 +1,52 @@
+[
+  {
+    "id": "f1",
+    "fala": "Alerta vermelho em cento e quarenta e cinco municípios do Rio Grande do Sul esta noite. É o Impacto Sul deste domingo, treze de dezembro.",
+    "legenda": "Alerta vermelho em 145 municípios do Rio Grande do Sul esta noite. É o Impacto Sul deste domingo, 13 de dezembro."
+  },
+  {
+    "id": "f2",
+    "fala": "Na região de Uruguaiana, a chuva da noite passada causou alagamentos e houve queda de granizo no interior.",
+    "legenda": "Na região de Uruguaiana, a chuva da noite passada causou alagamentos e houve queda de granizo no interior."
+  },
+  {
+    "id": "f3",
+    "fala": "Em Alegrete, uma estação do Cemaden mediu cento e vinte e seis vírgula dois milímetros em vinte e quatro horas.",
+    "legenda": "Em Alegrete, uma estação do Cemaden mediu 126,2 milímetros em 24 horas."
+  },
+  {
+    "id": "f4",
+    "fala": "O sistema de instabilidade veio da Argentina, onde caiu granizo enorme, e agora espalha temporais pelos três estados do Sul.",
+    "legenda": "O sistema de instabilidade veio da Argentina, onde caiu granizo enorme, e agora espalha temporais pelos 3 estados do Sul."
+  },
+  {
+    "id": "f5",
+    "fala": "O aviso vermelho do Inmet vai desta noite até as nove da manhã de segunda. No oeste gaúcho, as rajadas podem passar de cem quilômetros por hora.",
+    "legenda": "O aviso vermelho do INMET vai desta noite até as 9 da manhã de segunda. No oeste gaúcho, as rajadas podem passar de 100 km/h."
+  },
+  {
+    "id": "f6",
+    "fala": "No extremo oeste de Santa Catarina, pode chover forte. O aviso laranja de segunda de manhã abrange duzentos e seis municípios catarinenses.",
+    "legenda": "No extremo oeste de Santa Catarina, pode chover forte. O aviso laranja de segunda de manhã abrange 206 municípios catarinenses."
+  },
+  {
+    "id": "f7",
+    "fala": "No Paraná, atenção no oeste. Cascavel está entre os cento e trinta e cinco municípios paranaenses sob aviso laranja na manhã de segunda.",
+    "legenda": "No Paraná, atenção no oeste. Cascavel está entre os 135 municípios paranaenses sob aviso laranja na manhã de segunda."
+  },
+  {
+    "id": "f8",
+    "fala": "O risco no Sul segue na segunda. Na terça, ainda há aviso amarelo de tempestade nos três estados.",
+    "legenda": "O risco no Sul segue na segunda. Na terça, ainda há aviso amarelo de tempestade nos 3 estados."
+  },
+  {
+    "id": "f9",
+    "fala": "Como está o clima na sua cidade? Comenta aqui.",
+    "legenda": "Como está o clima na sua cidade? Comenta aqui."
+  },
+  {
+    "id": "f10",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]
