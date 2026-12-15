@@ -1,0 +1,62 @@
+[
+  {
+    "id": "f1",
+    "fala": "Terça-feira, quinze de dezembro de dois mil e vinte e seis. duzentos e trinta e oito milímetros no Sul. Resgate em São Paulo.",
+    "legenda": "Terça-feira, 15 de dezembro de 2026. 238 milímetros no Sul. Resgate em São Paulo."
+  },
+  {
+    "id": "f2",
+    "fala": "Esse volume caiu na manhã de segunda em Tenente Portela, com alagamentos.",
+    "legenda": "Esse volume caiu na manhã de segunda em Tenente Portela, com alagamentos."
+  },
+  {
+    "id": "f3",
+    "fala": "São Paulo teve vinte e dois chamados por enchente. No Butantã, passageiros de um ônibus foram retirados de bote.",
+    "legenda": "São Paulo teve 22 chamados por enchente. No Butantã, passageiros de um ônibus foram retirados de bote."
+  },
+  {
+    "id": "f4",
+    "fala": "No Pará, o satélite registrou mil duzentas e vinte e quatro detecções de calor na segunda. No país, foram três mil trezentas e seis detecções.",
+    "legenda": "No Pará, o satélite registrou 1.224 detecções de calor na segunda. No país, foram 3.306 detecções."
+  },
+  {
+    "id": "f5",
+    "fala": "Em Maragogi, Alagoas, um pluviômetro marcou cento e nove vírgula zero seis milímetros em vinte e quatro horas.",
+    "legenda": "Em Maragogi, Alagoas, um pluviômetro marcou 109,06 milímetros em 24 horas."
+  },
+  {
+    "id": "f6",
+    "fala": "Em Itaquiraí, Mato Grosso do Sul, choveu setenta e seis vírgula oito milímetros em vinte e quatro horas.",
+    "legenda": "Em Itaquiraí, Mato Grosso do Sul, choveu 76,8 milímetros em 24 horas."
+  },
+  {
+    "id": "f7",
+    "fala": "E hoje? Alerta laranja de tempestade em áreas de quatro estados. Onda de calor em vermelho.",
+    "legenda": "E hoje? Alerta laranja de tempestade em áreas de 4 estados. Onda de calor em vermelho."
+  },
+  {
+    "id": "f8",
+    "fala": "Amanhã, Campo Grande deve ter vinte e um vírgula cinco milímetros de chuva.",
+    "legenda": "Amanhã, Campo Grande deve ter 21,5 milímetros de chuva."
+  },
+  {
+    "id": "f9",
+    "fala": "Os próximos sete dias. Sábado deve somar mais chuva nas capitais. Norte lidera a previsão. Teresina pode chegar a trinta e nove vírgula sete graus.",
+    "legenda": "Os próximos 7 dias. Sábado deve somar mais chuva nas capitais. Norte lidera a previsão. Teresina pode chegar a 39,7 graus."
+  },
+  {
+    "id": "f10",
+    "fala": "Volumes somados. Em vinte e quatro horas, vinte e três mil e cinquenta e nove milímetros nos pluviômetros. Nas capitais, novecentos e vinte e dois milímetros previstos em sete dias.",
+    "legenda": "Volumes somados. Em 24 horas, 23.059 milímetros nos pluviômetros. Nas capitais, 922 milímetros previstos em 7 dias."
+  },
+  {
+    "id": "f11",
+    "fala": "Como está o clima na sua cidade? Comenta aqui.",
+    "legenda": "Como está o clima na sua cidade? Comenta aqui."
+  },
+  {
+    "id": "f12",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]
