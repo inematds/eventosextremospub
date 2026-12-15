@@ -1,0 +1,57 @@
+[
+  {
+    "id": "f1",
+    "fala": "Até cem milímetros de chuva podem cair no oeste do Paraná até amanhã. É a previsão desta terça, quinze de dezembro.",
+    "legenda": "Até 100 mm de chuva podem cair no oeste do Paraná até amanhã. É a previsão desta terça, 15 de dezembro."
+  },
+  {
+    "id": "f2",
+    "fala": "A frente fria vai se afastando devagar. Hoje, ainda deve manter a chuva forte entre o sul de Mato Grosso do Sul e o oeste paranaense.",
+    "legenda": "A frente fria vai se afastando devagar. Hoje, ainda deve manter a chuva forte entre o sul de Mato Grosso do Sul e o oeste paranaense."
+  },
+  {
+    "id": "f3",
+    "fala": "Se você está perto de Umuarama, Toledo ou Cascavel, atenção. Com o solo encharcado, a chuva pode provocar enxurradas e deslizamentos.",
+    "legenda": "Se você está perto de Umuarama, Toledo ou Cascavel, atenção. Com o solo encharcado, a chuva pode provocar enxurradas e deslizamentos."
+  },
+  {
+    "id": "f4",
+    "fala": "No centro-leste do Paraná, a previsão é de cinquenta a oitenta milímetros. No nordeste catarinense, pode chegar a setenta milímetros.",
+    "legenda": "No centro-leste do Paraná, a previsão é de 50 a 80 mm. No nordeste catarinense, pode chegar a 70 mm."
+  },
+  {
+    "id": "f5",
+    "fala": "Hoje, o aviso laranja de tempestade do Inmet vale para quatrocentos e quarenta e sete municípios em quatro estados.",
+    "legenda": "Hoje, o aviso laranja de tempestade do INMET vale para 447 municípios em 4 estados."
+  },
+  {
+    "id": "f6",
+    "fala": "No sul de São Paulo, podem cair pancadas com temporais isolados. No Sudeste e no Centro-Oeste, também há risco de trovoadas.",
+    "legenda": "No sul de São Paulo, podem cair pancadas com temporais isolados. No Sudeste e no Centro-Oeste, também há risco de trovoadas."
+  },
+  {
+    "id": "f7",
+    "fala": "Amanhã, a chuva pode apertar na Grande Curitiba e no nordeste catarinense. No sul paulista e no sul de Minas, deve ser mais contínua.",
+    "legenda": "Amanhã, a chuva pode apertar na Grande Curitiba e no nordeste catarinense. No sul paulista e no sul de Minas, deve ser mais contínua."
+  },
+  {
+    "id": "f8",
+    "fala": "Quinta e sexta devem ter períodos secos no oeste catarinense. Pancadas ainda podem atingir o Paraná, o Sudeste e o Centro-Oeste.",
+    "legenda": "Quinta e sexta devem ter períodos secos no oeste catarinense. Pancadas ainda podem atingir o Paraná, o Sudeste e o Centro-Oeste."
+  },
+  {
+    "id": "f9",
+    "fala": "No fim de semana, temporais podem voltar ao Sul com outra frente fria e uma área de baixa pressão.",
+    "legenda": "No fim de semana, temporais podem voltar ao Sul com outra frente fria e uma área de baixa pressão."
+  },
+  {
+    "id": "f10",
+    "fala": "Como está o clima na sua cidade? Comenta aqui.",
+    "legenda": "Como está o clima na sua cidade? Comenta aqui."
+  },
+  {
+    "id": "f11",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]
