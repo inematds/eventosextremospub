@@ -1,0 +1,57 @@
+[
+  {
+    "id": "f1",
+    "fala": "Atenção, sul de São Paulo. Até cento e vinte vírgula um milímetros de chuva previstos num ponto, de quarta a terça. Hoje é quinze de dezembro.",
+    "legenda": "Atenção, sul de São Paulo. Até 120,1 mm de chuva previstos num ponto, de quarta a terça. Hoje é 15 de dezembro."
+  },
+  {
+    "id": "f2",
+    "fala": "Se você vai pegar estrada na quinta, a previsão indica sessenta e dois vírgula quatro milímetros naquele ponto.",
+    "legenda": "Se você vai pegar estrada na quinta, a previsão indica 62,4 mm naquele ponto."
+  },
+  {
+    "id": "f3",
+    "fala": "Curitiba, se prepare pra quarta. O modelo prevê sessenta e três vírgula oito milímetros de chuva.",
+    "legenda": "Curitiba, se prepare pra quarta. O modelo prevê 63,8 mm de chuva."
+  },
+  {
+    "id": "f4",
+    "fala": "De quarta a sábado, o INMET tem avisos amarelos de tempestade em áreas do Paraná e de São Paulo, e outras regiões.",
+    "legenda": "De quarta a sábado, o INMET tem avisos amarelos de tempestade em áreas do Paraná e de São Paulo, e outras regiões."
+  },
+  {
+    "id": "f5",
+    "fala": "No sudeste do Amazonas, um ponto pode somar cento e dois vírgula quatro milímetros até terça, com o maior volume na quinta.",
+    "legenda": "No sudeste do Amazonas, um ponto pode somar 102,4 mm até terça, com o maior volume na quinta."
+  },
+  {
+    "id": "f6",
+    "fala": "O INMET tem aviso vermelho de onda de calor em áreas da Bahia até quarta. No oeste baiano, o modelo prevê quarenta e um vírgula um graus no sábado.",
+    "legenda": "O INMET tem aviso vermelho de onda de calor em áreas da Bahia até quarta. No oeste baiano, o modelo prevê 41,1 °C no sábado."
+  },
+  {
+    "id": "f7",
+    "fala": "Na segunda, uma rajada pode chegar a sessenta vírgula cinco quilômetros por hora no oeste do Rio Grande do Norte.",
+    "legenda": "Na segunda, uma rajada pode chegar a 60,5 km/h no oeste do Rio Grande do Norte."
+  },
+  {
+    "id": "f8",
+    "fala": "Na quinta, separe o casaco no Meio-Oeste de Santa Catarina. A mínima prevista num ponto é de catorze graus.",
+    "legenda": "Na quinta, separe o casaco no Meio-Oeste de Santa Catarina. A mínima prevista num ponto é de 14 °C."
+  },
+  {
+    "id": "f9",
+    "fala": "Se a água subir, mude a rota. Nunca atravesse ruas alagadas, nem de carro.",
+    "legenda": "Se a água subir, mude a rota. Nunca atravesse ruas alagadas, nem de carro."
+  },
+  {
+    "id": "f10",
+    "fala": "Como está o clima na sua cidade? Comenta aqui.",
+    "legenda": "Como está o clima na sua cidade? Comenta aqui."
+  },
+  {
+    "id": "f11",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]

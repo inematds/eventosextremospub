@@ -1,0 +1,3498 @@
+{
+ "janela_utc": [
+  "2026-12-14T17:00:03.167213+00:00",
+  "2026-12-15T17:00:03.167213+00:00"
+ ],
+ "coletado_utc": "2026-12-15T17:00:03.167227+00:00",
+ "falhas": [
+  {
+   "fonte": "inmet_estacoes",
+   "erro": "RuntimeError(\"apitempo.inmet.gov.br/estacao/dados/<dia>/<HH00>: 25 pedidos, todos sem dados (status [('204', 25)]); sem token não sai dado de estação\")",
+   "trace": "Traceback (most recent call last):\n  File \"/home/nmaldaner/projetos/eventosextremospub/coleta/ultimas24h.py\", line 42, in deco\n    R[nome] = f()\n              ^^^\n  File \"/home/nmaldaner/projetos/eventosextremospub/coleta/ultimas24h.py\", line 85, in _\n    raise RuntimeError(f\"apitempo.inmet.gov.br/estacao/dados/<dia>/<HH00>: {len(tent)} pedidos, todos sem dados \"\nRuntimeError: apitempo.inmet.gov.br/estacao/dados/<dia>/<HH00>: 25 pedidos, todos sem dados (status [('204', 25)]); sem token não sai dado de estação\n"
+  }
+ ],
+ "inmet_avisos": {
+  "hoje": {
+   "n": 5,
+   "por_tipo_sev": [
+    [
+     "Tempestade",
+     "Perigo Potencial",
+     1
+    ],
+    [
+     "Chuvas Intensas",
+     "Perigo Potencial",
+     1
+    ],
+    [
+     "Baixa Umidade",
+     "Perigo Potencial",
+     1
+    ],
+    [
+     "Tempestade",
+     "Perigo",
+     1
+    ],
+    [
+     "Onda de Calor",
+     "Grande Perigo",
+     1
+    ]
+   ],
+   "ufs_por_sev": {
+    "Perigo Potencial": [
+     "AL",
+     "AM",
+     "BA",
+     "CE",
+     "DF",
+     "GO",
+     "MG",
+     "MS",
+     "MT",
+     "PA",
+     "PB",
+     "PE",
+     "PI",
+     "PR",
+     "RJ",
+     "RN",
+     "RO",
+     "RS",
+     "SC",
+     "SE",
+     "SP",
+     "TO"
+    ],
+    "Perigo": [
+     "MS",
+     "PR",
+     "SC",
+     "SP"
+    ],
+    "Grande Perigo": [
+     "BA",
+     "GO",
+     "MG",
+     "PI",
+     "TO"
+    ]
+   },
+   "avisos": [
+    {
+     "id": 56707,
+     "desc": "Tempestade",
+     "sev": "Perigo Potencial",
+     "inicio": "2026-12-15 00:00",
+     "fim": "2026-12-15 23:59",
+     "municipios": 2739,
+     "ufs": {
+      "GO": 244,
+      "MG": 655,
+      "PR": 399,
+      "SC": 295,
+      "MT": 141,
+      "SP": 645,
+      "MS": 79,
+      "TO": 59,
+      "RS": 79,
+      "RO": 52,
+      "RJ": 90,
+      "DF": 1
+     }
+    },
+    {
+     "id": 56714,
+     "desc": "Chuvas Intensas",
+     "sev": "Perigo Potencial",
+     "inicio": "2026-12-15 08:50",
+     "fim": "2026-12-15 23:59",
+     "municipios": 25,
+     "ufs": {
+      "MT": 7,
+      "PA": 4,
+      "AM": 12,
+      "RO": 2
+     }
+    },
+    {
+     "id": 56715,
+     "desc": "Baixa Umidade",
+     "sev": "Perigo Potencial",
+     "inicio": "2026-12-15 10:00",
+     "fim": "2026-12-16 22:00",
+     "municipios": 510,
+     "ufs": {
+      "CE": 71,
+      "BA": 25,
+      "RN": 75,
+      "PI": 133,
+      "PE": 62,
+      "AL": 21,
+      "PB": 117,
+      "SE": 6
+     }
+    },
+    {
+     "id": 56712,
+     "desc": "Tempestade",
+     "sev": "Perigo",
+     "inicio": "2026-12-15 08:45",
+     "fim": "2026-12-15 23:59",
+     "municipios": 447,
+     "ufs": {
+      "SC": 15,
+      "SP": 59,
+      "PR": 313,
+      "MS": 60
+     }
+    },
+    {
+     "id": 56700,
+     "desc": "Onda de Calor",
+     "sev": "Grande Perigo",
+     "inicio": "2026-12-09 10:55",
+     "fim": "2026-12-16 23:59",
+     "municipios": 147,
+     "ufs": {
+      "BA": 104,
+      "TO": 7,
+      "PI": 8,
+      "MG": 20,
+      "GO": 8
+     }
+    }
+   ]
+  },
+  "futuro": {
+   "n": 6,
+   "por_tipo_sev": [
+    [
+     "Tempestade",
+     "Perigo Potencial",
+     4
+    ],
+    [
+     "Onda de Calor",
+     "Grande Perigo",
+     1
+    ],
+    [
+     "Baixa Umidade",
+     "Perigo Potencial",
+     1
+    ]
+   ],
+   "ufs_por_sev": {
+    "Grande Perigo": [
+     "BA",
+     "GO",
+     "MG",
+     "PI",
+     "TO"
+    ],
+    "Perigo Potencial": [
+     "AC",
+     "AL",
+     "AM",
+     "BA",
+     "CE",
+     "DF",
+     "ES",
+     "GO",
+     "MG",
+     "MS",
+     "MT",
+     "PA",
+     "PB",
+     "PE",
+     "PI",
+     "PR",
+     "RJ",
+     "RN",
+     "RO",
+     "RS",
+     "SC",
+     "SE",
+     "SP",
+     "TO"
+    ]
+   },
+   "avisos": [
+    {
+     "id": 56700,
+     "desc": "Onda de Calor",
+     "sev": "Grande Perigo",
+     "inicio": "2026-12-09 10:55",
+     "fim": "2026-12-16 23:59",
+     "municipios": 147,
+     "ufs": {
+      "BA": 104,
+      "TO": 7,
+      "PI": 8,
+      "MG": 20,
+      "GO": 8
+     }
+    },
+    {
+     "id": 56715,
+     "desc": "Baixa Umidade",
+     "sev": "Perigo Potencial",
+     "inicio": "2026-12-15 10:00",
+     "fim": "2026-12-16 22:00",
+     "municipios": 510,
+     "ufs": {
+      "CE": 71,
+      "BA": 25,
+      "RN": 75,
+      "PI": 133,
+      "PE": 62,
+      "AL": 21,
+      "PB": 117,
+      "SE": 6
+     }
+    },
+    {
+     "id": 56716,
+     "desc": "Tempestade",
+     "sev": "Perigo Potencial",
+     "inicio": "2026-12-16 00:00",
+     "fim": "2026-12-16 23:59",
+     "municipios": 2121,
+     "ufs": {
+      "GO": 224,
+      "MG": 646,
+      "PR": 138,
+      "MT": 134,
+      "AC": 22,
+      "SP": 645,
+      "ES": 37,
+      "MS": 79,
+      "RO": 52,
+      "PA": 4,
+      "AM": 46,
+      "RJ": 92,
+      "DF": 1,
+      "TO": 1
+     }
+    },
+    {
+     "id": 56718,
+     "desc": "Tempestade",
+     "sev": "Perigo Potencial",
+     "inicio": "2026-12-17 00:00",
+     "fim": "2026-12-17 23:59",
+     "municipios": 2477,
+     "ufs": {
+      "GO": 246,
+      "MG": 780,
+      "PR": 186,
+      "TO": 113,
+      "MT": 141,
+      "AC": 22,
+      "SP": 645,
+      "ES": 74,
+      "PA": 26,
+      "MS": 64,
+      "RO": 52,
+      "AM": 32,
+      "RJ": 92,
+      "DF": 1,
+      "BA": 3
+     }
+    },
+    {
+     "id": 56720,
+     "desc": "Tempestade",
+     "sev": "Perigo Potencial",
+     "inicio": "2026-12-18 00:00",
+     "fim": "2026-12-18 23:59",
+     "municipios": 2623,
+     "ufs": {
+      "GO": 219,
+      "MG": 725,
+      "PR": 363,
+      "SC": 138,
+      "RS": 368,
+      "SP": 595,
+      "ES": 46,
+      "MS": 70,
+      "MT": 5,
+      "RJ": 92,
+      "DF": 1,
+      "BA": 1
+     }
+    },
+    {
+     "id": 56721,
+     "desc": "Tempestade",
+     "sev": "Perigo Potencial",
+     "inicio": "2026-12-19 00:00",
+     "fim": "2026-12-19 23:59",
+     "municipios": 2146,
+     "ufs": {
+      "PR": 399,
+      "SC": 295,
+      "RS": 497,
+      "SP": 638,
+      "MS": 55,
+      "MG": 224,
+      "RJ": 38
+     }
+    }
+   ]
+  }
+ },
+ "cemaden": {
+  "estacoes_total": 5868,
+  "estacoes_recentes": 1419,
+  "erros_uf": {},
+  "top": [
+   {
+    "cidade": "Arapuã",
+    "uf": "PR",
+    "estacao": "Arapua01",
+    "acc24": 146.58,
+    "acc1": "-",
+    "acc3": "-",
+    "acc6": "-",
+    "ultimo": "15/12/26 17:00",
+    "tipo": 1
+   },
+   {
+    "cidade": "Alto Piquiri",
+    "uf": "PR",
+    "estacao": "G2-410070701A",
+    "acc24": 128.4,
+    "acc1": 2.4,
+    "acc3": 5,
+    "acc6": 5.4,
+    "ultimo": "15/12/26 16:50",
+    "tipo": 1
+   },
+   {
+    "cidade": "Ji-Paraná",
+    "uf": "RO",
+    "estacao": "G2-110012201A",
+    "acc24": 121.4,
+    "acc1": 5.4,
+    "acc3": 84.4,
+    "acc6": 120.6,
+    "ultimo": "15/12/26 16:50",
+    "tipo": 1
+   },
+   {
+    "cidade": "Limeira",
+    "uf": "SP",
+    "estacao": "Distrito Tatu",
+    "acc24": 112.23,
+    "acc1": "-",
+    "acc3": "-",
+    "acc6": "-",
+    "ultimo": "15/12/26 16:40",
+    "tipo": 1
+   },
+   {
+    "cidade": "Bela Vista",
+    "uf": "MS",
+    "estacao": "SAAE",
+    "acc24": 107.2,
+    "acc1": "-",
+    "acc3": 3.4,
+    "acc6": 45,
+    "ultimo": "15/12/26 16:20",
+    "tipo": 1
+   },
+   {
+    "cidade": "Alto Piquiri",
+    "uf": "PR",
+    "estacao": "G2-410070702A",
+    "acc24": 106.0,
+    "acc1": 1.6,
+    "acc3": 2.6,
+    "acc6": 3,
+    "ultimo": "15/12/26 16:50",
+    "tipo": 1
+   },
+   {
+    "cidade": "Maria Helena",
+    "uf": "PR",
+    "estacao": "G2-411470802A",
+    "acc24": 99.0,
+    "acc1": 4.2,
+    "acc3": 6.2,
+    "acc6": 6.8,
+    "ultimo": "15/12/26 16:50",
+    "tipo": 1
+   },
+   {
+    "cidade": "Itaquiraí",
+    "uf": "MS",
+    "estacao": "Centro",
+    "acc24": 94.6,
+    "acc1": "-",
+    "acc3": 6.8,
+    "acc6": 11.8,
+    "ultimo": "15/12/26 15:50",
+    "tipo": 1
+   },
+   {
+    "cidade": "Marquinho",
+    "uf": "PR",
+    "estacao": "G2-411545702A",
+    "acc24": 92.4,
+    "acc1": "-",
+    "acc3": "-",
+    "acc6": 0.2,
+    "ultimo": "15/12/26 16:10",
+    "tipo": 1
+   },
+   {
+    "cidade": "Ribeirão Preto",
+    "uf": "SP",
+    "estacao": "Centro",
+    "acc24": 91.0,
+    "acc1": "-",
+    "acc3": "-",
+    "acc6": 0.2,
+    "ultimo": "15/12/26 17:00",
+    "tipo": 1
+   },
+   {
+    "cidade": "Alto Piquiri",
+    "uf": "PR",
+    "estacao": "G2-410070703A",
+    "acc24": 88.6,
+    "acc1": 2.2,
+    "acc3": 3.8,
+    "acc6": 4.6,
+    "ultimo": "15/12/26 16:50",
+    "tipo": 1
+   },
+   {
+    "cidade": "Ji-Paraná",
+    "uf": "RO",
+    "estacao": "G2-110012204A",
+    "acc24": 88.6,
+    "acc1": 5.2,
+    "acc3": 86.2,
+    "acc6": 88.6,
+    "ultimo": "15/12/26 17:00",
+    "tipo": 1
+   },
+   {
+    "cidade": "Itaquaquecetuba",
+    "uf": "SP",
+    "estacao": "Parque Ecologico",
+    "acc24": 88.6,
+    "acc1": "-",
+    "acc3": "-",
+    "acc6": "-",
+    "ultimo": "15/12/26 16:30",
+    "tipo": 1
+   },
+   {
+    "cidade": "Iretama",
+    "uf": "PR",
+    "estacao": "G2-411080501A",
+    "acc24": 87.2,
+    "acc1": 0.2,
+    "acc3": 0.2,
+    "acc6": 0.2,
+    "ultimo": "15/12/26 16:50",
+    "tipo": 1
+   },
+   {
+    "cidade": "Iretama",
+    "uf": "PR",
+    "estacao": "G2-411080502A",
+    "acc24": 87.0,
+    "acc1": 0.6,
+    "acc3": 0.6,
+    "acc6": 0.6,
+    "ultimo": "15/12/26 16:50",
+    "tipo": 1
+   },
+   {
+    "cidade": "Umuarama",
+    "uf": "PR",
+    "estacao": "Jardim Kennedy",
+    "acc24": 86.9,
+    "acc1": 2.57,
+    "acc3": 2.97,
+    "acc6": 3.77,
+    "ultimo": "15/12/26 17:40",
+    "tipo": 1
+   },
+   {
+    "cidade": "Arujá",
+    "uf": "SP",
+    "estacao": "Arujamerica",
+    "acc24": 86.4,
+    "acc1": "-",
+    "acc3": "-",
+    "acc6": "-",
+    "ultimo": "15/12/26 16:30",
+    "tipo": 1
+   },
+   {
+    "cidade": "Maria Helena",
+    "uf": "PR",
+    "estacao": "G2-411470801A",
+    "acc24": 78.0,
+    "acc1": 3.8,
+    "acc3": 6.2,
+    "acc6": 6.8,
+    "ultimo": "15/12/26 16:50",
+    "tipo": 1
+   },
+   {
+    "cidade": "Guarapuava",
+    "uf": "PR",
+    "estacao": "Vila Bela",
+    "acc24": 74.8,
+    "acc1": "-",
+    "acc3": "-",
+    "acc6": "-",
+    "ultimo": "15/12/26 17:00",
+    "tipo": 1
+   },
+   {
+    "cidade": "Itupeva",
+    "uf": "SP",
+    "estacao": "Parque dos Cafezais",
+    "acc24": 74.2,
+    "acc1": "-",
+    "acc3": "-",
+    "acc6": "-",
+    "ultimo": "15/12/26 17:20",
+    "tipo": 1
+   },
+   {
+    "cidade": "Mogi Das Cruzes",
+    "uf": "SP",
+    "estacao": "Jundiapeba",
+    "acc24": 73.4,
+    "acc1": "-",
+    "acc3": "-",
+    "acc6": "-",
+    "ultimo": "15/12/26 16:10",
+    "tipo": 1
+   },
+   {
+    "cidade": "Poá",
+    "uf": "SP",
+    "estacao": "Vila Julia",
+    "acc24": 72.6,
+    "acc1": "-",
+    "acc3": "-",
+    "acc6": "-",
+    "ultimo": "15/12/26 16:10",
+    "tipo": 1
+   },
+   {
+    "cidade": "Mallet",
+    "uf": "PR",
+    "estacao": "G2-411390802A",
+    "acc24": 72.2,
+    "acc1": "-",
+    "acc3": "-",
+    "acc6": 0.2,
+    "ultimo": "15/12/26 16:10",
+    "tipo": 1
+   },
+   {
+    "cidade": "Ribeirão Preto",
+    "uf": "SP",
+    "estacao": "Vila Mariana",
+    "acc24": 71.2,
+    "acc1": "-",
+    "acc3": "-",
+    "acc6": 0.2,
+    "ultimo": "15/12/26 16:50",
+    "tipo": 1
+   },
+   {
+    "cidade": "Conchal",
+    "uf": "SP",
+    "estacao": "Centro",
+    "acc24": 71.0,
+    "acc1": "-",
+    "acc3": "-",
+    "acc6": "-",
+    "ultimo": "15/12/26 17:10",
+    "tipo": 1
+   }
+  ],
+  "max_por_uf": {
+   "PR": 146.58,
+   "RO": 121.4,
+   "SP": 112.23,
+   "MS": 107.2,
+   "PA": 60.2,
+   "RS": 57.2,
+   "SC": 54.4,
+   "PE": 54.32,
+   "GO": 49.6,
+   "MG": 46.4,
+   "MT": 38.0,
+   "MA": 33.4,
+   "TO": 25.6,
+   "AP": 25.2,
+   "ES": 24.6,
+   "PI": 19.4,
+   "RJ": 17.48,
+   "AM": 17.09,
+   "AC": 16.8,
+   "DF": 16.4,
+   "BA": 0.8,
+   "CE": 0.4,
+   "AL": 0.2,
+   "PB": 0.2
+  },
+  "soma_mm_estacoes": 17992.3,
+  "soma_por_uf": {
+   "SP": {
+    "soma_mm": 7623.0,
+    "estacoes": 418,
+    "media_mm": 18.2
+   },
+   "PR": {
+    "soma_mm": 4165.2,
+    "estacoes": 149,
+    "media_mm": 28.0
+   },
+   "MG": {
+    "soma_mm": 1669.1,
+    "estacoes": 197,
+    "media_mm": 8.5
+   },
+   "SC": {
+    "soma_mm": 1253.6,
+    "estacoes": 179,
+    "media_mm": 7.0
+   },
+   "RS": {
+    "soma_mm": 707.6,
+    "estacoes": 200,
+    "media_mm": 3.5
+   },
+   "MS": {
+    "soma_mm": 541.8,
+    "estacoes": 16,
+    "media_mm": 33.9
+   },
+   "RO": {
+    "soma_mm": 489.2,
+    "estacoes": 20,
+    "media_mm": 24.5
+   },
+   "GO": {
+    "soma_mm": 485.2,
+    "estacoes": 33,
+    "media_mm": 14.7
+   },
+   "MT": {
+    "soma_mm": 193.6,
+    "estacoes": 13,
+    "media_mm": 14.9
+   },
+   "PA": {
+    "soma_mm": 174.4,
+    "estacoes": 26,
+    "media_mm": 6.7
+   },
+   "MA": {
+    "soma_mm": 127.8,
+    "estacoes": 16,
+    "media_mm": 8.0
+   },
+   "AC": {
+    "soma_mm": 100.4,
+    "estacoes": 27,
+    "media_mm": 3.7
+   },
+   "TO": {
+    "soma_mm": 93.0,
+    "estacoes": 13,
+    "media_mm": 7.2
+   },
+   "RJ": {
+    "soma_mm": 73.5,
+    "estacoes": 35,
+    "media_mm": 2.1
+   },
+   "AP": {
+    "soma_mm": 73.4,
+    "estacoes": 12,
+    "media_mm": 6.1
+   },
+   "PE": {
+    "soma_mm": 60.1,
+    "estacoes": 12,
+    "media_mm": 5.0
+   },
+   "AM": {
+    "soma_mm": 53.7,
+    "estacoes": 22,
+    "media_mm": 2.4
+   },
+   "PI": {
+    "soma_mm": 47.8,
+    "estacoes": 6,
+    "media_mm": 8.0
+   },
+   "ES": {
+    "soma_mm": 31.0,
+    "estacoes": 7,
+    "media_mm": 4.4
+   },
+   "DF": {
+    "soma_mm": 25.0,
+    "estacoes": 5,
+    "media_mm": 5.0
+   },
+   "BA": {
+    "soma_mm": 3.2,
+    "estacoes": 10,
+    "media_mm": 0.3
+   },
+   "CE": {
+    "soma_mm": 0.4,
+    "estacoes": 1,
+    "media_mm": 0.4
+   },
+   "AL": {
+    "soma_mm": 0.2,
+    "estacoes": 1,
+    "media_mm": 0.2
+   },
+   "PB": {
+    "soma_mm": 0.2,
+    "estacoes": 1,
+    "media_mm": 0.2
+   }
+  },
+  "n_ge_50": 74,
+  "n_ge_100": 6
+ },
+ "inpe_focos": {
+  "ultimo_foco_gmt": "2026-12-15 15:40:00",
+  "todos_sat": 8299,
+  "sat_ref_AQUA_M-T": 491,
+  "por_satelite": [
+   [
+    "GOES-19",
+    3180
+   ],
+   [
+    "NOAA-20",
+    2373
+   ],
+   [
+    "NOAA-21",
+    1206
+   ],
+   [
+    "AQUA_M-T",
+    491
+   ],
+   [
+    "METOP-B",
+    481
+   ],
+   [
+    "METOP-C",
+    466
+   ],
+   [
+    "MSG-03",
+    65
+   ],
+   [
+    "AQUA_M-M",
+    37
+   ]
+  ],
+  "por_estado_todos": [
+   [
+    "Pará",
+    3880
+   ],
+   [
+    "Maranhão",
+    2035
+   ],
+   [
+    "Amapá",
+    607
+   ],
+   [
+    "Ceará",
+    359
+   ],
+   [
+    "Amazonas",
+    272
+   ],
+   [
+    "Mato Grosso",
+    252
+   ],
+   [
+    "Piauí",
+    214
+   ],
+   [
+    "Roraima",
+    200
+   ],
+   [
+    "Bahia",
+    193
+   ],
+   [
+    "Mato Grosso Do Sul",
+    64
+   ],
+   [
+    "Alagoas",
+    41
+   ],
+   [
+    "Pernambuco",
+    38
+   ],
+   [
+    "Minas Gerais",
+    32
+   ],
+   [
+    "Paraíba",
+    23
+   ],
+   [
+    "Tocantins",
+    16
+   ]
+  ],
+  "por_bioma_todos": [
+   [
+    "Amazônia",
+    6452
+   ],
+   [
+    "Cerrado",
+    1095
+   ],
+   [
+    "Caatinga",
+    628
+   ],
+   [
+    "Mata Atlântica",
+    103
+   ],
+   [
+    "Pantanal",
+    21
+   ]
+  ],
+  "por_estado_ref": [
+   [
+    "Ceará",
+    150
+   ],
+   [
+    "Maranhão",
+    105
+   ],
+   [
+    "Amazonas",
+    40
+   ],
+   [
+    "Mato Grosso",
+    36
+   ],
+   [
+    "Piauí",
+    30
+   ],
+   [
+    "Roraima",
+    30
+   ],
+   [
+    "Pernambuco",
+    28
+   ],
+   [
+    "Pará",
+    18
+   ],
+   [
+    "Bahia",
+    17
+   ],
+   [
+    "Paraíba",
+    16
+   ],
+   [
+    "Rio Grande Do Norte",
+    8
+   ],
+   [
+    "Alagoas",
+    5
+   ],
+   [
+    "Mato Grosso Do Sul",
+    4
+   ],
+   [
+    "Sergipe",
+    3
+   ],
+   [
+    "Minas Gerais",
+    1
+   ]
+  ],
+  "por_bioma_ref": [
+   [
+    "Caatinga",
+    226
+   ],
+   [
+    "Amazônia",
+    154
+   ],
+   [
+    "Cerrado",
+    87
+   ],
+   [
+    "Mata Atlântica",
+    18
+   ],
+   [
+    "Pantanal",
+    6
+   ]
+  ],
+  "top_municipios_todos": [
+   [
+    "Prainha/Pará",
+    821
+   ],
+   [
+    "Mazagão/Amapá",
+    563
+   ],
+   [
+    "Garrafão Do Norte/Pará",
+    302
+   ],
+   [
+    "Almeirim/Pará",
+    260
+   ],
+   [
+    "Paragominas/Pará",
+    183
+   ],
+   [
+    "Uruará/Pará",
+    171
+   ],
+   [
+    "Timbiras/Maranhão",
+    156
+   ],
+   [
+    "Turiaçu/Maranhão",
+    144
+   ],
+   [
+    "Bom Jardim/Maranhão",
+    142
+   ],
+   [
+    "Pacajá/Pará",
+    141
+   ]
+  ]
+ },
+ "noaa_metar": {
+  "aeroportos": 108,
+  "obs": 2147,
+  "tmax_top": [
+   [
+    38,
+    "SBTE",
+    "Teresina Arpt, PI, BR",
+    "14/12 19:00Z"
+   ],
+   [
+    38,
+    "SBSC",
+    "Santa Cruz/Gusmao Arpt, RJ, BR",
+    "15/12 16:00Z"
+   ],
+   [
+    38,
+    "SBJR",
+    "Jacarepagua Arpt, RJ, BR",
+    "15/12 16:00Z"
+   ],
+   [
+    38,
+    "SBAF",
+    "Afonsos, RJ, BR",
+    "15/12 16:00Z"
+   ],
+   [
+    37,
+    "SBUF",
+    "Paulo Afonso Arpt, BA, BR",
+    "14/12 18:00Z"
+   ],
+   [
+    37,
+    "SBJU",
+    "Juazeiro do Norte/Menezes Arpt, CE, BR",
+    "14/12 19:00Z"
+   ],
+   [
+    37,
+    "SBGL",
+    "Rio de Janeiro/Galeão Intl, RJ, BR",
+    "15/12 17:00Z"
+   ],
+   [
+    36,
+    "SBYS",
+    "Pirassununga/Fontenelle Arpt, SP, BR",
+    "14/12 18:00Z"
+   ],
+   [
+    36,
+    "SBRP",
+    "Ribeirão Preto/Lopes Arpt, SP, BR",
+    "14/12 19:00Z"
+   ],
+   [
+    36,
+    "SBPL",
+    "Petrolina Arpt, PE, BR",
+    "15/12 17:00Z"
+   ],
+   [
+    36,
+    "SBMS",
+    "Mossoró Arpt, RN, BR",
+    "15/12 16:00Z"
+   ],
+   [
+    36,
+    "SBIH",
+    "Itaituba Arpt, PA, BR",
+    "14/12 19:00Z"
+   ]
+  ],
+  "tmin_top": [
+   [
+    18,
+    "SBCA",
+    "Cascavel Arpt, PR, BR",
+    "15/12 00:00Z"
+   ],
+   [
+    18,
+    "SBCH",
+    "Chapecó Arpt, SC, BR",
+    "15/12 09:00Z"
+   ],
+   [
+    18,
+    "SBCX",
+    "Campo dos Bugres/Cai, RS, BR",
+    "15/12 10:00Z"
+   ],
+   [
+    18,
+    "SBPF",
+    "Passo Fundo/Kurtz Arpt, RS, BR",
+    "15/12 09:00Z"
+   ],
+   [
+    19,
+    "SBFI",
+    "Foz do Iguacu Arpt, PR, BR",
+    "15/12 08:00Z"
+   ],
+   [
+    19,
+    "SBNM",
+    "Santo Ângelo Arpt, RS, BR",
+    "15/12 09:00Z"
+   ],
+   [
+    19,
+    "SBPP",
+    "Ponta Porã Intl, MS, BR",
+    "15/12 16:00Z"
+   ],
+   [
+    20,
+    "SBAN",
+    "Anapolis, GO, BR",
+    "15/12 07:00Z"
+   ],
+   [
+    20,
+    "SBBI",
+    "Curitiba/Bacacheri Arpt, PR, BR",
+    "15/12 12:00Z"
+   ],
+   [
+    20,
+    "SBCT",
+    "Curitiba/Pena Intl, PR, BR",
+    "15/12 11:15Z"
+   ]
+  ],
+  "rajada_kmh_top": [
+   [
+    87,
+    "SBCT",
+    "Curitiba/Pena Intl, PR, BR",
+    "14/12 19:05Z",
+    "METAR SBCT 141905Z 29019G47KT 1500 R15/0500 R33/P2000 +TSRA BR BKN030 FEW040CB BKN070 20/19 Q1014 RETS"
+   ],
+   [
+    80,
+    "SBKP",
+    "Campinas/Viracopos Arpt, SP, BR",
+    "14/12 23:40Z",
+    "SPECI SBKP 142340Z 14019G43KT 010V180 0500 R15/2000D +TSRA BKN015 SCT035CB 22/19 Q1016 RETS"
+   ],
+   [
+    76,
+    "SBDN",
+    "Presidente Prudente Arpt, SP, BR",
+    "14/12 18:00Z",
+    "METAR SBDN 141800Z 28017G41KT 3000 SHRA BKN030 SCT050TCU 29/21 Q1010"
+   ],
+   [
+    74,
+    "SBYS",
+    "Pirassununga/Fontenelle Arpt, SP, BR",
+    "14/12 23:05Z",
+    "SPECI SBYS 142305Z 36020G40KT 310V020 9999 -RA VCTS SCT050 FEW056CB BKN090 24/22 Q1014"
+   ],
+   [
+    67,
+    "SBCF",
+    "Belo Horizonte/Neves Intl, MG, BR",
+    "14/12 21:00Z",
+    "METAR SBCF 142100Z 19019G36KT 7000 TSRA BKN040 FEW045CB 25/19 Q1016 RETS"
+   ],
+   [
+    59,
+    "SBNM",
+    "Santo Ângelo Arpt, RS, BR",
+    "14/12 22:01Z",
+    "SPECI SBNM 142201Z AUTO 03022G32KT 9999 -RA NSC 20/19 Q1003"
+   ],
+   [
+    59,
+    "SBGR",
+    "Sao Paulo Intl, PR, BR",
+    "15/12 02:10Z",
+    "SPECI SBGR 150210Z 24022G32KT 9999 TS SCT013 FEW040CB BKN080 24/21 Q1017 RETS"
+   ],
+   [
+    59,
+    "SBFI",
+    "Foz do Iguacu Arpt, PR, BR",
+    "15/12 02:10Z",
+    "SPECI SBFI 150210Z 08022G32KT 8000 -TSRA FEW010 FEW040CB OVC100 21/20 Q1006 RETS"
+   ],
+   [
+    56,
+    "SBSP",
+    "Sao Paulo/Congonhas, SP, BR",
+    "15/12 02:05Z",
+    "METAR SBSP 150205Z AUTO 32017G30KT 260V360 2000 +RA VCTS BKN007 BKN027 //////CB 21/19 Q1019"
+   ],
+   [
+    56,
+    "SBPJ",
+    "Palmas/Rodrigues Arpt, TP, BR",
+    "14/12 20:09Z",
+    "SPECI SBPJ 142009Z 06015G30KT 9000 1500NW -TSRA BKN020 FEW025CB BKN080 27/22 Q1011"
+   ],
+   [
+    54,
+    "SBLS",
+    "Lagos Santa Arpt, MG, BR",
+    "14/12 21:00Z",
+    "METAR SBLS 142100Z VRB13G29KT 0600 +TSRA SCT010 BKN025 FEW030CB 21/20 Q1016"
+   ],
+   [
+    52,
+    "SBUR",
+    "Uberaba Arpt, MG, BR",
+    "14/12 19:00Z",
+    "METAR SBUR 141900Z 34018G28KT 9999 TS SCT040CB BKN050 FEW050TCU 25/20 Q1012"
+   ]
+  ],
+  "ur_min_top": [
+   [
+    29,
+    "SBJU",
+    "Juazeiro do Norte/Menezes Arpt, CE, BR",
+    "14/12 20:00Z",
+    36
+   ],
+   [
+    29,
+    "SBPK",
+    "Pelotas Arpt, RS, BR",
+    "15/12 17:00Z",
+    32
+   ],
+   [
+    31,
+    "SBUF",
+    "Paulo Afonso Arpt, BA, BR",
+    "14/12 18:00Z",
+    37
+   ],
+   [
+    33,
+    "SBPL",
+    "Petrolina Arpt, PE, BR",
+    "14/12 20:00Z",
+    36
+   ],
+   [
+    33,
+    "SBRP",
+    "Ribeirão Preto/Lopes Arpt, SP, BR",
+    "14/12 18:00Z",
+    36
+   ],
+   [
+    33,
+    "SBTE",
+    "Teresina Arpt, PI, BR",
+    "14/12 19:00Z",
+    38
+   ],
+   [
+    35,
+    "SBMS",
+    "Mossoró Arpt, RN, BR",
+    "15/12 15:00Z",
+    36
+   ],
+   [
+    37,
+    "SBAN",
+    "Anapolis, GO, BR",
+    "15/12 16:00Z",
+    29
+   ],
+   [
+    37,
+    "SBBG",
+    "Bage/Kraemer Arpt, RS, BR",
+    "15/12 17:00Z",
+    28
+   ],
+   [
+    37,
+    "SBSR",
+    "Sao Jose do Rio Preto Arpt, SP, BR",
+    "14/12 18:00Z",
+    35
+   ],
+   [
+    39,
+    "SBBV",
+    "Boa Vista Arpt, RR, BR",
+    "14/12 20:00Z",
+    35
+   ],
+   [
+    41,
+    "SBKG",
+    "Campina Grande Arpt, PB, BR",
+    "15/12 16:00Z",
+    33
+   ]
+  ],
+  "trovoada": [
+   "SBAN Anapolis, GO, BR",
+   "SBBE Belém/Val de Cans Arpt, PA, BR",
+   "SBBH Belo Horizonte/Astra, MG, BR",
+   "SBBI Curitiba/Bacacheri Arpt, PR, BR",
+   "SBBR Brasília Intl, DF, BR",
+   "SBBU Bauru Arpt, SP, BR",
+   "SBBW Berra Do Garcas Arpt, MT, BR",
+   "SBCA Cascavel Arpt, PR, BR",
+   "SBCC Cachimbo Arpt, PA, BR",
+   "SBCF Belo Horizonte/Neves Intl, MG, BR",
+   "SBCG Campo Grande Intl, MS, BR",
+   "SBCT Curitiba/Pena Intl, PR, BR",
+   "SBCY Cuiabá/Rondon Arpt, MT, BR",
+   "SBFI Foz do Iguacu Arpt, PR, BR",
+   "SBGR Sao Paulo Intl, PR, BR",
+   "SBGW Guaratingueta Arpt, SP, BR",
+   "SBJV Joinville/Loyola Arpt, SC, BR",
+   "SBKP Campinas/Viracopos Arpt, SP, BR",
+   "SBLO Londrina Arpt, PR, BR",
+   "SBLS Lagos Santa Arpt, MG, BR",
+   "SBMG Maringa Rgnl, PR, BR",
+   "SBML Marilia Arpt, SP, BR",
+   "SBNF Navegantes Intl, SC, BR",
+   "SBPJ Palmas/Rodrigues Arpt, TP, BR",
+   "SBPP Ponta Porã Intl, MS, BR",
+   "SBPV Porto Velho Intl, RO, BR",
+   "SBRB Rio Branco Intl, AC, BR",
+   "SBRP Ribeirão Preto/Lopes Arpt, SP, BR",
+   "SBSJ Sao Jose dos Campos Arpt, SP, BR",
+   "SBSP Sao Paulo/Congonhas, SP, BR",
+   "SBTA Taubate, SP, BR",
+   "SBUL Uberlandia Arpt, MG, BR",
+   "SBUR Uberaba Arpt, MG, BR",
+   "SBYS Pirassununga/Fontenelle Arpt, SP, BR"
+  ]
+ },
+ "openmeteo_capitais": {
+  "modelo": "Open-Meteo best_match",
+  "linhas": [
+   {
+    "cap": "Porto Velho",
+    "uf": "RO",
+    "dia": "2026-12-15",
+    "tmax": 31.9,
+    "tmin": 24.4,
+    "chuva": 17.2,
+    "raj": 27.0,
+    "urmin": 62
+   },
+   {
+    "cap": "Porto Velho",
+    "uf": "RO",
+    "dia": "2026-12-16",
+    "tmax": 33.1,
+    "tmin": 25.2,
+    "chuva": 2.4,
+    "raj": 23.8,
+    "urmin": 60
+   },
+   {
+    "cap": "Porto Velho",
+    "uf": "RO",
+    "dia": "2026-12-17",
+    "tmax": 32.0,
+    "tmin": 24.9,
+    "chuva": 16.6,
+    "raj": 16.2,
+    "urmin": 67
+   },
+   {
+    "cap": "Porto Velho",
+    "uf": "RO",
+    "dia": "2026-12-18",
+    "tmax": 32.0,
+    "tmin": 24.7,
+    "chuva": 9.0,
+    "raj": 23.4,
+    "urmin": 67
+   },
+   {
+    "cap": "Porto Velho",
+    "uf": "RO",
+    "dia": "2026-12-19",
+    "tmax": 33.0,
+    "tmin": 24.4,
+    "chuva": 3.9,
+    "raj": 23.4,
+    "urmin": 62
+   },
+   {
+    "cap": "Porto Velho",
+    "uf": "RO",
+    "dia": "2026-12-20",
+    "tmax": 33.3,
+    "tmin": 24.7,
+    "chuva": 0.3,
+    "raj": 20.9,
+    "urmin": 60
+   },
+   {
+    "cap": "Porto Velho",
+    "uf": "RO",
+    "dia": "2026-12-21",
+    "tmax": 31.3,
+    "tmin": 25.4,
+    "chuva": 13.8,
+    "raj": 29.2,
+    "urmin": 84
+   },
+   {
+    "cap": "Rio Branco",
+    "uf": "AC",
+    "dia": "2026-12-15",
+    "tmax": 29.6,
+    "tmin": 24.1,
+    "chuva": 16.0,
+    "raj": 25.6,
+    "urmin": 78
+   },
+   {
+    "cap": "Rio Branco",
+    "uf": "AC",
+    "dia": "2026-12-16",
+    "tmax": 31.5,
+    "tmin": 24.2,
+    "chuva": 1.7,
+    "raj": 23.4,
+    "urmin": 65
+   },
+   {
+    "cap": "Rio Branco",
+    "uf": "AC",
+    "dia": "2026-12-17",
+    "tmax": 32.4,
+    "tmin": 25.1,
+    "chuva": 1.4,
+    "raj": 21.6,
+    "urmin": 63
+   },
+   {
+    "cap": "Rio Branco",
+    "uf": "AC",
+    "dia": "2026-12-18",
+    "tmax": 32.9,
+    "tmin": 25.2,
+    "chuva": 1.4,
+    "raj": 31.7,
+    "urmin": 61
+   },
+   {
+    "cap": "Rio Branco",
+    "uf": "AC",
+    "dia": "2026-12-19",
+    "tmax": 32.5,
+    "tmin": 23.9,
+    "chuva": 4.7,
+    "raj": 31.7,
+    "urmin": 63
+   },
+   {
+    "cap": "Rio Branco",
+    "uf": "AC",
+    "dia": "2026-12-20",
+    "tmax": 33.6,
+    "tmin": 24.5,
+    "chuva": 5.8,
+    "raj": 22.3,
+    "urmin": 59
+   },
+   {
+    "cap": "Rio Branco",
+    "uf": "AC",
+    "dia": "2026-12-21",
+    "tmax": 32.9,
+    "tmin": 24.2,
+    "chuva": 19.8,
+    "raj": 38.2,
+    "urmin": 61
+   },
+   {
+    "cap": "Manaus",
+    "uf": "AM",
+    "dia": "2026-12-15",
+    "tmax": 32.5,
+    "tmin": 26.7,
+    "chuva": 1.7,
+    "raj": 30.2,
+    "urmin": 57
+   },
+   {
+    "cap": "Manaus",
+    "uf": "AM",
+    "dia": "2026-12-16",
+    "tmax": 30.9,
+    "tmin": 25.9,
+    "chuva": 14.2,
+    "raj": 38.2,
+    "urmin": 69
+   },
+   {
+    "cap": "Manaus",
+    "uf": "AM",
+    "dia": "2026-12-17",
+    "tmax": 29.2,
+    "tmin": 25.9,
+    "chuva": 6.6,
+    "raj": 35.6,
+    "urmin": 76
+   },
+   {
+    "cap": "Manaus",
+    "uf": "AM",
+    "dia": "2026-12-18",
+    "tmax": 30.5,
+    "tmin": 25.2,
+    "chuva": 10.6,
+    "raj": 31.3,
+    "urmin": 72
+   },
+   {
+    "cap": "Manaus",
+    "uf": "AM",
+    "dia": "2026-12-19",
+    "tmax": 29.6,
+    "tmin": 25.6,
+    "chuva": 7.2,
+    "raj": 38.2,
+    "urmin": 76
+   },
+   {
+    "cap": "Manaus",
+    "uf": "AM",
+    "dia": "2026-12-20",
+    "tmax": 32.0,
+    "tmin": 26.7,
+    "chuva": 0.0,
+    "raj": 30.2,
+    "urmin": 67
+   },
+   {
+    "cap": "Manaus",
+    "uf": "AM",
+    "dia": "2026-12-21",
+    "tmax": 29.7,
+    "tmin": 26.8,
+    "chuva": 4.8,
+    "raj": 39.6,
+    "urmin": 80
+   },
+   {
+    "cap": "Boa Vista",
+    "uf": "RR",
+    "dia": "2026-12-15",
+    "tmax": 33.3,
+    "tmin": 25.7,
+    "chuva": 0.0,
+    "raj": 49.3,
+    "urmin": 45
+   },
+   {
+    "cap": "Boa Vista",
+    "uf": "RR",
+    "dia": "2026-12-16",
+    "tmax": 35.2,
+    "tmin": 25.5,
+    "chuva": 0.1,
+    "raj": 45.0,
+    "urmin": 40
+   },
+   {
+    "cap": "Boa Vista",
+    "uf": "RR",
+    "dia": "2026-12-17",
+    "tmax": 36.1,
+    "tmin": 25.7,
+    "chuva": 0.0,
+    "raj": 44.3,
+    "urmin": 37
+   },
+   {
+    "cap": "Boa Vista",
+    "uf": "RR",
+    "dia": "2026-12-18",
+    "tmax": 36.2,
+    "tmin": 26.2,
+    "chuva": 0.0,
+    "raj": 43.6,
+    "urmin": 41
+   },
+   {
+    "cap": "Boa Vista",
+    "uf": "RR",
+    "dia": "2026-12-19",
+    "tmax": 36.1,
+    "tmin": 27.2,
+    "chuva": 0.3,
+    "raj": 42.1,
+    "urmin": 40
+   },
+   {
+    "cap": "Boa Vista",
+    "uf": "RR",
+    "dia": "2026-12-20",
+    "tmax": 37.6,
+    "tmin": 27.3,
+    "chuva": 0.0,
+    "raj": 40.3,
+    "urmin": 32
+   },
+   {
+    "cap": "Boa Vista",
+    "uf": "RR",
+    "dia": "2026-12-21",
+    "tmax": 37.2,
+    "tmin": 27.1,
+    "chuva": 0.0,
+    "raj": 40.0,
+    "urmin": 40
+   },
+   {
+    "cap": "Belém",
+    "uf": "PA",
+    "dia": "2026-12-15",
+    "tmax": 33.9,
+    "tmin": 25.2,
+    "chuva": 2.8,
+    "raj": 33.5,
+    "urmin": 49
+   },
+   {
+    "cap": "Belém",
+    "uf": "PA",
+    "dia": "2026-12-16",
+    "tmax": 34.2,
+    "tmin": 25.0,
+    "chuva": 3.1,
+    "raj": 38.9,
+    "urmin": 49
+   },
+   {
+    "cap": "Belém",
+    "uf": "PA",
+    "dia": "2026-12-17",
+    "tmax": 33.9,
+    "tmin": 25.2,
+    "chuva": 3.3,
+    "raj": 41.8,
+    "urmin": 57
+   },
+   {
+    "cap": "Belém",
+    "uf": "PA",
+    "dia": "2026-12-18",
+    "tmax": 34.4,
+    "tmin": 25.5,
+    "chuva": 1.7,
+    "raj": 45.0,
+    "urmin": 53
+   },
+   {
+    "cap": "Belém",
+    "uf": "PA",
+    "dia": "2026-12-19",
+    "tmax": 32.7,
+    "tmin": 25.0,
+    "chuva": 2.1,
+    "raj": 42.8,
+    "urmin": 57
+   },
+   {
+    "cap": "Belém",
+    "uf": "PA",
+    "dia": "2026-12-20",
+    "tmax": 33.2,
+    "tmin": 25.1,
+    "chuva": 6.0,
+    "raj": 39.2,
+    "urmin": 56
+   },
+   {
+    "cap": "Belém",
+    "uf": "PA",
+    "dia": "2026-12-21",
+    "tmax": 33.2,
+    "tmin": 25.1,
+    "chuva": 2.4,
+    "raj": 38.9,
+    "urmin": 70
+   },
+   {
+    "cap": "Macapá",
+    "uf": "AP",
+    "dia": "2026-12-15",
+    "tmax": 31.9,
+    "tmin": 24.7,
+    "chuva": 3.7,
+    "raj": 49.7,
+    "urmin": 59
+   },
+   {
+    "cap": "Macapá",
+    "uf": "AP",
+    "dia": "2026-12-16",
+    "tmax": 32.6,
+    "tmin": 24.9,
+    "chuva": 0.4,
+    "raj": 43.9,
+    "urmin": 57
+   },
+   {
+    "cap": "Macapá",
+    "uf": "AP",
+    "dia": "2026-12-17",
+    "tmax": 32.2,
+    "tmin": 25.6,
+    "chuva": 2.3,
+    "raj": 52.6,
+    "urmin": 61
+   },
+   {
+    "cap": "Macapá",
+    "uf": "AP",
+    "dia": "2026-12-18",
+    "tmax": 31.5,
+    "tmin": 24.5,
+    "chuva": 3.8,
+    "raj": 50.4,
+    "urmin": 65
+   },
+   {
+    "cap": "Macapá",
+    "uf": "AP",
+    "dia": "2026-12-19",
+    "tmax": 32.3,
+    "tmin": 25.5,
+    "chuva": 3.0,
+    "raj": 53.3,
+    "urmin": 55
+   },
+   {
+    "cap": "Macapá",
+    "uf": "AP",
+    "dia": "2026-12-20",
+    "tmax": 32.9,
+    "tmin": 26.0,
+    "chuva": 1.8,
+    "raj": 50.4,
+    "urmin": 55
+   },
+   {
+    "cap": "Macapá",
+    "uf": "AP",
+    "dia": "2026-12-21",
+    "tmax": 30.6,
+    "tmin": 25.0,
+    "chuva": 7.0,
+    "raj": 46.4,
+    "urmin": 69
+   },
+   {
+    "cap": "Palmas",
+    "uf": "TO",
+    "dia": "2026-12-15",
+    "tmax": 30.1,
+    "tmin": 23.8,
+    "chuva": 3.7,
+    "raj": 25.2,
+    "urmin": 68
+   },
+   {
+    "cap": "Palmas",
+    "uf": "TO",
+    "dia": "2026-12-16",
+    "tmax": 31.1,
+    "tmin": 24.6,
+    "chuva": 3.3,
+    "raj": 27.0,
+    "urmin": 70
+   },
+   {
+    "cap": "Palmas",
+    "uf": "TO",
+    "dia": "2026-12-17",
+    "tmax": 31.3,
+    "tmin": 25.7,
+    "chuva": 5.4,
+    "raj": 32.8,
+    "urmin": 72
+   },
+   {
+    "cap": "Palmas",
+    "uf": "TO",
+    "dia": "2026-12-18",
+    "tmax": 28.7,
+    "tmin": 25.4,
+    "chuva": 8.7,
+    "raj": 27.4,
+    "urmin": 79
+   },
+   {
+    "cap": "Palmas",
+    "uf": "TO",
+    "dia": "2026-12-19",
+    "tmax": 30.7,
+    "tmin": 25.2,
+    "chuva": 3.6,
+    "raj": 26.6,
+    "urmin": 72
+   },
+   {
+    "cap": "Palmas",
+    "uf": "TO",
+    "dia": "2026-12-20",
+    "tmax": 30.9,
+    "tmin": 24.8,
+    "chuva": 3.6,
+    "raj": 31.7,
+    "urmin": 72
+   },
+   {
+    "cap": "Palmas",
+    "uf": "TO",
+    "dia": "2026-12-21",
+    "tmax": 31.2,
+    "tmin": 24.8,
+    "chuva": 3.0,
+    "raj": 27.7,
+    "urmin": 71
+   },
+   {
+    "cap": "São Luís",
+    "uf": "MA",
+    "dia": "2026-12-15",
+    "tmax": 32.8,
+    "tmin": 25.6,
+    "chuva": 0.8,
+    "raj": 43.2,
+    "urmin": 56
+   },
+   {
+    "cap": "São Luís",
+    "uf": "MA",
+    "dia": "2026-12-16",
+    "tmax": 33.3,
+    "tmin": 26.8,
+    "chuva": 2.2,
+    "raj": 44.3,
+    "urmin": 51
+   },
+   {
+    "cap": "São Luís",
+    "uf": "MA",
+    "dia": "2026-12-17",
+    "tmax": 32.1,
+    "tmin": 27.0,
+    "chuva": 10.6,
+    "raj": 47.5,
+    "urmin": 61
+   },
+   {
+    "cap": "São Luís",
+    "uf": "MA",
+    "dia": "2026-12-18",
+    "tmax": 32.7,
+    "tmin": 26.0,
+    "chuva": 0.1,
+    "raj": 51.8,
+    "urmin": 52
+   },
+   {
+    "cap": "São Luís",
+    "uf": "MA",
+    "dia": "2026-12-19",
+    "tmax": 32.1,
+    "tmin": 26.2,
+    "chuva": 7.5,
+    "raj": 45.0,
+    "urmin": 60
+   },
+   {
+    "cap": "São Luís",
+    "uf": "MA",
+    "dia": "2026-12-20",
+    "tmax": 32.0,
+    "tmin": 26.5,
+    "chuva": 6.3,
+    "raj": 42.5,
+    "urmin": 67
+   },
+   {
+    "cap": "São Luís",
+    "uf": "MA",
+    "dia": "2026-12-21",
+    "tmax": 32.5,
+    "tmin": 25.5,
+    "chuva": 6.3,
+    "raj": 44.3,
+    "urmin": 65
+   },
+   {
+    "cap": "Teresina",
+    "uf": "PI",
+    "dia": "2026-12-15",
+    "tmax": 38.7,
+    "tmin": 26.4,
+    "chuva": 0.0,
+    "raj": 36.4,
+    "urmin": 27
+   },
+   {
+    "cap": "Teresina",
+    "uf": "PI",
+    "dia": "2026-12-16",
+    "tmax": 39.1,
+    "tmin": 26.0,
+    "chuva": 0.0,
+    "raj": 48.2,
+    "urmin": 28
+   },
+   {
+    "cap": "Teresina",
+    "uf": "PI",
+    "dia": "2026-12-17",
+    "tmax": 40.0,
+    "tmin": 26.6,
+    "chuva": 1.7,
+    "raj": 40.7,
+    "urmin": 27
+   },
+   {
+    "cap": "Teresina",
+    "uf": "PI",
+    "dia": "2026-12-18",
+    "tmax": 39.0,
+    "tmin": 26.0,
+    "chuva": 0.3,
+    "raj": 46.1,
+    "urmin": 29
+   },
+   {
+    "cap": "Teresina",
+    "uf": "PI",
+    "dia": "2026-12-19",
+    "tmax": 38.5,
+    "tmin": 24.0,
+    "chuva": 5.8,
+    "raj": 54.0,
+    "urmin": 34
+   },
+   {
+    "cap": "Teresina",
+    "uf": "PI",
+    "dia": "2026-12-20",
+    "tmax": 36.7,
+    "tmin": 24.9,
+    "chuva": 1.7,
+    "raj": 31.3,
+    "urmin": 40
+   },
+   {
+    "cap": "Teresina",
+    "uf": "PI",
+    "dia": "2026-12-21",
+    "tmax": 37.2,
+    "tmin": 24.6,
+    "chuva": 5.5,
+    "raj": 33.1,
+    "urmin": 35
+   },
+   {
+    "cap": "Fortaleza",
+    "uf": "CE",
+    "dia": "2026-12-15",
+    "tmax": 32.4,
+    "tmin": 27.5,
+    "chuva": 0.0,
+    "raj": 49.0,
+    "urmin": 52
+   },
+   {
+    "cap": "Fortaleza",
+    "uf": "CE",
+    "dia": "2026-12-16",
+    "tmax": 31.5,
+    "tmin": 26.6,
+    "chuva": 3.4,
+    "raj": 50.4,
+    "urmin": 60
+   },
+   {
+    "cap": "Fortaleza",
+    "uf": "CE",
+    "dia": "2026-12-17",
+    "tmax": 29.5,
+    "tmin": 25.0,
+    "chuva": 8.7,
+    "raj": 40.3,
+    "urmin": 70
+   },
+   {
+    "cap": "Fortaleza",
+    "uf": "CE",
+    "dia": "2026-12-18",
+    "tmax": 30.6,
+    "tmin": 24.6,
+    "chuva": 7.4,
+    "raj": 44.3,
+    "urmin": 65
+   },
+   {
+    "cap": "Fortaleza",
+    "uf": "CE",
+    "dia": "2026-12-19",
+    "tmax": 30.1,
+    "tmin": 24.8,
+    "chuva": 6.0,
+    "raj": 43.6,
+    "urmin": 73
+   },
+   {
+    "cap": "Fortaleza",
+    "uf": "CE",
+    "dia": "2026-12-20",
+    "tmax": 30.6,
+    "tmin": 24.7,
+    "chuva": 2.3,
+    "raj": 44.6,
+    "urmin": 65
+   },
+   {
+    "cap": "Fortaleza",
+    "uf": "CE",
+    "dia": "2026-12-21",
+    "tmax": 30.0,
+    "tmin": 25.5,
+    "chuva": 3.0,
+    "raj": 47.5,
+    "urmin": 69
+   },
+   {
+    "cap": "Natal",
+    "uf": "RN",
+    "dia": "2026-12-15",
+    "tmax": 31.7,
+    "tmin": 25.5,
+    "chuva": 0.0,
+    "raj": 41.8,
+    "urmin": 51
+   },
+   {
+    "cap": "Natal",
+    "uf": "RN",
+    "dia": "2026-12-16",
+    "tmax": 31.2,
+    "tmin": 25.8,
+    "chuva": 2.9,
+    "raj": 42.8,
+    "urmin": 64
+   },
+   {
+    "cap": "Natal",
+    "uf": "RN",
+    "dia": "2026-12-17",
+    "tmax": 30.7,
+    "tmin": 24.4,
+    "chuva": 9.3,
+    "raj": 39.6,
+    "urmin": 68
+   },
+   {
+    "cap": "Natal",
+    "uf": "RN",
+    "dia": "2026-12-18",
+    "tmax": 30.5,
+    "tmin": 24.6,
+    "chuva": 5.2,
+    "raj": 42.1,
+    "urmin": 67
+   },
+   {
+    "cap": "Natal",
+    "uf": "RN",
+    "dia": "2026-12-19",
+    "tmax": 30.0,
+    "tmin": 24.7,
+    "chuva": 4.3,
+    "raj": 46.4,
+    "urmin": 70
+   },
+   {
+    "cap": "Natal",
+    "uf": "RN",
+    "dia": "2026-12-20",
+    "tmax": 30.3,
+    "tmin": 23.9,
+    "chuva": 3.8,
+    "raj": 46.8,
+    "urmin": 64
+   },
+   {
+    "cap": "Natal",
+    "uf": "RN",
+    "dia": "2026-12-21",
+    "tmax": 30.0,
+    "tmin": 23.8,
+    "chuva": 2.0,
+    "raj": 41.4,
+    "urmin": 71
+   },
+   {
+    "cap": "João Pessoa",
+    "uf": "PB",
+    "dia": "2026-12-15",
+    "tmax": 30.2,
+    "tmin": 25.8,
+    "chuva": 1.2,
+    "raj": 42.8,
+    "urmin": 61
+   },
+   {
+    "cap": "João Pessoa",
+    "uf": "PB",
+    "dia": "2026-12-16",
+    "tmax": 31.2,
+    "tmin": 26.5,
+    "chuva": 1.6,
+    "raj": 43.9,
+    "urmin": 59
+   },
+   {
+    "cap": "João Pessoa",
+    "uf": "PB",
+    "dia": "2026-12-17",
+    "tmax": 29.7,
+    "tmin": 26.1,
+    "chuva": 5.3,
+    "raj": 42.5,
+    "urmin": 70
+   },
+   {
+    "cap": "João Pessoa",
+    "uf": "PB",
+    "dia": "2026-12-18",
+    "tmax": 29.6,
+    "tmin": 24.3,
+    "chuva": 9.1,
+    "raj": 34.9,
+    "urmin": 74
+   },
+   {
+    "cap": "João Pessoa",
+    "uf": "PB",
+    "dia": "2026-12-19",
+    "tmax": 29.9,
+    "tmin": 25.1,
+    "chuva": 5.5,
+    "raj": 48.2,
+    "urmin": 69
+   },
+   {
+    "cap": "João Pessoa",
+    "uf": "PB",
+    "dia": "2026-12-20",
+    "tmax": 29.4,
+    "tmin": 24.4,
+    "chuva": 7.7,
+    "raj": 46.1,
+    "urmin": 66
+   },
+   {
+    "cap": "João Pessoa",
+    "uf": "PB",
+    "dia": "2026-12-21",
+    "tmax": 29.5,
+    "tmin": 25.2,
+    "chuva": 3.6,
+    "raj": 42.5,
+    "urmin": 66
+   },
+   {
+    "cap": "Recife",
+    "uf": "PE",
+    "dia": "2026-12-15",
+    "tmax": 29.3,
+    "tmin": 26.0,
+    "chuva": 2.6,
+    "raj": 40.0,
+    "urmin": 67
+   },
+   {
+    "cap": "Recife",
+    "uf": "PE",
+    "dia": "2026-12-16",
+    "tmax": 30.8,
+    "tmin": 25.7,
+    "chuva": 1.6,
+    "raj": 37.8,
+    "urmin": 61
+   },
+   {
+    "cap": "Recife",
+    "uf": "PE",
+    "dia": "2026-12-17",
+    "tmax": 30.2,
+    "tmin": 25.3,
+    "chuva": 3.3,
+    "raj": 39.2,
+    "urmin": 67
+   },
+   {
+    "cap": "Recife",
+    "uf": "PE",
+    "dia": "2026-12-18",
+    "tmax": 30.6,
+    "tmin": 25.4,
+    "chuva": 4.4,
+    "raj": 40.3,
+    "urmin": 67
+   },
+   {
+    "cap": "Recife",
+    "uf": "PE",
+    "dia": "2026-12-19",
+    "tmax": 29.6,
+    "tmin": 24.7,
+    "chuva": 6.7,
+    "raj": 47.5,
+    "urmin": 71
+   },
+   {
+    "cap": "Recife",
+    "uf": "PE",
+    "dia": "2026-12-20",
+    "tmax": 29.4,
+    "tmin": 25.6,
+    "chuva": 2.1,
+    "raj": 40.7,
+    "urmin": 63
+   },
+   {
+    "cap": "Recife",
+    "uf": "PE",
+    "dia": "2026-12-21",
+    "tmax": 30.3,
+    "tmin": 24.7,
+    "chuva": 0.3,
+    "raj": 35.3,
+    "urmin": 59
+   },
+   {
+    "cap": "Maceió",
+    "uf": "AL",
+    "dia": "2026-12-15",
+    "tmax": 30.5,
+    "tmin": 25.3,
+    "chuva": 0.0,
+    "raj": 38.5,
+    "urmin": 56
+   },
+   {
+    "cap": "Maceió",
+    "uf": "AL",
+    "dia": "2026-12-16",
+    "tmax": 30.1,
+    "tmin": 25.2,
+    "chuva": 1.6,
+    "raj": 40.0,
+    "urmin": 66
+   },
+   {
+    "cap": "Maceió",
+    "uf": "AL",
+    "dia": "2026-12-17",
+    "tmax": 30.4,
+    "tmin": 25.7,
+    "chuva": 0.8,
+    "raj": 46.1,
+    "urmin": 67
+   },
+   {
+    "cap": "Maceió",
+    "uf": "AL",
+    "dia": "2026-12-18",
+    "tmax": 30.0,
+    "tmin": 25.7,
+    "chuva": 2.3,
+    "raj": 47.9,
+    "urmin": 72
+   },
+   {
+    "cap": "Maceió",
+    "uf": "AL",
+    "dia": "2026-12-19",
+    "tmax": 28.9,
+    "tmin": 25.2,
+    "chuva": 6.8,
+    "raj": 48.6,
+    "urmin": 76
+   },
+   {
+    "cap": "Maceió",
+    "uf": "AL",
+    "dia": "2026-12-20",
+    "tmax": 29.7,
+    "tmin": 24.7,
+    "chuva": 2.2,
+    "raj": 40.3,
+    "urmin": 60
+   },
+   {
+    "cap": "Maceió",
+    "uf": "AL",
+    "dia": "2026-12-21",
+    "tmax": 29.5,
+    "tmin": 24.2,
+    "chuva": 1.5,
+    "raj": 38.5,
+    "urmin": 65
+   },
+   {
+    "cap": "Aracaju",
+    "uf": "SE",
+    "dia": "2026-12-15",
+    "tmax": 30.9,
+    "tmin": 26.3,
+    "chuva": 0.0,
+    "raj": 42.1,
+    "urmin": 53
+   },
+   {
+    "cap": "Aracaju",
+    "uf": "SE",
+    "dia": "2026-12-16",
+    "tmax": 30.4,
+    "tmin": 25.6,
+    "chuva": 0.4,
+    "raj": 49.0,
+    "urmin": 60
+   },
+   {
+    "cap": "Aracaju",
+    "uf": "SE",
+    "dia": "2026-12-17",
+    "tmax": 31.0,
+    "tmin": 26.3,
+    "chuva": 0.1,
+    "raj": 55.8,
+    "urmin": 66
+   },
+   {
+    "cap": "Aracaju",
+    "uf": "SE",
+    "dia": "2026-12-18",
+    "tmax": 31.3,
+    "tmin": 26.2,
+    "chuva": 1.0,
+    "raj": 48.2,
+    "urmin": 65
+   },
+   {
+    "cap": "Aracaju",
+    "uf": "SE",
+    "dia": "2026-12-19",
+    "tmax": 29.7,
+    "tmin": 26.2,
+    "chuva": 3.6,
+    "raj": 50.4,
+    "urmin": 69
+   },
+   {
+    "cap": "Aracaju",
+    "uf": "SE",
+    "dia": "2026-12-20",
+    "tmax": 30.0,
+    "tmin": 24.9,
+    "chuva": 0.7,
+    "raj": 47.9,
+    "urmin": 62
+   },
+   {
+    "cap": "Aracaju",
+    "uf": "SE",
+    "dia": "2026-12-21",
+    "tmax": 30.2,
+    "tmin": 26.0,
+    "chuva": 1.2,
+    "raj": 41.4,
+    "urmin": 58
+   },
+   {
+    "cap": "Salvador",
+    "uf": "BA",
+    "dia": "2026-12-15",
+    "tmax": 30.9,
+    "tmin": 25.2,
+    "chuva": 0.6,
+    "raj": 52.2,
+    "urmin": 56
+   },
+   {
+    "cap": "Salvador",
+    "uf": "BA",
+    "dia": "2026-12-16",
+    "tmax": 31.4,
+    "tmin": 25.6,
+    "chuva": 0.0,
+    "raj": 55.8,
+    "urmin": 53
+   },
+   {
+    "cap": "Salvador",
+    "uf": "BA",
+    "dia": "2026-12-17",
+    "tmax": 32.9,
+    "tmin": 24.7,
+    "chuva": 0.0,
+    "raj": 59.4,
+    "urmin": 50
+   },
+   {
+    "cap": "Salvador",
+    "uf": "BA",
+    "dia": "2026-12-18",
+    "tmax": 31.5,
+    "tmin": 26.3,
+    "chuva": 0.2,
+    "raj": 51.1,
+    "urmin": 61
+   },
+   {
+    "cap": "Salvador",
+    "uf": "BA",
+    "dia": "2026-12-19",
+    "tmax": 30.6,
+    "tmin": 26.0,
+    "chuva": 0.6,
+    "raj": 49.0,
+    "urmin": 61
+   },
+   {
+    "cap": "Salvador",
+    "uf": "BA",
+    "dia": "2026-12-20",
+    "tmax": 29.3,
+    "tmin": 25.6,
+    "chuva": 1.8,
+    "raj": 46.1,
+    "urmin": 64
+   },
+   {
+    "cap": "Salvador",
+    "uf": "BA",
+    "dia": "2026-12-21",
+    "tmax": 30.5,
+    "tmin": 25.3,
+    "chuva": 0.2,
+    "raj": 46.1,
+    "urmin": 61
+   },
+   {
+    "cap": "Belo Horizonte",
+    "uf": "MG",
+    "dia": "2026-12-15",
+    "tmax": 32.6,
+    "tmin": 21.8,
+    "chuva": 1.9,
+    "raj": 30.6,
+    "urmin": 43
+   },
+   {
+    "cap": "Belo Horizonte",
+    "uf": "MG",
+    "dia": "2026-12-16",
+    "tmax": 33.2,
+    "tmin": 21.6,
+    "chuva": 12.9,
+    "raj": 41.8,
+    "urmin": 40
+   },
+   {
+    "cap": "Belo Horizonte",
+    "uf": "MG",
+    "dia": "2026-12-17",
+    "tmax": 29.1,
+    "tmin": 20.7,
+    "chuva": 18.8,
+    "raj": 32.4,
+    "urmin": 62
+   },
+   {
+    "cap": "Belo Horizonte",
+    "uf": "MG",
+    "dia": "2026-12-18",
+    "tmax": 27.7,
+    "tmin": 20.9,
+    "chuva": 5.0,
+    "raj": 34.2,
+    "urmin": 66
+   },
+   {
+    "cap": "Belo Horizonte",
+    "uf": "MG",
+    "dia": "2026-12-19",
+    "tmax": 30.0,
+    "tmin": 20.3,
+    "chuva": 1.5,
+    "raj": 30.2,
+    "urmin": 55
+   },
+   {
+    "cap": "Belo Horizonte",
+    "uf": "MG",
+    "dia": "2026-12-20",
+    "tmax": 29.1,
+    "tmin": 20.0,
+    "chuva": 6.9,
+    "raj": 40.0,
+    "urmin": 58
+   },
+   {
+    "cap": "Belo Horizonte",
+    "uf": "MG",
+    "dia": "2026-12-21",
+    "tmax": 30.0,
+    "tmin": 20.7,
+    "chuva": 0.0,
+    "raj": 23.8,
+    "urmin": 49
+   },
+   {
+    "cap": "Vitória",
+    "uf": "ES",
+    "dia": "2026-12-15",
+    "tmax": 34.1,
+    "tmin": 25.3,
+    "chuva": 0.1,
+    "raj": 50.4,
+    "urmin": 51
+   },
+   {
+    "cap": "Vitória",
+    "uf": "ES",
+    "dia": "2026-12-16",
+    "tmax": 34.0,
+    "tmin": 25.2,
+    "chuva": 2.9,
+    "raj": 56.9,
+    "urmin": 51
+   },
+   {
+    "cap": "Vitória",
+    "uf": "ES",
+    "dia": "2026-12-17",
+    "tmax": 32.5,
+    "tmin": 24.7,
+    "chuva": 8.2,
+    "raj": 51.1,
+    "urmin": 61
+   },
+   {
+    "cap": "Vitória",
+    "uf": "ES",
+    "dia": "2026-12-18",
+    "tmax": 31.0,
+    "tmin": 24.4,
+    "chuva": 2.8,
+    "raj": 29.2,
+    "urmin": 68
+   },
+   {
+    "cap": "Vitória",
+    "uf": "ES",
+    "dia": "2026-12-19",
+    "tmax": 32.1,
+    "tmin": 25.0,
+    "chuva": 0.0,
+    "raj": 39.2,
+    "urmin": 67
+   },
+   {
+    "cap": "Vitória",
+    "uf": "ES",
+    "dia": "2026-12-20",
+    "tmax": 30.7,
+    "tmin": 25.0,
+    "chuva": 0.0,
+    "raj": 50.4,
+    "urmin": 63
+   },
+   {
+    "cap": "Vitória",
+    "uf": "ES",
+    "dia": "2026-12-21",
+    "tmax": 34.4,
+    "tmin": 23.9,
+    "chuva": 0.0,
+    "raj": 56.9,
+    "urmin": 60
+   },
+   {
+    "cap": "Rio de Janeiro",
+    "uf": "RJ",
+    "dia": "2026-12-15",
+    "tmax": 32.6,
+    "tmin": 25.6,
+    "chuva": 0.0,
+    "raj": 34.9,
+    "urmin": 67
+   },
+   {
+    "cap": "Rio de Janeiro",
+    "uf": "RJ",
+    "dia": "2026-12-16",
+    "tmax": 32.6,
+    "tmin": 25.1,
+    "chuva": 6.5,
+    "raj": 39.2,
+    "urmin": 67
+   },
+   {
+    "cap": "Rio de Janeiro",
+    "uf": "RJ",
+    "dia": "2026-12-17",
+    "tmax": 26.0,
+    "tmin": 23.9,
+    "chuva": 31.0,
+    "raj": 39.2,
+    "urmin": 94
+   },
+   {
+    "cap": "Rio de Janeiro",
+    "uf": "RJ",
+    "dia": "2026-12-18",
+    "tmax": 27.5,
+    "tmin": 23.9,
+    "chuva": 3.9,
+    "raj": 37.4,
+    "urmin": 78
+   },
+   {
+    "cap": "Rio de Janeiro",
+    "uf": "RJ",
+    "dia": "2026-12-19",
+    "tmax": 29.2,
+    "tmin": 24.0,
+    "chuva": 12.3,
+    "raj": 35.3,
+    "urmin": 78
+   },
+   {
+    "cap": "Rio de Janeiro",
+    "uf": "RJ",
+    "dia": "2026-12-20",
+    "tmax": 29.9,
+    "tmin": 24.2,
+    "chuva": 11.1,
+    "raj": 28.8,
+    "urmin": 84
+   },
+   {
+    "cap": "Rio de Janeiro",
+    "uf": "RJ",
+    "dia": "2026-12-21",
+    "tmax": 29.9,
+    "tmin": 25.0,
+    "chuva": 0.6,
+    "raj": 31.3,
+    "urmin": 83
+   },
+   {
+    "cap": "São Paulo",
+    "uf": "SP",
+    "dia": "2026-12-15",
+    "tmax": 30.0,
+    "tmin": 21.2,
+    "chuva": 15.8,
+    "raj": 41.0,
+    "urmin": 51
+   },
+   {
+    "cap": "São Paulo",
+    "uf": "SP",
+    "dia": "2026-12-16",
+    "tmax": 27.7,
+    "tmin": 21.1,
+    "chuva": 20.9,
+    "raj": 34.9,
+    "urmin": 69
+   },
+   {
+    "cap": "São Paulo",
+    "uf": "SP",
+    "dia": "2026-12-17",
+    "tmax": 23.6,
+    "tmin": 18.6,
+    "chuva": 10.2,
+    "raj": 32.4,
+    "urmin": 74
+   },
+   {
+    "cap": "São Paulo",
+    "uf": "SP",
+    "dia": "2026-12-18",
+    "tmax": 27.5,
+    "tmin": 18.2,
+    "chuva": 4.4,
+    "raj": 28.8,
+    "urmin": 66
+   },
+   {
+    "cap": "São Paulo",
+    "uf": "SP",
+    "dia": "2026-12-19",
+    "tmax": 28.7,
+    "tmin": 19.9,
+    "chuva": 17.6,
+    "raj": 38.5,
+    "urmin": 63
+   },
+   {
+    "cap": "São Paulo",
+    "uf": "SP",
+    "dia": "2026-12-20",
+    "tmax": 28.6,
+    "tmin": 19.9,
+    "chuva": 6.4,
+    "raj": 35.6,
+    "urmin": 60
+   },
+   {
+    "cap": "São Paulo",
+    "uf": "SP",
+    "dia": "2026-12-21",
+    "tmax": 28.1,
+    "tmin": 20.7,
+    "chuva": 1.8,
+    "raj": 42.5,
+    "urmin": 66
+   },
+   {
+    "cap": "Curitiba",
+    "uf": "PR",
+    "dia": "2026-12-15",
+    "tmax": 25.0,
+    "tmin": 19.9,
+    "chuva": 12.3,
+    "raj": 53.6,
+    "urmin": 77
+   },
+   {
+    "cap": "Curitiba",
+    "uf": "PR",
+    "dia": "2026-12-16",
+    "tmax": 22.4,
+    "tmin": 16.8,
+    "chuva": 63.8,
+    "raj": 28.1,
+    "urmin": 88
+   },
+   {
+    "cap": "Curitiba",
+    "uf": "PR",
+    "dia": "2026-12-17",
+    "tmax": 22.9,
+    "tmin": 16.8,
+    "chuva": 0.7,
+    "raj": 32.8,
+    "urmin": 73
+   },
+   {
+    "cap": "Curitiba",
+    "uf": "PR",
+    "dia": "2026-12-18",
+    "tmax": 27.9,
+    "tmin": 16.4,
+    "chuva": 0.5,
+    "raj": 34.2,
+    "urmin": 55
+   },
+   {
+    "cap": "Curitiba",
+    "uf": "PR",
+    "dia": "2026-12-19",
+    "tmax": 28.6,
+    "tmin": 18.6,
+    "chuva": 25.5,
+    "raj": 30.2,
+    "urmin": 65
+   },
+   {
+    "cap": "Curitiba",
+    "uf": "PR",
+    "dia": "2026-12-20",
+    "tmax": 26.1,
+    "tmin": 19.1,
+    "chuva": 4.2,
+    "raj": 37.1,
+    "urmin": 65
+   },
+   {
+    "cap": "Curitiba",
+    "uf": "PR",
+    "dia": "2026-12-21",
+    "tmax": 26.6,
+    "tmin": 19.2,
+    "chuva": 6.0,
+    "raj": 34.9,
+    "urmin": 69
+   },
+   {
+    "cap": "Florianópolis",
+    "uf": "SC",
+    "dia": "2026-12-15",
+    "tmax": 31.5,
+    "tmin": 22.4,
+    "chuva": 15.7,
+    "raj": 47.9,
+    "urmin": 63
+   },
+   {
+    "cap": "Florianópolis",
+    "uf": "SC",
+    "dia": "2026-12-16",
+    "tmax": 25.7,
+    "tmin": 20.1,
+    "chuva": 3.9,
+    "raj": 46.8,
+    "urmin": 58
+   },
+   {
+    "cap": "Florianópolis",
+    "uf": "SC",
+    "dia": "2026-12-17",
+    "tmax": 26.3,
+    "tmin": 19.2,
+    "chuva": 0.0,
+    "raj": 36.0,
+    "urmin": 59
+   },
+   {
+    "cap": "Florianópolis",
+    "uf": "SC",
+    "dia": "2026-12-18",
+    "tmax": 28.1,
+    "tmin": 19.2,
+    "chuva": 0.0,
+    "raj": 51.8,
+    "urmin": 67
+   },
+   {
+    "cap": "Florianópolis",
+    "uf": "SC",
+    "dia": "2026-12-19",
+    "tmax": 29.1,
+    "tmin": 21.6,
+    "chuva": 9.1,
+    "raj": 38.2,
+    "urmin": 72
+   },
+   {
+    "cap": "Florianópolis",
+    "uf": "SC",
+    "dia": "2026-12-20",
+    "tmax": 25.9,
+    "tmin": 22.8,
+    "chuva": 34.1,
+    "raj": 34.9,
+    "urmin": 84
+   },
+   {
+    "cap": "Florianópolis",
+    "uf": "SC",
+    "dia": "2026-12-21",
+    "tmax": 28.7,
+    "tmin": 22.6,
+    "chuva": 0.0,
+    "raj": 35.3,
+    "urmin": 72
+   },
+   {
+    "cap": "Porto Alegre",
+    "uf": "RS",
+    "dia": "2026-12-15",
+    "tmax": 30.1,
+    "tmin": 21.7,
+    "chuva": 0.2,
+    "raj": 45.7,
+    "urmin": 47
+   },
+   {
+    "cap": "Porto Alegre",
+    "uf": "RS",
+    "dia": "2026-12-16",
+    "tmax": 28.4,
+    "tmin": 19.4,
+    "chuva": 0.4,
+    "raj": 33.8,
+    "urmin": 45
+   },
+   {
+    "cap": "Porto Alegre",
+    "uf": "RS",
+    "dia": "2026-12-17",
+    "tmax": 29.4,
+    "tmin": 17.6,
+    "chuva": 0.0,
+    "raj": 37.8,
+    "urmin": 30
+   },
+   {
+    "cap": "Porto Alegre",
+    "uf": "RS",
+    "dia": "2026-12-18",
+    "tmax": 32.7,
+    "tmin": 18.7,
+    "chuva": 0.0,
+    "raj": 33.8,
+    "urmin": 43
+   },
+   {
+    "cap": "Porto Alegre",
+    "uf": "RS",
+    "dia": "2026-12-19",
+    "tmax": 28.2,
+    "tmin": 21.6,
+    "chuva": 2.1,
+    "raj": 34.9,
+    "urmin": 74
+   },
+   {
+    "cap": "Porto Alegre",
+    "uf": "RS",
+    "dia": "2026-12-20",
+    "tmax": 31.4,
+    "tmin": 22.3,
+    "chuva": 12.0,
+    "raj": 33.8,
+    "urmin": 60
+   },
+   {
+    "cap": "Porto Alegre",
+    "uf": "RS",
+    "dia": "2026-12-21",
+    "tmax": 33.0,
+    "tmin": 21.5,
+    "chuva": 0.0,
+    "raj": 36.4,
+    "urmin": 54
+   },
+   {
+    "cap": "Campo Grande",
+    "uf": "MS",
+    "dia": "2026-12-15",
+    "tmax": 26.5,
+    "tmin": 22.1,
+    "chuva": 15.1,
+    "raj": 51.5,
+    "urmin": 74
+   },
+   {
+    "cap": "Campo Grande",
+    "uf": "MS",
+    "dia": "2026-12-16",
+    "tmax": 27.6,
+    "tmin": 21.9,
+    "chuva": 18.6,
+    "raj": 45.4,
+    "urmin": 77
+   },
+   {
+    "cap": "Campo Grande",
+    "uf": "MS",
+    "dia": "2026-12-17",
+    "tmax": 28.2,
+    "tmin": 22.0,
+    "chuva": 2.6,
+    "raj": 33.8,
+    "urmin": 73
+   },
+   {
+    "cap": "Campo Grande",
+    "uf": "MS",
+    "dia": "2026-12-18",
+    "tmax": 28.6,
+    "tmin": 22.4,
+    "chuva": 4.3,
+    "raj": 42.1,
+    "urmin": 74
+   },
+   {
+    "cap": "Campo Grande",
+    "uf": "MS",
+    "dia": "2026-12-19",
+    "tmax": 28.9,
+    "tmin": 22.8,
+    "chuva": 8.1,
+    "raj": 45.7,
+    "urmin": 72
+   },
+   {
+    "cap": "Campo Grande",
+    "uf": "MS",
+    "dia": "2026-12-20",
+    "tmax": 29.0,
+    "tmin": 23.3,
+    "chuva": 4.5,
+    "raj": 40.0,
+    "urmin": 71
+   },
+   {
+    "cap": "Campo Grande",
+    "uf": "MS",
+    "dia": "2026-12-21",
+    "tmax": 30.0,
+    "tmin": 23.0,
+    "chuva": 1.8,
+    "raj": 34.2,
+    "urmin": 62
+   },
+   {
+    "cap": "Cuiabá",
+    "uf": "MT",
+    "dia": "2026-12-15",
+    "tmax": 33.2,
+    "tmin": 25.8,
+    "chuva": 4.9,
+    "raj": 33.1,
+    "urmin": 55
+   },
+   {
+    "cap": "Cuiabá",
+    "uf": "MT",
+    "dia": "2026-12-16",
+    "tmax": 31.6,
+    "tmin": 25.1,
+    "chuva": 14.8,
+    "raj": 23.4,
+    "urmin": 64
+   },
+   {
+    "cap": "Cuiabá",
+    "uf": "MT",
+    "dia": "2026-12-17",
+    "tmax": 32.9,
+    "tmin": 24.8,
+    "chuva": 5.1,
+    "raj": 30.2,
+    "urmin": 59
+   },
+   {
+    "cap": "Cuiabá",
+    "uf": "MT",
+    "dia": "2026-12-18",
+    "tmax": 32.5,
+    "tmin": 25.2,
+    "chuva": 10.1,
+    "raj": 38.9,
+    "urmin": 63
+   },
+   {
+    "cap": "Cuiabá",
+    "uf": "MT",
+    "dia": "2026-12-19",
+    "tmax": 33.5,
+    "tmin": 24.7,
+    "chuva": 9.3,
+    "raj": 37.8,
+    "urmin": 61
+   },
+   {
+    "cap": "Cuiabá",
+    "uf": "MT",
+    "dia": "2026-12-20",
+    "tmax": 33.0,
+    "tmin": 24.5,
+    "chuva": 0.0,
+    "raj": 30.6,
+    "urmin": 57
+   },
+   {
+    "cap": "Cuiabá",
+    "uf": "MT",
+    "dia": "2026-12-21",
+    "tmax": 34.3,
+    "tmin": 24.2,
+    "chuva": 1.8,
+    "raj": 23.0,
+    "urmin": 54
+   },
+   {
+    "cap": "Goiânia",
+    "uf": "GO",
+    "dia": "2026-12-15",
+    "tmax": 30.0,
+    "tmin": 22.2,
+    "chuva": 0.6,
+    "raj": 23.0,
+    "urmin": 60
+   },
+   {
+    "cap": "Goiânia",
+    "uf": "GO",
+    "dia": "2026-12-16",
+    "tmax": 30.5,
+    "tmin": 21.5,
+    "chuva": 12.4,
+    "raj": 29.2,
+    "urmin": 61
+   },
+   {
+    "cap": "Goiânia",
+    "uf": "GO",
+    "dia": "2026-12-17",
+    "tmax": 29.1,
+    "tmin": 21.5,
+    "chuva": 5.0,
+    "raj": 40.0,
+    "urmin": 66
+   },
+   {
+    "cap": "Goiânia",
+    "uf": "GO",
+    "dia": "2026-12-18",
+    "tmax": 28.9,
+    "tmin": 21.7,
+    "chuva": 1.0,
+    "raj": 22.7,
+    "urmin": 62
+   },
+   {
+    "cap": "Goiânia",
+    "uf": "GO",
+    "dia": "2026-12-19",
+    "tmax": 30.8,
+    "tmin": 20.8,
+    "chuva": 14.8,
+    "raj": 31.0,
+    "urmin": 54
+   },
+   {
+    "cap": "Goiânia",
+    "uf": "GO",
+    "dia": "2026-12-20",
+    "tmax": 30.6,
+    "tmin": 21.2,
+    "chuva": 4.5,
+    "raj": 30.6,
+    "urmin": 57
+   },
+   {
+    "cap": "Goiânia",
+    "uf": "GO",
+    "dia": "2026-12-21",
+    "tmax": 31.4,
+    "tmin": 20.3,
+    "chuva": 3.9,
+    "raj": 29.5,
+    "urmin": 58
+   },
+   {
+    "cap": "Brasília",
+    "uf": "DF",
+    "dia": "2026-12-15",
+    "tmax": 28.9,
+    "tmin": 20.3,
+    "chuva": 1.1,
+    "raj": 33.1,
+    "urmin": 53
+   },
+   {
+    "cap": "Brasília",
+    "uf": "DF",
+    "dia": "2026-12-16",
+    "tmax": 29.2,
+    "tmin": 20.1,
+    "chuva": 4.4,
+    "raj": 30.6,
+    "urmin": 52
+   },
+   {
+    "cap": "Brasília",
+    "uf": "DF",
+    "dia": "2026-12-17",
+    "tmax": 29.5,
+    "tmin": 19.7,
+    "chuva": 1.8,
+    "raj": 41.0,
+    "urmin": 53
+   },
+   {
+    "cap": "Brasília",
+    "uf": "DF",
+    "dia": "2026-12-18",
+    "tmax": 27.6,
+    "tmin": 20.2,
+    "chuva": 6.5,
+    "raj": 29.2,
+    "urmin": 58
+   },
+   {
+    "cap": "Brasília",
+    "uf": "DF",
+    "dia": "2026-12-19",
+    "tmax": 29.6,
+    "tmin": 21.1,
+    "chuva": 3.0,
+    "raj": 30.2,
+    "urmin": 51
+   },
+   {
+    "cap": "Brasília",
+    "uf": "DF",
+    "dia": "2026-12-20",
+    "tmax": 30.5,
+    "tmin": 20.4,
+    "chuva": 0.3,
+    "raj": 35.3,
+    "urmin": 49
+   },
+   {
+    "cap": "Brasília",
+    "uf": "DF",
+    "dia": "2026-12-21",
+    "tmax": 30.4,
+    "tmin": 20.5,
+    "chuva": 0.0,
+    "raj": 37.8,
+    "urmin": 41
+   }
+  ],
+  "extremos": [
+   [
+    "tmax",
+    "Teresina",
+    "PI",
+    "2026-12-15",
+    38.7
+   ],
+   [
+    "tmax",
+    "Teresina",
+    "PI",
+    "2026-12-16",
+    39.1
+   ],
+   [
+    "tmax",
+    "Teresina",
+    "PI",
+    "2026-12-17",
+    40.0
+   ],
+   [
+    "tmax",
+    "Teresina",
+    "PI",
+    "2026-12-18",
+    39.0
+   ],
+   [
+    "tmax",
+    "Teresina",
+    "PI",
+    "2026-12-19",
+    38.5
+   ],
+   [
+    "chuva",
+    "Curitiba",
+    "PR",
+    "2026-12-16",
+    63.8
+   ]
+  ],
+  "previsao7d": {
+   "dias": [
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21"
+   ],
+   "por_dia": [
+    {
+     "dia": "2026-12-15",
+     "soma_chuva_mm": 118.0,
+     "por_regiao_mm": {
+      "N": 45.1,
+      "NE": 5.2,
+      "CO": 21.7,
+      "SE": 17.8,
+      "S": 28.2
+     },
+     "capitais_ge_30mm": [],
+     "tmax_media": 31.3,
+     "tmax_pico": [
+      38.7,
+      "Teresina"
+     ]
+    },
+    {
+     "dia": "2026-12-16",
+     "soma_chuva_mm": 200.4,
+     "por_regiao_mm": {
+      "N": 25.2,
+      "NE": 13.7,
+      "CO": 50.2,
+      "SE": 43.2,
+      "S": 68.1
+     },
+     "capitais_ge_30mm": [
+      "Curitiba"
+     ],
+     "tmax_media": 31.1,
+     "tmax_pico": [
+      39.1,
+      "Teresina"
+     ]
+    },
+    {
+     "dia": "2026-12-17",
+     "soma_chuva_mm": 158.8,
+     "por_regiao_mm": {
+      "N": 35.6,
+      "NE": 39.8,
+      "CO": 14.5,
+      "SE": 68.2,
+      "S": 0.7
+     },
+     "capitais_ge_30mm": [
+      "Rio de Janeiro"
+     ],
+     "tmax_media": 30.5,
+     "tmax_pico": [
+      40.0,
+      "Teresina"
+     ]
+    },
+    {
+     "dia": "2026-12-18",
+     "soma_chuva_mm": 103.7,
+     "por_regiao_mm": {
+      "N": 35.2,
+      "NE": 30.0,
+      "CO": 21.9,
+      "SE": 16.1,
+      "S": 0.5
+     },
+     "capitais_ge_30mm": [],
+     "tmax_media": 30.8,
+     "tmax_pico": [
+      39.0,
+      "Teresina"
+     ]
+    },
+    {
+     "dia": "2026-12-19",
+     "soma_chuva_mm": 174.9,
+     "por_regiao_mm": {
+      "N": 24.8,
+      "NE": 46.8,
+      "CO": 35.2,
+      "SE": 31.4,
+      "S": 36.7
+     },
+     "capitais_ge_30mm": [],
+     "tmax_media": 30.9,
+     "tmax_pico": [
+      38.5,
+      "Teresina"
+     ]
+    },
+    {
+     "dia": "2026-12-20",
+     "soma_chuva_mm": 130.1,
+     "por_regiao_mm": {
+      "N": 17.5,
+      "NE": 28.6,
+      "CO": 9.3,
+      "SE": 24.4,
+      "S": 50.3
+     },
+     "capitais_ge_30mm": [
+      "Florianópolis"
+     ],
+     "tmax_media": 31.0,
+     "tmax_pico": [
+      37.6,
+      "Boa Vista"
+     ]
+    },
+    {
+     "dia": "2026-12-21",
+     "soma_chuva_mm": 90.3,
+     "por_regiao_mm": {
+      "N": 50.8,
+      "NE": 23.6,
+      "CO": 7.5,
+      "SE": 2.4,
+      "S": 6.0
+     },
+     "capitais_ge_30mm": [],
+     "tmax_media": 31.2,
+     "tmax_pico": [
+      37.2,
+      "Teresina"
+     ]
+    }
+   ],
+   "soma_7d_mm": 976.2,
+   "soma_7d_por_regiao_mm": {
+    "N": 234.2,
+    "NE": 187.7,
+    "CO": 160.3,
+    "SE": 203.5,
+    "S": 190.5
+   },
+   "acumulado_7d_top": [
+    [
+     "Curitiba",
+     113.0
+    ],
+    [
+     "São Paulo",
+     77.1
+    ],
+    [
+     "Rio de Janeiro",
+     65.4
+    ],
+    [
+     "Porto Velho",
+     63.2
+    ],
+    [
+     "Florianópolis",
+     62.8
+    ],
+    [
+     "Campo Grande",
+     55.0
+    ],
+    [
+     "Rio Branco",
+     50.8
+    ],
+    [
+     "Belo Horizonte",
+     47.0
+    ]
+   ],
+   "rotulo": "soma da chuva prevista nas 27 capitais (mm somados), Open-Meteo best_match; não é lâmina média do país"
+  }
+ }
+}
