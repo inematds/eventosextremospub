@@ -1,0 +1,62 @@
+[
+  {
+    "id": "f1",
+    "fala": "Quarta-feira, dezesseis de dezembro de dois mil e vinte e seis. Na Baixada Santista, a chuva pode passar de trinta milímetros.",
+    "legenda": "Quarta-feira, 16 de dezembro de 2026. Na Baixada Santista, a chuva pode passar de 30 milímetros."
+  },
+  {
+    "id": "f2",
+    "fala": "Onde tem nuvens e pancadas, o calor fica mais contido. Nessas áreas, as máximas ficam entre vinte e oito e trinta e três graus.",
+    "legenda": "Onde tem nuvens e pancadas, o calor fica mais contido. Nessas áreas, as máximas ficam entre 28 e 33 graus."
+  },
+  {
+    "id": "f3",
+    "fala": "Chove no leste paulista. Já no norte de Minas, com pouca chuva, o calor pode chegar a quarenta graus.",
+    "legenda": "Chove no leste paulista. Já no norte de Minas, com pouca chuva, o calor pode chegar a 40 graus."
+  },
+  {
+    "id": "f4",
+    "fala": "No Centro-Oeste, as pancadas podem ganhar força em Mato Grosso, perto de Cuiabá, Rondonópolis e Itiquira.",
+    "legenda": "No Centro-Oeste, as pancadas podem ganhar força em Mato Grosso, perto de Cuiabá, Rondonópolis e Itiquira."
+  },
+  {
+    "id": "f5",
+    "fala": "No Norte, há pancadas isoladas no Pará, no Acre e no centro-oeste do Amazonas.",
+    "legenda": "No Norte, há pancadas isoladas no Pará, no Acre e no centro-oeste do Amazonas."
+  },
+  {
+    "id": "f6",
+    "fala": "No Nordeste, grande parte da Bahia segue seca. Há chance de chuva no norte do Ceará e no leste de Pernambuco.",
+    "legenda": "No Nordeste, grande parte da Bahia segue seca. Há chance de chuva no norte do Ceará e no leste de Pernambuco."
+  },
+  {
+    "id": "f7",
+    "fala": "No Sul, quase não chove hoje no Rio Grande do Sul. Na quinta, pontos das serras podem amanhecer com seis a oito graus.",
+    "legenda": "No Sul, quase não chove hoje no Rio Grande do Sul. Na quinta, pontos das serras podem amanhecer com 6 a 8 graus."
+  },
+  {
+    "id": "f8",
+    "fala": "Na quinta, a chuva ganha força no Rio de Janeiro. A previsão indica risco de temporal isolado.",
+    "legenda": "Na quinta, a chuva ganha força no Rio de Janeiro. A previsão indica risco de temporal isolado."
+  },
+  {
+    "id": "f9",
+    "fala": "A chuva deve se espalhar pelo Sul da tarde de sexta até sábado. No domingo, as pancadas ficam mais isoladas.",
+    "legenda": "A chuva deve se espalhar pelo Sul da tarde de sexta até sábado. No domingo, as pancadas ficam mais isoladas."
+  },
+  {
+    "id": "f10",
+    "fala": "Em quinze dias, a tendência é de chuva abaixo da média em boa parte do Brasil, incluindo grande parte da Bahia.",
+    "legenda": "Em 15 dias, a tendência é de chuva abaixo da média em boa parte do Brasil, incluindo grande parte da Bahia."
+  },
+  {
+    "id": "f11",
+    "fala": "Como está o clima na sua cidade? Comenta aqui.",
+    "legenda": "Como está o clima na sua cidade? Comenta aqui."
+  },
+  {
+    "id": "f12",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]
