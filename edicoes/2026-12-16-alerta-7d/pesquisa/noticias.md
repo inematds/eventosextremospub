@@ -1,0 +1,11 @@
+# Fontes consultadas em 16/12/2026
+
+| Fonte e data | Informação conferida e uso |
+|---|---|
+| [INMET, Informativo Meteorológico nº 50/2026](https://portal.inmet.gov.br/noticias/inmet-divulga-previs%C3%A3o-para-semana-de-14-a-21-de-dezembro-de-2026), 14/12 | Prevê chuva expressiva no Sul, com concentração no início e no fim da janela de 14 a 21/12. O volume acima de 300 mm citado para pontos do noroeste gaúcho inclui um período anterior ao desta edição e se refere a outro recorte geográfico e modelo. Sem usar esse volume na chamada. |
+| [INMET, avisos oficiais](https://alertas2.inmet.gov.br/), coleta de 16/12 às 14h de Brasília | Aviso 56731, laranja para chuvas intensas em áreas de MG, ES e RJ na quinta, 17/12. Avisos 56734 e 56721, amarelos para tempestade em áreas do RS e de outros estados na sexta, 18/12, e no sábado, 19/12, respectivamente. Aviso 56732, vermelho para onda de calor em áreas de BA, TO, PI, MG e GO, válido até quinta, 17/12. Polígonos, vigências e estados em `bruto/inmet_avisos_ativos.json`. |
+| [Defesa Civil do RS, boletim diurno](https://www.defesacivil.rs.gov.br/upload/arquivos/202612/15143239-boletim-hidrometeorologico-diurno-15-12-2026.pdf#page=1), 15/12 | Indicava possibilidade de temporais com granizo e rajadas acima de 70 km/h na sexta, 18/12, no Oeste, Missões, Noroeste, Centro, Norte e parte da Campanha. Apoio para o retorno da instabilidade na sexta. Valor do vento desse boletim fica fora do roteiro. |
+| [Meteored, previsão de chuva e temporais](https://www.meteored.com.br/noticias/previsao/chuvas-e-temporais-nao-dao-tregua-e-podem-gerar-mais-de-200-mm-ate-domingo.html), 15/12 | Aponta temporais nos dias seguintes e acumulados projetados superiores a 200 mm em partes do centro-sul até domingo, 20/12. Janela começa em 16/12 e os valores são de outra previsão. Contexto, sem incorporar o número aos dados da edição. |
+| [Defesa Civil do Paraná, orientações para alagamentos](https://www.defesacivil.pr.gov.br/Pagina/Dicas), consultada em 16/12 | Orienta evitar a travessia de ruas alagadas. Fonte da orientação prática. |
+
+A síntese nacional foi feita com a grade e as capitais do Open-Meteo. O informe semanal e os avisos têm janelas próprias. O boletim estadual sustenta risco na sexta, sem confirmar o volume do oeste gaúcho até quarta: esse número é da grade Open-Meteo.

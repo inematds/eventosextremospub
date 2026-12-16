@@ -1,0 +1,57 @@
+[
+  {
+    "id": "f1",
+    "fala": "Atenção, oeste gaúcho! O Open-Meteo prevê até cento e quarenta e três vírgula sete milímetros de chuva num ponto, de quinta a quarta. Hoje é dezesseis de dezembro.",
+    "legenda": "Atenção, oeste gaúcho! O Open-Meteo prevê até 143,7 mm de chuva num ponto, de quinta a quarta. Hoje é 16 de dezembro."
+  },
+  {
+    "id": "f2",
+    "fala": "Ao sul de Uruguaiana, a chuva começa na sexta nesse ponto. O maior volume pode vir na quarta, com cinquenta e dois vírgula oito milímetros.",
+    "legenda": "Ao sul de Uruguaiana, a chuva começa na sexta nesse ponto. O maior volume pode vir na quarta, com 52,8 mm."
+  },
+  {
+    "id": "f3",
+    "fala": "Amanhã, o INMET tem aviso laranja de chuva intensa em áreas de Minas Gerais, Espírito Santo e Rio de Janeiro.",
+    "legenda": "Amanhã, o INMET tem aviso laranja de chuva intensa em áreas de Minas Gerais, Espírito Santo e Rio de Janeiro."
+  },
+  {
+    "id": "f4",
+    "fala": "Na sexta e no sábado, há avisos amarelos de tempestade em áreas do Rio Grande do Sul. Confira o aviso para a sua cidade.",
+    "legenda": "Na sexta e no sábado, há avisos amarelos de tempestade em áreas do Rio Grande do Sul. Confira o aviso para a sua cidade."
+  },
+  {
+    "id": "f5",
+    "fala": "Em Manaus, são previstos noventa e dois vírgula seis milímetros até quarta, com pico na terça.",
+    "legenda": "Em Manaus, são previstos 92,6 mm até quarta, com pico na terça."
+  },
+  {
+    "id": "f6",
+    "fala": "Amanhã, o calor pode bater quarenta e um vírgula um graus no interior da Bahia, onde o INMET tem aviso vermelho em algumas áreas.",
+    "legenda": "Amanhã, o calor pode bater 41,1 °C no interior da Bahia, onde o INMET tem aviso vermelho em algumas áreas."
+  },
+  {
+    "id": "f7",
+    "fala": "Na quinta, a rajada pode chegar a sessenta e oito vírgula oito quilômetros por hora no interior do Ceará.",
+    "legenda": "Na quinta, a rajada pode chegar a 68,8 km/h no interior do Ceará."
+  },
+  {
+    "id": "f8",
+    "fala": "Também na quinta, separe o casaco no oeste catarinense. A mínima pode cair a treze vírgula três graus.",
+    "legenda": "Também na quinta, separe o casaco no oeste catarinense. A mínima pode cair a 13,3 °C."
+  },
+  {
+    "id": "f9",
+    "fala": "Se a água subir, mude a rota. Evite atravessar ruas alagadas, mesmo de carro.",
+    "legenda": "Se a água subir, mude a rota. Evite atravessar ruas alagadas, mesmo de carro."
+  },
+  {
+    "id": "f10",
+    "fala": "Como está o clima na sua cidade? Comenta aqui.",
+    "legenda": "Como está o clima na sua cidade? Comenta aqui."
+  },
+  {
+    "id": "f11",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]
