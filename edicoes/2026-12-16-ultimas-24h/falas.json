@@ -1,0 +1,62 @@
+[
+  {
+    "id": "f1",
+    "fala": "Quarta-feira, dezesseis de dezembro de dois mil e vinte e seis. Emergência em Mato Grosso do Sul. Chuva forte em Rondônia.",
+    "legenda": "Quarta-feira, 16 de dezembro de 2026. Emergência em Mato Grosso do Sul. Chuva forte em Rondônia."
+  },
+  {
+    "id": "f2",
+    "fala": "O decreto estadual saiu ontem. Vinte e dois municípios já tinham declarado emergência após meses de chuvas.",
+    "legenda": "O decreto estadual saiu ontem. 22 municípios já tinham declarado emergência após meses de chuvas."
+  },
+  {
+    "id": "f3",
+    "fala": "Em São Paulo, o balanço de ontem confirmou duas vítimas das enxurradas de segunda à noite.",
+    "legenda": "Em São Paulo, o balanço de ontem confirmou 2 vítimas das enxurradas de segunda à noite."
+  },
+  {
+    "id": "f4",
+    "fala": "Na terça, mil quinhentas e setenta e cinco detecções de calor no Maranhão. No Brasil, quatro mil cento e setenta e duas detecções.",
+    "legenda": "Na terça, 1.575 detecções de calor no Maranhão. No Brasil, 4.172 detecções."
+  },
+  {
+    "id": "f5",
+    "fala": "Em Ji-Paraná, Rondônia, cento e vinte e seis vírgula seis milímetros em vinte e quatro horas.",
+    "legenda": "Em Ji-Paraná, Rondônia, 126,6 milímetros em 24 horas."
+  },
+  {
+    "id": "f6",
+    "fala": "Em Entre-Ijuís, Rio Grande do Sul, um pluviômetro mediu quarenta e dois vírgula oito milímetros.",
+    "legenda": "Em Entre-Ijuís, Rio Grande do Sul, um pluviômetro mediu 42,8 milímetros."
+  },
+  {
+    "id": "f7",
+    "fala": "E hoje? Aviso laranja de tempestade no Sul, Sudeste e Centro-Oeste. Onda de calor em vermelho.",
+    "legenda": "E hoje? Aviso laranja de tempestade no Sul, Sudeste e Centro-Oeste. Onda de calor em vermelho."
+  },
+  {
+    "id": "f8",
+    "fala": "Na capital do Rio, a previsão é de sete milímetros hoje e vinte e oito vírgula seis milímetros amanhã.",
+    "legenda": "Na capital do Rio, a previsão é de 7 milímetros hoje e 28,6 milímetros amanhã."
+  },
+  {
+    "id": "f9",
+    "fala": "Nos próximos sete dias, sábado deve ser o mais chuvoso nas capitais. O Norte deve liderar. O calor aperta em Teresina.",
+    "legenda": "Nos próximos 7 dias, sábado deve ser o mais chuvoso nas capitais. O Norte deve liderar. O calor aperta em Teresina."
+  },
+  {
+    "id": "f10",
+    "fala": "Volumes somados. Em vinte e quatro horas, os pluviômetros passaram de nove mil milímetros-estação. Em sete dias, a previsão nas capitais é de oitocentos e vinte e um vírgula cinco milímetros somados.",
+    "legenda": "Volumes somados. Em 24 horas, os pluviômetros passaram de 9 mil milímetros-estação. Em 7 dias, a previsão nas capitais é de 821,5 milímetros somados."
+  },
+  {
+    "id": "f11",
+    "fala": "Como está o clima na sua cidade? Comenta aqui.",
+    "legenda": "Como está o clima na sua cidade? Comenta aqui."
+  },
+  {
+    "id": "f12",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]
