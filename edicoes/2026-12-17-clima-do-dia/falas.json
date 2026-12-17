@@ -1,0 +1,57 @@
+[
+  {
+    "id": "f1",
+    "fala": "Quinta-feira, dezessete de dezembro de dois mil e vinte e seis. No Nordeste, pancadas podem deixar até cinquenta milímetros em alguns pontos.",
+    "legenda": "Quinta-feira, 17 de dezembro de 2026. No Nordeste, pancadas podem deixar até 50 milímetros em alguns pontos."
+  },
+  {
+    "id": "f2",
+    "fala": "Áreas de instabilidade espalham nuvens pelo país. A chuva vem em pancadas, e onde elas passam o calor perde força.",
+    "legenda": "Áreas de instabilidade espalham nuvens pelo país. A chuva vem em pancadas, e onde elas passam o calor perde força."
+  },
+  {
+    "id": "f3",
+    "fala": "No Norte, o Amazonas tem pancadas com trovoadas. Em Porto Velho, no norte de Rondônia, a chuva também pode vir forte.",
+    "legenda": "No Norte, o Amazonas tem pancadas com trovoadas. Em Porto Velho, no norte de Rondônia, a chuva também pode vir forte."
+  },
+  {
+    "id": "f4",
+    "fala": "Goiás, Mato Grosso e Mato Grosso do Sul têm pancadas isoladas. No Sudeste, elas podem ser fortes no Triângulo Mineiro e no Rio.",
+    "legenda": "Goiás, Mato Grosso e Mato Grosso do Sul têm pancadas isoladas. No Sudeste, elas podem ser fortes no Triângulo Mineiro e no Rio."
+  },
+  {
+    "id": "f5",
+    "fala": "Em São Paulo, a máxima deve ficar entre vinte e quatro e vinte e cinco graus. No Nordeste, pontos passam dos quarenta graus, e o interior baiano segue seco.",
+    "legenda": "Em São Paulo, a máxima deve ficar entre 24 e 25 graus. No Nordeste, pontos passam dos 40 graus, e o interior baiano segue seco."
+  },
+  {
+    "id": "f6",
+    "fala": "No Sul, quase não chove hoje. Nas áreas altas de Santa Catarina, a mínima ficou entre sete e dez graus.",
+    "legenda": "No Sul, quase não chove hoje. Nas áreas altas de Santa Catarina, a mínima ficou entre 7 e 10 graus."
+  },
+  {
+    "id": "f7",
+    "fala": "Na sexta à tarde, as pancadas devem voltar pelo oeste gaúcho. No sábado, há risco de temporal isolado no Vale do Itajaí.",
+    "legenda": "Na sexta à tarde, as pancadas devem voltar pelo oeste gaúcho. No sábado, há risco de temporal isolado no Vale do Itajaí."
+  },
+  {
+    "id": "f8",
+    "fala": "Nos próximos quinze dias, a Campanha Gaúcha pode passar da estiagem ao excesso de chuva.",
+    "legenda": "Nos próximos 15 dias, a Campanha Gaúcha pode passar da estiagem ao excesso de chuva."
+  },
+  {
+    "id": "f9",
+    "fala": "Em boa parte do Brasil, a tendência é de chuva abaixo da média. Em Irecê, pode chover muito pouco até o fim do mês.",
+    "legenda": "Em boa parte do Brasil, a tendência é de chuva abaixo da média. Em Irecê, pode chover muito pouco até o fim do mês."
+  },
+  {
+    "id": "f10",
+    "fala": "Como está o clima na sua cidade? Comenta aqui.",
+    "legenda": "Como está o clima na sua cidade? Comenta aqui."
+  },
+  {
+    "id": "f11",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]
