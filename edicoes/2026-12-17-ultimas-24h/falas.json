@@ -1,0 +1,62 @@
+[
+  {
+    "id": "f1",
+    "fala": "Quinta-feira, dezessete de dezembro de dois mil e vinte e seis. Alagamentos em São Paulo e cheia em São Borja.",
+    "legenda": "Quinta-feira, 17 de dezembro de 2026. Alagamentos em São Paulo e cheia em São Borja."
+  },
+  {
+    "id": "f2",
+    "fala": "Na capital paulista, foram vinte e um pontos de alagamento na manhã de ontem.",
+    "legenda": "Na capital paulista, foram 21 pontos de alagamento na manhã de ontem."
+  },
+  {
+    "id": "f3",
+    "fala": "Em Maragogi, Alagoas, cento e vinte e dois vírgula zero sete milímetros em vinte e quatro horas.",
+    "legenda": "Em Maragogi, Alagoas, 122,07 milímetros em 24 horas."
+  },
+  {
+    "id": "f4",
+    "fala": "Ontem, mil e cinquenta focos de calor no Pará. No Brasil, dois mil trezentos e setenta e três focos.",
+    "legenda": "Ontem, 1.050 focos de calor no Pará. No Brasil, 2.373 focos."
+  },
+  {
+    "id": "f5",
+    "fala": "Em vinte e quatro horas, Porto Velho passou de cem milímetros. Planaltina, em Goiás, marcou trinta e seis vírgula seis milímetros.",
+    "legenda": "Em 24 horas, Porto Velho passou de 100 milímetros. Planaltina, em Goiás, marcou 36,6 milímetros."
+  },
+  {
+    "id": "f6",
+    "fala": "Em São Borja, o rio Uruguai passou da cota de inundação. Alerta vermelho até oito e quarenta e cinco da manhã.",
+    "legenda": "Em São Borja, o rio Uruguai passou da cota de inundação. Alerta vermelho até 8h45 da manhã."
+  },
+  {
+    "id": "f7",
+    "fala": "E hoje? Aviso laranja de chuva intensa em áreas de Minas, Rio e Espírito Santo. Onda de calor em vermelho.",
+    "legenda": "E hoje? Aviso laranja de chuva intensa em áreas de Minas, Rio e Espírito Santo. Onda de calor em vermelho."
+  },
+  {
+    "id": "f8",
+    "fala": "Em Manaus, a previsão sobe de seis vírgula cinco hoje para trinta e seis vírgula nove milímetros amanhã.",
+    "legenda": "Em Manaus, a previsão sobe de 6,5 hoje para 36,9 milímetros amanhã."
+  },
+  {
+    "id": "f9",
+    "fala": "Nos próximos sete dias, sábado deve liderar a chuva nas capitais. O Norte deve somar mais. Calor previsto em Teresina.",
+    "legenda": "Nos próximos 7 dias, sábado deve liderar a chuva nas capitais. O Norte deve somar mais. Calor previsto em Teresina."
+  },
+  {
+    "id": "f10",
+    "fala": "Volumes somados. Em vinte e quatro horas, mais de vinte e sete mil milímetros-estação. Nas capitais, sete dias devem somar setecentos e cinquenta e oito vírgula oito milímetros.",
+    "legenda": "Volumes somados. Em 24 horas, mais de 27 mil milímetros-estação. Nas capitais, 7 dias devem somar 758,8 milímetros."
+  },
+  {
+    "id": "f11",
+    "fala": "Como está o clima na sua cidade? Comenta aqui.",
+    "legenda": "Como está o clima na sua cidade? Comenta aqui."
+  },
+  {
+    "id": "f12",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]

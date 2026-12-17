@@ -1,0 +1,8 @@
+Clima 24 h 17/12 | 21 pontos de alagamento em SP e cheia em São Borja
+Defesa Civil de SP e Agência Brasil · 21 pontos de alagamento na capital paulista na manhã de 16/12.
+Defesa Civil do RS · rio Uruguai acima da cota de inundação em São Borja. Alerta de 16/12 válido até 8h45 de 17/12.
+CEMADEN · 122,07 mm em Maragogi (AL), 100,77 mm em Porto Velho (RO) e 36,6 mm em Planaltina (GO), em 24 h por estação.
+INPE Queimadas · 1.050 detecções de calor no Pará e 2.373 no Brasil em 16/12 UTC pelo GOES-19.
+INMET · aviso laranja de chuvas intensas em 394 municípios de MG, RJ e ES e aviso vermelho de onda de calor em áreas de BA, GO, MG, PI e TO.
+Open-Meteo · 6,5 mm previstos em Manaus em 17/12 e 36,9 mm em 18/12. De 17 a 23/12, sábado deve liderar a soma diária nas capitais com 149,4 mm. Norte lidera a soma prevista com 295,7 mm. Teresina pode chegar a 39,4 °C em 23/12.
+CEMADEN · soma dos pluviômetros de 27.756,10 mm·estação em 24 h. Open-Meteo · 758,8 mm previstos na soma dos pontos das 27 capitais de 17 a 23/12.
