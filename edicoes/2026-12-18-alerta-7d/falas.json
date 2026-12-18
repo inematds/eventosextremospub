@@ -1,0 +1,57 @@
+[
+  {
+    "id": "f1",
+    "fala": "Atenção, sul gaúcho: podem cair até cento e oitenta e seis vírgula cinco milímetros de chuva num ponto até o Natal. Alerta da semana de dezoito de dezembro.",
+    "legenda": "Atenção, sul gaúcho: podem cair até 186,5 mm de chuva num ponto até o Natal. Alerta da semana de 18 de dezembro."
+  },
+  {
+    "id": "f2",
+    "fala": "O Open Meteo prevê setenta e um vírgula quatro milímetros só na quinta, véspera de Natal, nesse mesmo ponto.",
+    "legenda": "O Open-Meteo prevê 71,4 mm só na quinta, véspera de Natal, nesse mesmo ponto."
+  },
+  {
+    "id": "f3",
+    "fala": "Sábado, o Inmet tem aviso laranja de tempestade em áreas do Sul, de Mato Grosso do Sul e de São Paulo. Pode cair granizo.",
+    "legenda": "Sábado, o INMET tem aviso laranja de tempestade em áreas do Sul, de Mato Grosso do Sul e de São Paulo. Pode cair granizo."
+  },
+  {
+    "id": "f4",
+    "fala": "No domingo, o aviso amarelo cobre áreas do Sul, do Sudeste e do Centro-Oeste.",
+    "legenda": "No domingo, o aviso amarelo cobre áreas do Sul, do Sudeste e do Centro-Oeste."
+  },
+  {
+    "id": "f5",
+    "fala": "No norte do Amapá, o modelo prevê cento e dezenove vírgula três milímetros num ponto até sexta, com pico na quarta.",
+    "legenda": "No norte do Amapá, o modelo prevê 119,3 mm num ponto até sexta, com pico na quarta."
+  },
+  {
+    "id": "f6",
+    "fala": "O norte de Minas pode chegar a quarenta e um vírgula dois graus na quinta. Já o aviso vermelho de calor do Inmet vale até sábado.",
+    "legenda": "O norte de Minas pode chegar a 41,2 °C na quinta. Já o aviso vermelho de calor do INMET vale até sábado."
+  },
+  {
+    "id": "f7",
+    "fala": "No oeste gaúcho, quinta pode ter rajada de sessenta e oito vírgula quatro quilômetros por hora.",
+    "legenda": "No oeste gaúcho, quinta pode ter rajada de 68,4 km/h."
+  },
+  {
+    "id": "f8",
+    "fala": "No centro de Minas, a mínima prevista é de quinze vírgula dois graus na sexta de Natal.",
+    "legenda": "No centro de Minas, a mínima prevista é de 15,2 °C na sexta de Natal."
+  },
+  {
+    "id": "f9",
+    "fala": "Vai viajar? Confira os avisos antes de sair. Se alagar, mude a rota.",
+    "legenda": "Vai viajar? Confira os avisos antes de sair. Se alagar, mude a rota."
+  },
+  {
+    "id": "f10",
+    "fala": "Como está o clima na sua cidade? Comenta aqui.",
+    "legenda": "Como está o clima na sua cidade? Comenta aqui."
+  },
+  {
+    "id": "f11",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]
