@@ -1,0 +1,57 @@
+[
+  {
+    "id": "f1",
+    "fala": "Sexta-feira, dezoito de dezembro de dois mil e vinte e seis. Em pontos do Nordeste, o calor pode chegar a quarenta graus.",
+    "legenda": "Sexta-feira, 18 de dezembro de 2026. Em pontos do Nordeste, o calor pode chegar a 40 graus."
+  },
+  {
+    "id": "f2",
+    "fala": "O calor ajuda a formar pancadas isoladas. Na madrugada, já choveu do sudoeste de Goiás ao interior paulista.",
+    "legenda": "O calor ajuda a formar pancadas isoladas. Na madrugada, já choveu do sudoeste de Goiás ao interior paulista."
+  },
+  {
+    "id": "f3",
+    "fala": "No oeste gaúcho, perto da Argentina, pode cair granizo e ventar forte à tarde e à noite.",
+    "legenda": "No oeste gaúcho, perto da Argentina, pode cair granizo e ventar forte à tarde e à noite."
+  },
+  {
+    "id": "f4",
+    "fala": "Florianópolis amanheceu com mínima perto de vinte e dois graus. Em boa parte do Brasil, as máximas ficam entre vinte e oito e trinta e três graus.",
+    "legenda": "Florianópolis amanheceu com mínima perto de 22 graus. Em boa parte do Brasil, as máximas ficam entre 28 e 33 graus."
+  },
+  {
+    "id": "f5",
+    "fala": "As pancadas voltam à tarde em São Paulo. Também podem atingir o norte fluminense e a Zona da Mata mineira.",
+    "legenda": "As pancadas voltam à tarde em São Paulo. Também podem atingir o norte fluminense e a Zona da Mata mineira."
+  },
+  {
+    "id": "f6",
+    "fala": "No Centro-Oeste, tem pancadas no leste de Mato Grosso do Sul e no sudoeste goiano.",
+    "legenda": "No Centro-Oeste, tem pancadas no leste de Mato Grosso do Sul e no sudoeste goiano."
+  },
+  {
+    "id": "f7",
+    "fala": "No Norte, as pancadas pegam Amazonas, Acre, sul do Pará e Rondônia, incluindo Porto Velho.",
+    "legenda": "No Norte, as pancadas pegam Amazonas, Acre, sul do Pará e Rondônia, incluindo Porto Velho."
+  },
+  {
+    "id": "f8",
+    "fala": "Sábado, a chuva deve ganhar força no norte gaúcho, em Santa Catarina e no Paraná. Domingo ainda pode ter pancadas fortes.",
+    "legenda": "Sábado, a chuva deve ganhar força no norte gaúcho, em Santa Catarina e no Paraná. Domingo ainda pode ter pancadas fortes."
+  },
+  {
+    "id": "f9",
+    "fala": "Nos próximos quinze dias, o Rio Grande do Sul tende a ter chuva acima da média. Em boa parte do Brasil, ela deve ser irregular.",
+    "legenda": "Nos próximos 15 dias, o Rio Grande do Sul tende a ter chuva acima da média. Em boa parte do Brasil, ela deve ser irregular."
+  },
+  {
+    "id": "f10",
+    "fala": "Como está o clima na sua cidade? Comenta aqui.",
+    "legenda": "Como está o clima na sua cidade? Comenta aqui."
+  },
+  {
+    "id": "f11",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]
