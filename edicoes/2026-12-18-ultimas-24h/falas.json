@@ -1,0 +1,62 @@
+[
+  {
+    "id": "f1",
+    "fala": "Sexta-feira, dezoito de dezembro de dois mil e vinte e seis. Alagamentos em Belo Horizonte e alerta de tempestade para novecentos municípios.",
+    "legenda": "Sexta-feira, 18 de dezembro de 2026. Alagamentos em Belo Horizonte e alerta de tempestade para 900 municípios."
+  },
+  {
+    "id": "f2",
+    "fala": "No Barreiro, em Belo Horizonte, a prefeitura ofereceu ajuda a trinta e cinco famílias afetadas pela chuva.",
+    "legenda": "No Barreiro, em Belo Horizonte, a prefeitura ofereceu ajuda a 35 famílias afetadas pela chuva."
+  },
+  {
+    "id": "f3",
+    "fala": "Em Conselheiro Pena, Minas Gerais, um pluviômetro marcou cento e três vírgula oito milímetros em vinte e quatro horas.",
+    "legenda": "Em Conselheiro Pena, Minas Gerais, um pluviômetro marcou 103,8 milímetros em 24 horas."
+  },
+  {
+    "id": "f4",
+    "fala": "Em Aparecida de Goiânia, o acumulado em vinte e quatro horas foi de setenta e nove vírgula seis milímetros.",
+    "legenda": "Em Aparecida de Goiânia, o acumulado em 24 horas foi de 79,6 milímetros."
+  },
+  {
+    "id": "f5",
+    "fala": "No Nordeste, o aeroporto de Petrolina registrou trinta e nove graus ontem à tarde.",
+    "legenda": "No Nordeste, o aeroporto de Petrolina registrou 39 graus ontem à tarde."
+  },
+  {
+    "id": "f6",
+    "fala": "Ontem, mil e vinte e sete focos de calor no Pará. No Brasil, dois mil duzentos e quarenta e três focos.",
+    "legenda": "Ontem, 1.027 focos de calor no Pará. No Brasil, 2.243 focos."
+  },
+  {
+    "id": "f7",
+    "fala": "São Borja recebeu alerta vermelho de inundação do rio Uruguai, válido até oito e quarenta da manhã.",
+    "legenda": "São Borja recebeu alerta vermelho de inundação do rio Uruguai, válido até 8h40 da manhã."
+  },
+  {
+    "id": "f8",
+    "fala": "E hoje? Aviso laranja de tempestade. Alerta vermelho de calor. Amanhã, podem ocorrer temporais no Sul.",
+    "legenda": "E hoje? Aviso laranja de tempestade. Alerta vermelho de calor. Amanhã, podem ocorrer temporais no Sul."
+  },
+  {
+    "id": "f9",
+    "fala": "Nos próximos sete dias, sábado deve liderar a chuva nas capitais. O Norte deve somar mais. Teresina pode chegar a trinta e nove graus.",
+    "legenda": "Nos próximos 7 dias, sábado deve liderar a chuva nas capitais. O Norte deve somar mais. Teresina pode chegar a 39 graus."
+  },
+  {
+    "id": "f10",
+    "fala": "Volumes somados. Os pluviômetros passaram de quatorze mil milímetros-estação em vinte e quatro horas. Nas capitais, a previsão soma seiscentos e oitenta e cinco vírgula oito milímetros.",
+    "legenda": "Volumes somados. Os pluviômetros passaram de 14 mil milímetros-estação em 24 horas. Nas capitais, a previsão soma 685,8 milímetros."
+  },
+  {
+    "id": "f11",
+    "fala": "Como está o clima na sua cidade? Comenta aqui.",
+    "legenda": "Como está o clima na sua cidade? Comenta aqui."
+  },
+  {
+    "id": "f12",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]

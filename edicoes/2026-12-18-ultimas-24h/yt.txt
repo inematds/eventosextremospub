@@ -1,0 +1,8 @@
+Clima 24 h (18/12) | Alagamentos em BH e alerta de tempestade em 900 municípios
+Barreiro, em Belo Horizonte: a prefeitura ofereceu ajuda a 35 famílias após os alagamentos. Fonte: Prefeitura de Belo Horizonte.
+Chuva em 24 h: 103,8 mm em Conselheiro Pena (MG) e 79,6 mm em Aparecida de Goiânia (GO). Fonte: CEMADEN.
+Aeroporto de Petrolina (PE): 39 °C na quinta à tarde. Fonte: NOAA METAR.
+No dia 17/12 UTC, 1.027 detecções de calor no Pará e 2.243 no Brasil. Fonte: INPE, GOES-19.
+São Borja (RS): aviso vermelho de inundação do rio Uruguai válido até 8h40 de sexta. Fonte: Defesa Civil do RS.
+Sexta: aviso laranja de tempestade para 900 municípios e aviso vermelho de onda de calor. Sábado: previsão de temporais em áreas do Sul. Fonte: INMET.
+Soma dos pluviômetros: 14.886,56 mm·estação em 24 h (CEMADEN). Nas capitais, 685,8 mm somados na previsão de 18 a 24/12, com maior soma no sábado (Open-Meteo).
