@@ -1,0 +1,23 @@
+Terremoto grande: magnitude 7,1 no Japão | 19/12/2026
+
+Em 18/12/2026, às 09h54 de Brasília, um terremoto de magnitude de momento 7,1 atingiu o mar a leste de Hokkaido. O USGS calculou 79,7 km de profundidade. A Agência Meteorológica do Japão registrou intensidade 5 forte em Betsukai, na escala japonesa.
+
+O Centro de Alerta de Tsunamis do Pacífico emitiu um boletim de ameaça às 10h03 e encerrou a ameaça às 10h33, pelo horário de Brasília. Até 23h20 no Japão, o informe dos bombeiros ainda não registrava relatos de danos ou vítimas. O USGS registrou um tremor posterior de magnitude 4,4 perto do epicentro. O nível amarelo do PAGER é uma estimativa de perdas econômicas.
+
+Na Argentina, o USGS registrou magnitude 5,1 a oeste de El Aguilar, a cerca de 203 km de profundidade. Na coleta das 04h de Brasília de 19/12, o catálogo trazia 206 terremotos em 24 horas e 119 de magnitude 4,5 ou mais entre 12 e 19/12.
+
+Fontes oficiais
+USGS — Japão: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive
+USGS — ShakeMap: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/shakemap
+USGS — PAGER: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/pager
+NOAA/PTWC — emissão: https://www.tsunami.gov/events/PHEB/2026/12/18/26352001/1/WEPA40/WEPA40.txt
+NOAA/PTWC — encerramento: https://www.tsunami.gov/events/PHEB/2026/12/18/26352001/2/WEPA40/WEPA40.txt
+Agência Meteorológica do Japão — intensidade: https://www.jma.go.jp/jma/press/2612/19a/202612190000.html
+Agência Meteorológica do Japão — aviso sísmico e histórico: https://www.data.jma.go.jp/eew/data/nceq/list/202612190015_list.html
+Bombeiros do Japão — 3.º informe: https://www.fdma.go.jp/disaster/info/items/20261218touhouokijishin3.pdf
+USGS — tremor posterior: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u75d/executive
+USGS — Argentina: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76t/executive
+USGS — 24 horas: https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson
+USGS — 7 dias: https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_week.geojson
+
+Aprenda inteligência artificial de graça em https://inema.club.

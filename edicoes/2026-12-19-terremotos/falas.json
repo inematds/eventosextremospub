@@ -1,0 +1,52 @@
+[
+  {
+    "id": "f1",
+    "fala": "Terremoto grande. Um abalo de magnitude sete vírgula um sacudiu o norte do Japão no dia dezoito de dezembro. O epicentro ficou no mar, a leste de Hocaido.",
+    "legenda": "Terremoto grande. Um abalo de magnitude 7,1 sacudiu o norte do Japão no dia 18/12. O epicentro ficou no mar, a leste de Hokkaido."
+  },
+  {
+    "id": "f2",
+    "fala": "Eram nove e cinquenta e quatro da manhã em Brasília e nove e cinquenta e quatro da noite no Japão. Pelo serviço geológico americano, o abalo começou a quase oitenta quilômetros de profundidade.",
+    "legenda": "Eram 09h54 em Brasília e 21h54 no Japão. Pelo Serviço Geológico americano, o abalo começou a quase 80 quilômetros de profundidade."
+  },
+  {
+    "id": "f3",
+    "fala": "Veja no mapa como o tremor varia de um lugar para outro. Isso é intensidade. Magnitude mede o tamanho do terremoto. Em Betsucai, a agência japonesa mediu cinco forte na escala local.",
+    "legenda": "Veja no mapa como o tremor varia de um lugar para outro. Isso é intensidade. Magnitude mede o tamanho do terremoto. Em Betsukai, a agência japonesa mediu 5 forte na escala local."
+  },
+  {
+    "id": "f4",
+    "fala": "O centro do Pacífico publicou o boletim de ameaça de tsunami às dez horas e três minutos. Meia hora depois, às dez e trinta e três, deu a ameaça por encerrada. Horário de Brasília.",
+    "legenda": "O Centro do Pacífico publicou o boletim de ameaça de tsunami às 10h03. Meia hora depois, às 10h33, deu a ameaça por encerrada. Horário de Brasília."
+  },
+  {
+    "id": "f5",
+    "fala": "Até as onze e vinte da noite no Japão, os bombeiros não tinham recebido relatos de danos nem de vítimas. O modelo americano de perdas econômicas ficou no amarelo. Esse nível é uma estimativa.",
+    "legenda": "Até as 23h20 no Japão, os bombeiros não tinham recebido relatos de danos nem de vítimas. O modelo americano de perdas econômicas ficou no amarelo. Esse nível é uma estimativa."
+  },
+  {
+    "id": "f6",
+    "fala": "Horas depois, o catálogo americano registrou um tremor de quatro vírgula quatro perto do epicentro. A agência japonesa emitiu um aviso sobre possíveis novos abalos. Nessa região, em mil novecentos e sessenta e três, houve dois terremotos fortes com dezoito horas de intervalo.",
+    "legenda": "Horas depois, o catálogo americano registrou um tremor de 4,4 perto do epicentro. A agência japonesa emitiu um aviso sobre possíveis novos abalos. Nessa região, em 1963, houve 2 terremotos fortes com 18 horas de intervalo."
+  },
+  {
+    "id": "f7",
+    "fala": "Na América do Sul, a Argentina teve um terremoto de cinco vírgula um no dia dezoito, a oeste de El Aguilar. Começou a cerca de duzentos e três quilômetros de profundidade.",
+    "legenda": "Na América do Sul, a Argentina teve um terremoto de 5,1 no dia 18/12, a oeste de El Aguilar. Começou a cerca de 203 quilômetros de profundidade."
+  },
+  {
+    "id": "f8",
+    "fala": "Até as quatro da manhã do dia dezenove, o catálogo somou duzentos e seis terremotos em vinte e quatro horas. De doze a dezenove de dezembro, foram cento e dezenove de magnitude quatro vírgula cinco ou mais. O terremoto no Japão foi o maior da semana.",
+    "legenda": "Até as 04h do dia 19/12, o catálogo somou 206 terremotos em 24 horas. De 12 a 19/12, foram 119 de magnitude 4,5 ou mais. O terremoto no Japão foi o maior da semana."
+  },
+  {
+    "id": "f9",
+    "fala": "Como está o clima na sua cidade?",
+    "legenda": "Como está o clima na sua cidade?"
+  },
+  {
+    "id": "f10",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]
