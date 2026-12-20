@@ -1,0 +1,52 @@
+[
+  {
+    "id": "f1",
+    "fala": "Terremoto grande. Um abalo de magnitude cinco vírgula oito sacudiu a região de Van, no leste da Turquia, perto da meia-noite.",
+    "legenda": "Terremoto grande. Um abalo de magnitude 5,8 sacudiu a região de Van, no leste da Turquia, perto da meia-noite."
+  },
+  {
+    "id": "f2",
+    "fala": "Eram seis e trinta e seis da tarde de dezenove de dezembro em Brasília. Na Turquia, já era meia-noite e trinta e seis do dia vinte. Pelo serviço geológico americano, a ruptura começou a dez quilômetros de profundidade.",
+    "legenda": "Eram 18h36 do dia 19/12 em Brasília. Na Turquia, já era 00h36 do dia 20/12. Pelo Serviço Geológico americano, a ruptura começou a 10 quilômetros de profundidade."
+  },
+  {
+    "id": "f3",
+    "fala": "O serviço americano recebeu doze relatos de tremor, inclusive de Van e de Erevan, na Armênia. No mapa, você vê a intensidade estimada em cada lugar. Perto do epicentro, chegou a oito na escala Mercalli modificada.",
+    "legenda": "O serviço americano recebeu 12 relatos de tremor, inclusive de Van e de Erevan, na Armênia. No mapa, você vê a intensidade estimada em cada lugar. Perto do epicentro, chegou a 8 na escala Mercalli modificada."
+  },
+  {
+    "id": "f4",
+    "fala": "Magnitude mede o tamanho do terremoto. Intensidade mede quanto o chão treme em cada lugar. O modelo de impacto ficou no amarelo e estimou cerca de quarenta e quatro mil pessoas expostas a tremor muito forte ou severo.",
+    "legenda": "Magnitude mede o tamanho do terremoto. Intensidade mede quanto o chão treme em cada lugar. O modelo de impacto ficou no amarelo e estimou cerca de 44 mil pessoas expostas a tremor muito forte ou severo."
+  },
+  {
+    "id": "f5",
+    "fala": "As equipes turcas iniciaram buscas em campo. Até o fechamento, ainda não havia um balanço confirmado de danos e vítimas. O abalo foi em terra, e o centro americano não listava aviso de tsunami para esse terremoto.",
+    "legenda": "As equipes turcas iniciaram buscas em campo. Até o fechamento, ainda não havia um balanço confirmado de danos e vítimas. O abalo foi em terra, e o centro americano não listava aviso de tsunami para esse terremoto."
+  },
+  {
+    "id": "f6",
+    "fala": "O catálogo europeu registrou novos abalos perto do epicentro, entre eles um de magnitude três vírgula seis. A região do lago Van já teve um terremoto de magnitude sete vírgula um em dois mil e onze.",
+    "legenda": "O catálogo europeu registrou novos abalos perto do epicentro, entre eles um de magnitude 3,6. A região do lago Van já teve um terremoto de magnitude 7,1 em 2011."
+  },
+  {
+    "id": "f7",
+    "fala": "De dezenove a vinte de dezembro, o catálogo americano registrou cento e noventa e oito terremotos em vinte e quatro horas. Um de cinco vírgula oito ocorreu no Atlântico Sul, na região das ilhas Sandwich do Sul.",
+    "legenda": "De 19 a 20/12, o catálogo americano registrou 198 terremotos em 24 horas. Um de 5,8 ocorreu no Atlântico Sul, na região das ilhas Sandwich do Sul."
+  },
+  {
+    "id": "f8",
+    "fala": "De treze a vinte de dezembro, foram cento e quinze abalos de magnitude quatro e meio ou mais. O maior da semana segue sendo o do Japão, no dia dezoito.",
+    "legenda": "De 13 a 20/12, foram 115 abalos de magnitude 4,5 ou mais. O maior da semana segue sendo o do Japão, no dia 18."
+  },
+  {
+    "id": "f9",
+    "fala": "Como está o clima na sua cidade?",
+    "legenda": "Como está o clima na sua cidade?"
+  },
+  {
+    "id": "f10",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]
