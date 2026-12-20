@@ -1,0 +1,175 @@
+{
+ "dias": [
+  "2026-12-20",
+  "2026-12-21",
+  "2026-12-22",
+  "2026-12-23",
+  "2026-12-24",
+  "2026-12-25",
+  "2026-12-26"
+ ],
+ "por_dia": [
+  {
+   "dia": "2026-12-20",
+   "soma_chuva_mm": 81.6,
+   "por_regiao_mm": {
+    "N": 18.8,
+    "NE": 11.2,
+    "CO": 14.3,
+    "SE": 32.1,
+    "S": 5.2
+   },
+   "capitais_ge_30mm": [],
+   "tmax_media": 31.9,
+   "tmax_pico": [
+    38.6,
+    "Teresina"
+   ]
+  },
+  {
+   "dia": "2026-12-21",
+   "soma_chuva_mm": 55.1,
+   "por_regiao_mm": {
+    "N": 27.6,
+    "NE": 8.9,
+    "CO": 14.8,
+    "SE": 2.1,
+    "S": 1.7
+   },
+   "capitais_ge_30mm": [],
+   "tmax_media": 31.9,
+   "tmax_pico": [
+    39.3,
+    "Cuiabá"
+   ]
+  },
+  {
+   "dia": "2026-12-22",
+   "soma_chuva_mm": 60.4,
+   "por_regiao_mm": {
+    "N": 18.6,
+    "NE": 15.8,
+    "CO": 0.6,
+    "SE": 0.3,
+    "S": 25.1
+   },
+   "capitais_ge_30mm": [],
+   "tmax_media": 32.4,
+   "tmax_pico": [
+    39.1,
+    "Cuiabá"
+   ]
+  },
+  {
+   "dia": "2026-12-23",
+   "soma_chuva_mm": 61.6,
+   "por_regiao_mm": {
+    "N": 30.3,
+    "NE": 25.3,
+    "CO": 3.3,
+    "SE": 0.3,
+    "S": 2.4
+   },
+   "capitais_ge_30mm": [],
+   "tmax_media": 32.7,
+   "tmax_pico": [
+    39.7,
+    "Cuiabá"
+   ]
+  },
+  {
+   "dia": "2026-12-24",
+   "soma_chuva_mm": 56.2,
+   "por_regiao_mm": {
+    "N": 25.6,
+    "NE": 16.8,
+    "CO": 3.3,
+    "SE": 1.2,
+    "S": 9.3
+   },
+   "capitais_ge_30mm": [],
+   "tmax_media": 33.5,
+   "tmax_pico": [
+    38.9,
+    "Cuiabá"
+   ]
+  },
+  {
+   "dia": "2026-12-25",
+   "soma_chuva_mm": 76.6,
+   "por_regiao_mm": {
+    "N": 41.3,
+    "NE": 25.4,
+    "CO": 0.6,
+    "SE": 4.2,
+    "S": 5.1
+   },
+   "capitais_ge_30mm": [],
+   "tmax_media": 33.4,
+   "tmax_pico": [
+    40.1,
+    "Cuiabá"
+   ]
+  },
+  {
+   "dia": "2026-12-26",
+   "soma_chuva_mm": 85.6,
+   "por_regiao_mm": {
+    "N": 33.6,
+    "NE": 14.0,
+    "CO": 10.8,
+    "SE": 6.0,
+    "S": 21.2
+   },
+   "capitais_ge_30mm": [],
+   "tmax_media": 33.2,
+   "tmax_pico": [
+    39.7,
+    "Cuiabá"
+   ]
+  }
+ ],
+ "soma_7d_mm": 477.1,
+ "soma_7d_por_regiao_mm": {
+  "N": 195.8,
+  "NE": 117.4,
+  "CO": 47.7,
+  "SE": 46.2,
+  "S": 70.0
+ },
+ "acumulado_7d_top": [
+  [
+   "Manaus",
+   52.7
+  ],
+  [
+   "Porto Alegre",
+   42.8
+  ],
+  [
+   "Rio Branco",
+   34.8
+  ],
+  [
+   "Palmas",
+   27.6
+  ],
+  [
+   "São Luís",
+   25.3
+  ],
+  [
+   "Porto Velho",
+   21.6
+  ],
+  [
+   "Belém",
+   20.5
+  ],
+  [
+   "Boa Vista",
+   20.3
+  ]
+ ],
+ "rotulo": "soma da chuva prevista nas 27 capitais (mm somados), Open-Meteo best_match; não é lâmina média do país"
+}

@@ -1,0 +1,57 @@
+[
+  {
+    "id": "f1",
+    "fala": "Domingo, vinte de dezembro de dois mil e vinte e seis. Cheias bloquearam estradas no Mato Grosso do Sul e no Paraná.",
+    "legenda": "Domingo, 20 de dezembro de 2026. Cheias bloquearam estradas no Mato Grosso do Sul e no Paraná."
+  },
+  {
+    "id": "f2",
+    "fala": "O Rio Dourados transbordou e bloqueou a estrada para Caarapó. Em Dourados, um pluviômetro marcou oitenta e oito vírgula dois milímetros.",
+    "legenda": "O Rio Dourados transbordou e bloqueou a estrada para Caarapó. Em Dourados, um pluviômetro marcou 88,2 milímetros."
+  },
+  {
+    "id": "f3",
+    "fala": "No norte do Paraná, a água bloqueou três trechos de rodovias nos dois sentidos.",
+    "legenda": "No norte do Paraná, a água bloqueou 3 trechos de rodovias nos 2 sentidos."
+  },
+  {
+    "id": "f4",
+    "fala": "Em Nova Iguaçu, no Rio de Janeiro, um pluviômetro passou de sessenta e quatro milímetros.",
+    "legenda": "Em Nova Iguaçu, no Rio de Janeiro, um pluviômetro passou de 64 milímetros."
+  },
+  {
+    "id": "f5",
+    "fala": "Em Brasil Novo, no Pará, uma estação registrou setenta e um vírgula seis milímetros.",
+    "legenda": "Em Brasil Novo, no Pará, uma estação registrou 71,6 milímetros."
+  },
+  {
+    "id": "f6",
+    "fala": "No sábado, o Maranhão teve cento e oitenta e nove focos de calor detectados. No Brasil, foram mil trezentos e sessenta e um focos.",
+    "legenda": "No sábado, o Maranhão teve 189 focos de calor detectados. No Brasil, foram 1.361 focos."
+  },
+  {
+    "id": "f7",
+    "fala": "E hoje? Avisos amarelos de tempestade e baixa umidade. Amanhã, o INMET prevê temporais em partes de dez estados.",
+    "legenda": "E hoje? Avisos amarelos de tempestade e baixa umidade. Amanhã, o INMET prevê temporais em partes de 10 estados."
+  },
+  {
+    "id": "f8",
+    "fala": "Nos próximos sete dias, sábado deve liderar a chuva nas capitais. O Norte tem a maior soma prevista. Cuiabá pode passar dos quarenta graus no Natal.",
+    "legenda": "Nos próximos 7 dias, sábado deve liderar a chuva nas capitais. O Norte tem a maior soma prevista. Cuiabá pode passar dos 40 graus no Natal."
+  },
+  {
+    "id": "f9",
+    "fala": "Volumes somados. Em vinte e quatro horas, os pluviômetros somaram mais de dezesseis mil milímetros-estação. Nas capitais, a previsão soma quatrocentos e setenta e sete vírgula um milímetros.",
+    "legenda": "Volumes somados. Em 24 horas, os pluviômetros somaram mais de 16 mil milímetros-estação. Nas capitais, a previsão soma 477,1 milímetros."
+  },
+  {
+    "id": "f10",
+    "fala": "Como está o clima na sua cidade? Comenta aqui.",
+    "legenda": "Como está o clima na sua cidade? Comenta aqui."
+  },
+  {
+    "id": "f11",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]
