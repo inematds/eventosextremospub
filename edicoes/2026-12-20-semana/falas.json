@@ -1,0 +1,62 @@
+[
+  {
+    "id": "f1",
+    "fala": "Até cento e cinquenta e cinco milímetros de chuva previstos no sul gaúcho até domingo. Seu Natal é ao ar livre? Atenção. Alerta da semana, vinte de dezembro.",
+    "legenda": "Até 155 milímetros de chuva previstos no sul gaúcho até domingo. Seu Natal é ao ar livre? Atenção. Alerta da semana, 20 de dezembro."
+  },
+  {
+    "id": "f2",
+    "fala": "Nesse ponto do Rio Grande do Sul, a chuva ganha força na véspera. No Natal, o Open Meteo prevê cinquenta e nove vírgula nove milímetros.",
+    "legenda": "Nesse ponto do Rio Grande do Sul, a chuva ganha força na véspera. No Natal, o Open-Meteo prevê 59,9 milímetros."
+  },
+  {
+    "id": "f3",
+    "fala": "No oeste do Paraná, atenção na quinta. A rajada prevista pode chegar a setenta e dois quilômetros por hora.",
+    "legenda": "No oeste do Paraná, atenção na quinta. A rajada prevista pode chegar a 72 quilômetros por hora."
+  },
+  {
+    "id": "f4",
+    "fala": "No centro de Minas Gerais, o sábado pode amanhecer com quinze vírgula três graus.",
+    "legenda": "No centro de Minas Gerais, o sábado pode amanhecer com 15,3 graus."
+  },
+  {
+    "id": "f5",
+    "fala": "No norte do Amazonas, são cento e vinte e seis vírgula um milímetros previstos na semana. A quinta concentra o maior volume.",
+    "legenda": "No norte do Amazonas, são 126,1 milímetros previstos na semana. A quinta concentra o maior volume."
+  },
+  {
+    "id": "f6",
+    "fala": "No Pantanal de Mato Grosso do Sul, a máxima prevista no Natal pode bater quarenta e um vírgula dois graus.",
+    "legenda": "No Pantanal de Mato Grosso do Sul, a máxima prevista no Natal pode bater 41,2 graus."
+  },
+  {
+    "id": "f7",
+    "fala": "O calor aperta também no oeste da Bahia. Na sexta, a previsão chega a quarenta vírgula oito graus.",
+    "legenda": "O calor aperta também no oeste da Bahia. Na sexta, a previsão chega a 40,8 graus."
+  },
+  {
+    "id": "f8",
+    "fala": "O Inmet tem aviso amarelo de tempestade neste domingo. Na segunda, outro aviso amarelo abrange mil trezentos e cinquenta e dois municípios.",
+    "legenda": "O INMET tem aviso amarelo de tempestade neste domingo. Na segunda, outro aviso amarelo abrange 1.352 municípios."
+  },
+  {
+    "id": "f9",
+    "fala": "E nos próximos quinze dias? A partir de segunda, dia vinte e oito, é tendência e pode mudar.",
+    "legenda": "E nos próximos 15 dias? A partir de segunda, dia 28, é tendência e pode mudar."
+  },
+  {
+    "id": "f10",
+    "fala": "Até quatro de janeiro, o modelo projeta cento e sessenta e cinco vírgula oito milímetros em outro ponto do sul gaúcho.",
+    "legenda": "Até 4 de janeiro, o modelo projeta 165,8 milímetros em outro ponto do sul gaúcho."
+  },
+  {
+    "id": "f11",
+    "fala": "Como está o clima na sua cidade? Comenta aqui.",
+    "legenda": "Como está o clima na sua cidade? Comenta aqui."
+  },
+  {
+    "id": "f12",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]
