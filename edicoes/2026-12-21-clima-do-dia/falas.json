@@ -1,0 +1,62 @@
+[
+  {
+    "id": "f1",
+    "fala": "Segunda-feira, vinte e um de dezembro de dois mil e vinte e seis. Entre Mato Grosso e Mato Grosso do Sul, pode fazer quarenta graus.",
+    "legenda": "Segunda-feira, 21 de dezembro de 2026. Entre Mato Grosso e Mato Grosso do Sul, pode fazer 40 graus."
+  },
+  {
+    "id": "f2",
+    "fala": "O veranico começa em parte do país. A chuva diminui, com pancadas que atingem só alguns lugares.",
+    "legenda": "O veranico começa em parte do país. A chuva diminui, com pancadas que atingem só alguns lugares."
+  },
+  {
+    "id": "f3",
+    "fala": "No Sul, a chuva volta à Campanha Gaúcha. Nas demais áreas, pancadas isoladas à tarde e à noite.",
+    "legenda": "No Sul, a chuva volta à Campanha Gaúcha. Nas demais áreas, pancadas isoladas à tarde e à noite."
+  },
+  {
+    "id": "f4",
+    "fala": "No Sudeste, pancadas isoladas no Triângulo Mineiro, em São Paulo e no Rio. Muitas áreas passam secas.",
+    "legenda": "No Sudeste, pancadas isoladas no Triângulo Mineiro, em São Paulo e no Rio. Muitas áreas passam secas."
+  },
+  {
+    "id": "f5",
+    "fala": "No Norte, tem pancadas no Amazonas, Acre, Rondônia e Pará. Em Roraima, chove pouco.",
+    "legenda": "No Norte, tem pancadas no Amazonas, Acre, Rondônia e Pará. Em Roraima, chove pouco."
+  },
+  {
+    "id": "f6",
+    "fala": "No Nordeste, pode chover em Salvador e Vitória da Conquista. Irecê segue com tempo seco.",
+    "legenda": "No Nordeste, pode chover em Salvador e Vitória da Conquista. Irecê segue com tempo seco."
+  },
+  {
+    "id": "f7",
+    "fala": "Na terça, a chuva deve ganhar força no centro-sul do Rio Grande do Sul, com destaque para a Campanha.",
+    "legenda": "Na terça, a chuva deve ganhar força no centro-sul do Rio Grande do Sul, com destaque para a Campanha."
+  },
+  {
+    "id": "f8",
+    "fala": "Na quarta, do norte gaúcho ao Paraná, pancadas podem vir com granizo e vento à tarde e à noite.",
+    "legenda": "Na quarta, do norte gaúcho ao Paraná, pancadas podem vir com granizo e vento à tarde e à noite."
+  },
+  {
+    "id": "f9",
+    "fala": "Na quinta, a previsão chega a quarenta e três graus no sul de Mato Grosso e no noroeste de Mato Grosso do Sul.",
+    "legenda": "Na quinta, a previsão chega a 43 graus no sul de Mato Grosso e no noroeste de Mato Grosso do Sul."
+  },
+  {
+    "id": "f10",
+    "fala": "Em quinze dias, a chuva deve ficar abaixo da média em boa parte do Brasil e acima da média no Rio Grande do Sul.",
+    "legenda": "Em 15 dias, a chuva deve ficar abaixo da média em boa parte do Brasil e acima da média no Rio Grande do Sul."
+  },
+  {
+    "id": "f11",
+    "fala": "Como está o clima na sua cidade? Comenta aqui.",
+    "legenda": "Como está o clima na sua cidade? Comenta aqui."
+  },
+  {
+    "id": "f12",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]
