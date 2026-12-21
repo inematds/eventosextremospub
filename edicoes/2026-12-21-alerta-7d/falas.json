@@ -1,0 +1,52 @@
+[
+  {
+    "id": "f1",
+    "fala": "Amanhã, oitocentos e trinta e um municípios do Sul e de Mato Grosso do Sul entram em aviso laranja de tempestade. Se você vai viajar, atenção. Alerta da semana, vinte e um de dezembro.",
+    "legenda": "Amanhã, 831 municípios do Sul e de Mato Grosso do Sul entram em aviso laranja de tempestade. Se você vai viajar, atenção. Alerta da semana, 21 de dezembro."
+  },
+  {
+    "id": "f2",
+    "fala": "O Inmet prevê risco de granizo na terça. Na quarta, outro aviso, agora amarelo, alcança municípios de várias regiões, do Acre ao Rio Grande do Sul.",
+    "legenda": "O INMET prevê risco de granizo na terça. Na quarta, outro aviso, agora amarelo, alcança municípios de várias regiões, do Acre ao Rio Grande do Sul."
+  },
+  {
+    "id": "f3",
+    "fala": "No sul gaúcho, a previsão do Open Meteo é de cento e oitenta e quatro vírgula quatro milímetros até segunda. Na quinta, véspera de Natal, podem cair sessenta e dois vírgula quatro milímetros no mesmo ponto.",
+    "legenda": "No sul gaúcho, a previsão do Open-Meteo é de 184,4 milímetros até segunda. Na quinta, véspera de Natal, podem cair 62,4 milímetros no mesmo ponto."
+  },
+  {
+    "id": "f4",
+    "fala": "No Amazonas, ao norte de Manaus, o modelo prevê até cem vírgula um milímetros na semana. A sexta concentra mais chuva.",
+    "legenda": "No Amazonas, ao norte de Manaus, o modelo prevê até 100,1 milímetros na semana. A sexta concentra mais chuva."
+  },
+  {
+    "id": "f5",
+    "fala": "No sul de Goiás, o calor pode chegar a quarenta e dois vírgula cinco graus na segunda.",
+    "legenda": "No sul de Goiás, o calor pode chegar a 42,5 graus na segunda."
+  },
+  {
+    "id": "f6",
+    "fala": "No oeste potiguar, atenção na quarta. A rajada prevista chega a sessenta e nove vírgula cinco quilômetros por hora.",
+    "legenda": "No oeste potiguar, atenção na quarta. A rajada prevista chega a 69,5 quilômetros por hora."
+  },
+  {
+    "id": "f7",
+    "fala": "No centro de Minas, a quinta pode amanhecer com quinze vírgula seis graus.",
+    "legenda": "No centro de Minas, a quinta pode amanhecer com 15,6 graus."
+  },
+  {
+    "id": "f8",
+    "fala": "Confira os avisos antes de viajar. Se a rua alagar, mude o trajeto.",
+    "legenda": "Confira os avisos antes de viajar. Se a rua alagar, mude o trajeto."
+  },
+  {
+    "id": "f9",
+    "fala": "Como está o clima na sua cidade? Comenta aqui.",
+    "legenda": "Como está o clima na sua cidade? Comenta aqui."
+  },
+  {
+    "id": "f10",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]
