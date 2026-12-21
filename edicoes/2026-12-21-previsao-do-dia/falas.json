@@ -1,0 +1,62 @@
+[
+  {
+    "id": "f1",
+    "fala": "Até quarenta e seis graus no Centro-Oeste na véspera de Natal. É a previsão desta segunda, vinte e um de dezembro.",
+    "legenda": "Até 46 °C no Centro-Oeste na véspera de Natal. É a previsão desta segunda, 21 de dezembro."
+  },
+  {
+    "id": "f2",
+    "fala": "A circulação em altitude deve sustentar o calor. Com umidade, podem surgir pancadas isoladas.",
+    "legenda": "A circulação em altitude deve sustentar o calor. Com umidade, podem surgir pancadas isoladas."
+  },
+  {
+    "id": "f3",
+    "fala": "Hoje, o Sul pode chegar aos trinta e cinco graus. Perto de Cuiabá, pode bater quarenta graus.",
+    "legenda": "Hoje, o Sul pode chegar aos 35 °C. Perto de Cuiabá, pode bater 40 °C."
+  },
+  {
+    "id": "f4",
+    "fala": "Belo Horizonte pode chegar a trinta e três graus. O Rio de Janeiro, a trinta e cinco graus.",
+    "legenda": "Belo Horizonte pode chegar a 33 °C. O Rio de Janeiro, a 35 °C."
+  },
+  {
+    "id": "f5",
+    "fala": "O INMET tem aviso laranja para quinhentos e setenta e cinco municípios de São Paulo, Minas Gerais e Rio de Janeiro.",
+    "legenda": "O INMET tem aviso laranja para 575 municípios de São Paulo, Minas Gerais e Rio de Janeiro."
+  },
+  {
+    "id": "f6",
+    "fala": "As pancadas de verão podem trazer granizo e ventania, principalmente no fim da tarde e à noite.",
+    "legenda": "As pancadas de verão podem trazer granizo e ventania, principalmente no fim da tarde e à noite."
+  },
+  {
+    "id": "f7",
+    "fala": "Na madrugada de terça, uma baixa pressão pode trazer trovoadas ao Rio Grande do Sul.",
+    "legenda": "Na madrugada de terça, uma baixa pressão pode trazer trovoadas ao Rio Grande do Sul."
+  },
+  {
+    "id": "f8",
+    "fala": "O calor deve subir na quarta. Na quinta, o pico previsto fica em Mato Grosso e no norte de Mato Grosso do Sul.",
+    "legenda": "O calor deve subir na quarta. Na quinta, o pico previsto fica em Mato Grosso e no norte de Mato Grosso do Sul."
+  },
+  {
+    "id": "f9",
+    "fala": "De quinta para sexta, os temporais podem se organizar no sul gaúcho. No fim de semana, uma frente fria pode trazer mais temporais.",
+    "legenda": "De quinta para sexta, os temporais podem se organizar no sul gaúcho. No fim de semana, uma frente fria pode trazer mais temporais."
+  },
+  {
+    "id": "f10",
+    "fala": "Do centro ao extremo sul gaúcho, atenção. Até primeiro de janeiro, podem cair de duzentos a trezentos milímetros de chuva.",
+    "legenda": "Do centro ao extremo sul gaúcho, atenção. Até 1º de janeiro, podem cair de 200 a 300 mm de chuva."
+  },
+  {
+    "id": "f11",
+    "fala": "Como está o clima na sua cidade? Comenta aqui.",
+    "legenda": "Como está o clima na sua cidade? Comenta aqui."
+  },
+  {
+    "id": "f12",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]
