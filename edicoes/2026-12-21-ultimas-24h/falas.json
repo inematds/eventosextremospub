@@ -1,0 +1,57 @@
+[
+  {
+    "id": "f1",
+    "fala": "Segunda-feira, vinte e um de dezembro de dois mil e vinte e seis. Chuvas isolam comunidades no Mato Grosso do Sul, e o Rio Uruguai segue em inundação.",
+    "legenda": "Segunda-feira, 21 de dezembro de 2026. Chuvas isolam comunidades no Mato Grosso do Sul, e o Rio Uruguai segue em inundação."
+  },
+  {
+    "id": "f2",
+    "fala": "No estado, vinte e seis municípios decretaram emergência. A água e a queda de pontes deixaram comunidades sem acesso.",
+    "legenda": "No estado, 26 municípios decretaram emergência. A água e a queda de pontes deixaram comunidades sem acesso."
+  },
+  {
+    "id": "f3",
+    "fala": "Em Uruguaiana, no Rio Grande do Sul, o Rio Uruguai marcou oito vírgula sete metros, acima da cota de inundação.",
+    "legenda": "Em Uruguaiana, no Rio Grande do Sul, o Rio Uruguai marcou 8,7 metros, acima da cota de inundação."
+  },
+  {
+    "id": "f4",
+    "fala": "Em Minas Gerais, Crucilândia registrou oitenta e três vírgula seis milímetros de chuva em vinte e quatro horas.",
+    "legenda": "Em Minas Gerais, Crucilândia registrou 83,6 milímetros de chuva em 24 horas."
+  },
+  {
+    "id": "f5",
+    "fala": "Em Cruzeiro do Sul, no Acre, foram oitenta e oito vírgula oito milímetros em vinte e quatro horas.",
+    "legenda": "Em Cruzeiro do Sul, no Acre, foram 88,8 milímetros em 24 horas."
+  },
+  {
+    "id": "f6",
+    "fala": "Domingo, o Ceará teve cento e treze focos de calor detectados. No Brasil, foram mil seiscentos e trinta e sete detecções.",
+    "legenda": "Domingo, o Ceará teve 113 focos de calor detectados. No Brasil, foram 1.637 detecções."
+  },
+  {
+    "id": "f7",
+    "fala": "E hoje? Avisos amarelos de tempestade e baixa umidade. Amanhã, deve chover mais nas capitais do Sul.",
+    "legenda": "E hoje? Avisos amarelos de tempestade e baixa umidade. Amanhã, deve chover mais nas capitais do Sul."
+  },
+  {
+    "id": "f8",
+    "fala": "Nos próximos sete dias, sábado deve liderar a chuva nas capitais. O Norte tem a maior soma prevista. Cuiabá pode passar dos quarenta graus.",
+    "legenda": "Nos próximos 7 dias, sábado deve liderar a chuva nas capitais. O Norte tem a maior soma prevista. Cuiabá pode passar dos 40 graus."
+  },
+  {
+    "id": "f9",
+    "fala": "Volumes somados. Em vinte e quatro horas, os pluviômetros somaram mais de seis mil milímetros-estação. Nas capitais, são previstos quinhentos e treze vírgula quatro milímetros em sete dias.",
+    "legenda": "Volumes somados. Em 24 horas, os pluviômetros somaram mais de 6 mil milímetros-estação. Nas capitais, são previstos 513,4 milímetros em 7 dias."
+  },
+  {
+    "id": "f10",
+    "fala": "Como está o clima na sua cidade? Comenta aqui.",
+    "legenda": "Como está o clima na sua cidade? Comenta aqui."
+  },
+  {
+    "id": "f11",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]
