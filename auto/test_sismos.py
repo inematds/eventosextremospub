@@ -1,15 +1,36 @@
 import argparse
 from datetime import datetime
+import io
 import json
 from pathlib import Path
 import tempfile
 import unittest
 from unittest.mock import patch
+from urllib.error import URLError
 import sismos
 
 
 def evento(eid='usnovo', mag=7, idade=60, **kw):
     return {'id': eid, 'properties': dict(time=(10000-idade)*1000, mag=mag, **kw)}
+
+
+class Rede(unittest.TestCase):
+    """Uma queda de rede não derruba a rodada (22/12/2026)."""
+    def obter(self, *respostas):
+        self.esperas = []
+        with patch('sismos.urlopen', side_effect=respostas), patch('sismos.time.sleep', self.esperas.append):
+            return sismos.obter('all_day')
+
+    def test_tenta_de_novo(self):
+        bom = io.BytesIO(b'{"features": []}')
+        self.assertEqual(self.obter(URLError('sem rede'), io.BytesIO(b'{"features": '), bom), {'features': []})
+        self.assertEqual(self.esperas, [5, 20])
+
+    def test_tres_falhas_sobem(self):
+        with self.assertRaises(URLError):
+            self.obter(*[URLError('sem rede')] * 3)
+        with self.assertRaises(ValueError):
+            self.obter(*[io.BytesIO(b'{"outra": 1}') for _ in range(3)])
 
 
 class SismosTest(unittest.TestCase):

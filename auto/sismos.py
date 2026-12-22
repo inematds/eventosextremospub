@@ -3,6 +3,7 @@
 import argparse
 from datetime import datetime, timedelta
 import fcntl
+from http.client import HTTPException
 import json
 import os
 from pathlib import Path
@@ -49,13 +50,21 @@ def candidatos(dados, vistos, agora):
     return sorted(saida, key=lambda e: (nivel(e), e['properties']['time']), reverse=True)
 
 
-def obter(nome):
+def obter(nome, esperas=(5, 20)):
+    """Lista do USGS. Queda de rede ou resposta cortada tenta mais 2 vezes (22/12/2026); a última falha sobe."""
     req = Request(FEED + nome + '.geojson', headers={'User-Agent': 'INEMA-eventosextremospub/1.0'})
-    with urlopen(req, timeout=40) as r:
-        dados = json.load(r)
-    if not isinstance(dados.get('features'), list):
-        raise ValueError('USGS sem lista de eventos válida')
-    return dados
+    for espera in (*esperas, None):
+        try:
+            with urlopen(req, timeout=40) as r:
+                dados = json.load(r)
+            if not isinstance(dados.get('features'), list):
+                raise ValueError('USGS sem lista de eventos válida')
+            return dados
+        except (OSError, ValueError, HTTPException) as e:
+            if espera is None:
+                raise
+            print(f'USGS falhou ({e}); tento de novo em {espera} s')
+            time.sleep(espera)
 
 
 def salvar(pasta, dados):
