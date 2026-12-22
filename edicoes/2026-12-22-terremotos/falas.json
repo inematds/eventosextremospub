@@ -1,0 +1,57 @@
+[
+  {
+    "id": "f1",
+    "fala": "Terremoto grande. Um abalo de magnitude cinco atingiu o norte da Argentina e foi sentido em três províncias.",
+    "legenda": "Terremoto grande. Um abalo de magnitude 5,0 atingiu o norte da Argentina e foi sentido em 3 províncias."
+  },
+  {
+    "id": "f2",
+    "fala": "Eram quatro e vinte e três da madrugada de vinte e um de dezembro, na Argentina e em Brasília. No mapa do Serviço Geológico americano, o epicentro fica perto de La Cocha, em Tucumán.",
+    "legenda": "Eram 04h23 de 21/12, na Argentina e em Brasília. No mapa do Serviço Geológico americano, o epicentro fica perto de La Cocha, em Tucumán."
+  },
+  {
+    "id": "f3",
+    "fala": "Veja no corte onde o abalo começou. O serviço americano calculou dez quilômetros de profundidade. A rede argentina calculou onze quilômetros e magnitude quatro vírgula nove.",
+    "legenda": "Veja no corte onde o abalo começou. O serviço americano calculou 10 km de profundidade. A rede argentina calculou 11 km e magnitude 4,9."
+  },
+  {
+    "id": "f4",
+    "fala": "A magnitude mede o tamanho do terremoto. A intensidade diz quanto o chão tremeu em cada lugar. A rede argentina registrou intensidade quatro a cinco em La Cocha e três na cidade de Santiago del Estero.",
+    "legenda": "A magnitude mede o tamanho do terremoto. A intensidade diz quanto o chão tremeu em cada lugar. A rede argentina registrou intensidade IV a V em La Cocha e III na cidade de Santiago del Estero."
+  },
+  {
+    "id": "f5",
+    "fala": "Até o fechamento, a busca do serviço americano não encontrou réplicas num raio de cem quilômetros. As fontes consultadas ainda não confirmavam danos ou vítimas.",
+    "legenda": "Até o fechamento, a busca do serviço americano não encontrou réplicas num raio de 100 km. As fontes consultadas ainda não confirmavam danos ou vítimas."
+  },
+  {
+    "id": "f6",
+    "fala": "O abalo foi em terra. Na mesma província, em mil novecentos e setenta e quatro, um terremoto de magnitude cinco vírgula oito foi registrado perto de Tafí del Valle.",
+    "legenda": "O abalo foi em terra. Na mesma província, em 1974, um terremoto de magnitude 5,8 foi registrado perto de Tafí del Valle."
+  },
+  {
+    "id": "f7",
+    "fala": "Das quatro da manhã de vinte e um de dezembro às quatro de vinte e dois, o catálogo americano somou duzentos e trinta abalos no mundo. No Alasca, perto de Atka, houve um de magnitude cinco vírgula cinco.",
+    "legenda": "Das 04h de 21/12 às 04h de 22/12, o catálogo americano somou 230 abalos no mundo. No Alasca, perto de Atka, houve um de magnitude 5,5."
+  },
+  {
+    "id": "f8",
+    "fala": "Às dezessete e cinquenta e dois de Brasília, o centro americano publicou um boletim informativo sobre o abalo do Alasca, indicando que não havia perigo de tsunami.",
+    "legenda": "Às 17h52 de Brasília, o centro americano publicou um boletim informativo sobre o abalo do Alasca, indicando que não havia perigo de tsunami."
+  },
+  {
+    "id": "f9",
+    "fala": "De quinze a vinte e dois de dezembro, foram cento e dois tremores de magnitude quatro vírgula cinco ou mais. O maior do período foi o de dezoito de dezembro, no norte do Japão.",
+    "legenda": "De 15 a 22/12, foram 102 tremores de magnitude 4,5 ou mais. O maior do período foi o de 18/12, no norte do Japão."
+  },
+  {
+    "id": "f10",
+    "fala": "Como está o clima na sua cidade?",
+    "legenda": "Como está o clima na sua cidade?"
+  },
+  {
+    "id": "f11",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]

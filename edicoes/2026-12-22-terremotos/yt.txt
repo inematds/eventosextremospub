@@ -1,0 +1,14 @@
+Terremoto grande: M5,0 no norte da Argentina | 22/12/2026
+
+Em 21/12/2026, às 04h23 no horário local e de Brasília, um terremoto foi sentido em localidades de Tucumán, Catamarca e Santiago del Estero. O USGS registrou magnitude 5,0 e 10 km de profundidade. O INPRES registrou magnitude 4,9, profundidade de 11 km e intensidade IV a V em La Cocha. Até o fechamento, as fontes consultadas não tinham confirmado danos ou vítimas.
+
+O USGS catalogou 230 tremores em 24 horas, de 21 a 22/12, e 102 de magnitude 4,5 ou mais na semana de 15 a 22/12. No Alasca, o USGS registrou magnitude 5,5 perto de Atka em 21/12. Às 17h52 de Brasília, o centro americano publicou um boletim informativo indicando que o evento não representava perigo de tsunami.
+
+USGS · https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7kb
+INPRES · https://www.inpres.gob.ar/epicentro3.php?s=20261221072316
+EMSC · https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=2107696
+USGS 24 h · https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson
+USGS 7 dias · https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_week.geojson
+NOAA/NTWC · https://www.tsunami.gov/events/PAAQ/2026/12/21/tqexqh/1/WEAK53/WEAK53.txt
+
+Aprenda de graça sobre inteligência artificial em https://inema.club.
