@@ -1,0 +1,52 @@
+[
+  {
+    "id": "f1",
+    "fala": "Atenção, oeste gaúcho. A chuva pode chegar a setenta e dois milímetros no sábado, segundo o Open Meteo. Se prepare. Alerta da semana, vinte e dois de dezembro.",
+    "legenda": "Atenção, oeste gaúcho. A chuva pode chegar a 72 milímetros no sábado, segundo o Open-Meteo. Se prepare. Alerta da semana, 22 de dezembro."
+  },
+  {
+    "id": "f2",
+    "fala": "O Inmet emitiu aviso laranja de tempestade para amanhã, quarta, em áreas do Rio Grande do Sul, Santa Catarina e Paraná. Há risco de granizo.",
+    "legenda": "O INMET emitiu aviso laranja de tempestade para amanhã, quarta, em áreas do Rio Grande do Sul, Santa Catarina e Paraná. Há risco de granizo."
+  },
+  {
+    "id": "f3",
+    "fala": "No mesmo ponto do oeste gaúcho, o Open Meteo prevê cento e doze milímetros somados de quarta até terça que vem.",
+    "legenda": "No mesmo ponto do oeste gaúcho, o Open-Meteo prevê 112 milímetros somados de quarta até terça que vem."
+  },
+  {
+    "id": "f4",
+    "fala": "No Acre, a chuva pode apertar no domingo. Em Rio Branco, o modelo prevê trinta e três vírgula cinco milímetros.",
+    "legenda": "No Acre, a chuva pode apertar no domingo. Em Rio Branco, o modelo prevê 33,5 milímetros."
+  },
+  {
+    "id": "f5",
+    "fala": "No Centro-Oeste, Cuiabá pode chegar a quarenta e um vírgula dois graus no sábado. Beba água e procure sombra.",
+    "legenda": "No Centro-Oeste, Cuiabá pode chegar a 41,2 graus no sábado. Beba água e procure sombra."
+  },
+  {
+    "id": "f6",
+    "fala": "No leste de Mato Grosso, o modelo prevê rajadas de setenta e dois quilômetros por hora em um ponto no domingo.",
+    "legenda": "No leste de Mato Grosso, o modelo prevê rajadas de 72 quilômetros por hora em um ponto no domingo."
+  },
+  {
+    "id": "f7",
+    "fala": "Já em Curitiba, a mínima prevista na segunda é de dezessete vírgula cinco graus.",
+    "legenda": "Já em Curitiba, a mínima prevista na segunda é de 17,5 graus."
+  },
+  {
+    "id": "f8",
+    "fala": "Vai viajar no feriado? Confira os avisos antes de sair e nunca atravesse uma via alagada.",
+    "legenda": "Vai viajar no feriado? Confira os avisos antes de sair e nunca atravesse uma via alagada."
+  },
+  {
+    "id": "f9",
+    "fala": "Como está o clima na sua cidade? Comenta aqui.",
+    "legenda": "Como está o clima na sua cidade? Comenta aqui."
+  },
+  {
+    "id": "f10",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]
