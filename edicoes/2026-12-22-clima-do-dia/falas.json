@@ -1,0 +1,62 @@
+[
+  {
+    "id": "f1",
+    "fala": "Terça-feira, vinte e dois de dezembro de dois mil e vinte e seis. Pontos do norte de Minas podem ter até doze dias com pouca ou nenhuma chuva.",
+    "legenda": "Terça-feira, 22 de dezembro de 2026. Pontos do norte de Minas podem ter até 12 dias com pouca ou nenhuma chuva."
+  },
+  {
+    "id": "f2",
+    "fala": "O El Niño deixa a chuva irregular. No Pacífico equatorial, a água está até três graus acima do normal na região central.",
+    "legenda": "O El Niño deixa a chuva irregular. No Pacífico equatorial, a água está até 3 graus acima do normal na região central."
+  },
+  {
+    "id": "f3",
+    "fala": "Na Campanha Gaúcha, a chuva forte volta hoje. O centro-sul do Rio Grande do Sul exige atenção pelo excesso de chuva.",
+    "legenda": "Na Campanha Gaúcha, a chuva forte volta hoje. O centro-sul do Rio Grande do Sul exige atenção pelo excesso de chuva."
+  },
+  {
+    "id": "f4",
+    "fala": "No Centro-Oeste e no Sudeste, começa o veranico. A chuva dá uma pausa no verão, com calor.",
+    "legenda": "No Centro-Oeste e no Sudeste, começa o veranico. A chuva dá uma pausa no verão, com calor."
+  },
+  {
+    "id": "f5",
+    "fala": "Cuiabá pode chegar a trinta e oito vírgula cinco graus, a maior máxima prevista hoje entre as capitais.",
+    "legenda": "Cuiabá pode chegar a 38,5 graus, a maior máxima prevista hoje entre as capitais."
+  },
+  {
+    "id": "f6",
+    "fala": "Na Bahia, deve chover pouco até o fim de dezembro. No Norte, a chuva vem de forma irregular.",
+    "legenda": "Na Bahia, deve chover pouco até o fim de dezembro. No Norte, a chuva vem de forma irregular."
+  },
+  {
+    "id": "f7",
+    "fala": "Até o fim do mês, a chuva deve persistir no centro-sul gaúcho e em Santa Catarina, com volumes menores no Paraná.",
+    "legenda": "Até o fim do mês, a chuva deve persistir no centro-sul gaúcho e em Santa Catarina, com volumes menores no Paraná."
+  },
+  {
+    "id": "f8",
+    "fala": "O Sul deve refrescar na próxima semana. No centro do país, o calor deve avançar pelo início de janeiro.",
+    "legenda": "O Sul deve refrescar na próxima semana. No centro do país, o calor deve avançar pelo início de janeiro."
+  },
+  {
+    "id": "f9",
+    "fala": "No fim da primeira semana de janeiro, a chuva deve voltar com mais força ao Centro-Oeste e ao Sudeste.",
+    "legenda": "No fim da primeira semana de janeiro, a chuva deve voltar com mais força ao Centro-Oeste e ao Sudeste."
+  },
+  {
+    "id": "f10",
+    "fala": "Em Irecê, na Bahia, a previsão indica retorno da chuva por volta de quatro de janeiro.",
+    "legenda": "Em Irecê, na Bahia, a previsão indica retorno da chuva por volta de 4 de janeiro."
+  },
+  {
+    "id": "f11",
+    "fala": "Como está o clima na sua cidade? Comenta aqui.",
+    "legenda": "Como está o clima na sua cidade? Comenta aqui."
+  },
+  {
+    "id": "f12",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]
