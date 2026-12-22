@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """audio_final.py <video.mp4> [--so-medir] — acerta e confere o áudio do arquivo que vai ao ar (22/12/2026).
 
-Mede o arquivo INTEIRO já montado; se o volume ou o pico estiverem fora, corrige só o áudio (o vídeo é copiado) e mede
+Confere imagem e som do arquivo INTEIRO já montado; se o volume ou o pico estiverem fora, corrige só o áudio (o vídeo é copiado) e mede
 o resultado de novo. Só troca o arquivo quando a medição do novo passa. Alvo: -14 LUFS (aceita de -15 a -13) e pico
 verdadeiro até -1 dBTP.
-Sai 0 = dentro do padrão · 3 = reprovado (fora do padrão, sem som ou arquivo com erro): quem chama NÃO publica.
+Sai 0 = dentro do padrão · 3 = reprovado (fora do padrão, sem som, sem imagem ou arquivo com erro): quem chama NÃO publica.
 
 Por que existe: a mixagem fora do volume ou com pico estourado foi anotada em todos os 21 primeiros dias de dezembro, e
 cada edição era corrigida à mão. Rodar depois da ÚLTIMA recodificação: medir antes não vale para o arquivo publicado.
@@ -59,6 +59,22 @@ def medir(arq):
     return m
 
 
+def conferir_video(arq):
+    """Decodifica a imagem inteira: quadro corrompido ou arquivo sem vídeo reprova (o áudio pode estar perfeito).
+    O ffmpeg disfarça o defeito e sai 0, então valem também o que ele escreve e a conta de quadros."""
+    r = rodar(['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=nb_frames', '-of', 'json', str(arq)], 60)
+    s = json.loads(r.stdout or '{}').get('streams')
+    if not s:
+        raise Reprovado('o arquivo não tem imagem')
+    r = rodar(['ffmpeg', '-v', 'error', '-nostats', '-progress', 'pipe:1', '-xerror', '-err_detect', 'explode', '-i', str(arq),
+               '-map', '0:v:0', '-fps_mode', 'passthrough', '-f', 'null', '-'])
+    if re.search(r'error while decoding|corrupt|conceal|invalid data|missing reference|decode_slice|no frame|non-existing|left block', r.stderr, re.I):
+        raise Reprovado(f'imagem com defeito: {r.stderr.strip().splitlines()[0][:160]}')
+    lidos, total = max([int(x) for x in re.findall(r'^frame=\s*(\d+)', r.stdout, re.M)] or [0]), int(s[0].get('nb_frames') or 0)
+    if lidos < total - 2:
+        raise Reprovado(f'só {lidos} de {total} quadros da imagem foram lidos')
+
+
 def dentro(m):
     return MINIMO <= float(m['input_i']) <= MAXIMO and float(m['input_tp']) <= PICO_MAX
 
@@ -78,6 +94,7 @@ def corrigir(arq, m, pico, saida):
 def main(argv):
     arq = Path(argv[0])
     so_medir = '--so-medir' in argv
+    conferir_video(arq)
     antes = medir(arq)
     if dentro(antes):
         print(f'áudio ok: {texto(antes)}')

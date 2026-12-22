@@ -47,6 +47,7 @@ trap 'rm -rf "$TMP"' EXIT
 "$HOME/projetos/wifi/scripts/fila-vaga" render clima-social -- ffmpeg -v error -y -i "$V" \
   -vf "scale='min(720,iw)':-2" -c:v libx264 -preset veryfast -crf 26 -maxrate 1200k -bufsize 2400k \
   -pix_fmt yuv420p -c:a copy -movflags +faststart "$TMP/$NOME" || exit 1
+python3 "$(dirname "$0")/../motor/audio_final.py" "$TMP/$NOME" --so-medir || { echo "a cópia para as redes saiu com defeito: não subo"; exit 1; }   # 22/12/2026
 gh release upload social "$TMP/$NOME" -R inematds/eventosextremospub --clobber || { echo "Falhou: upload na release"; rm -rf "$TMP"; exit 1; }
 rm -rf "$TMP"
 MEDIA=$(python3 "$RAIZ/auto/resolver_midia.py" "https://github.com/inematds/eventosextremospub/releases/download/social/$NOME") || exit 1

@@ -97,10 +97,21 @@ class Audio(unittest.TestCase):
         b[i:i + len(b) // 3] = b'\xff' * (len(b) // 3)
         ruim = self.t / 'ruim.mp4'
         ruim.write_bytes(b)
+        # só a imagem estragada: o som passa na medição, o arquivo não pode passar
+        so_som, imagem = self.t / 'so-som.mp4', self.t / 'imagem-ruim.mp4'
+        ff('-i', ok, '-vn', '-c', 'copy', so_som)
+        q = bytearray(ok.read_bytes())
+        pos = [int(l.split(',')[0]) for l in subprocess.run(
+            ['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-show_entries', 'packet=pos', '-of', 'csv=p=0', str(ok)],
+            capture_output=True, text=True).stdout.splitlines() if l.strip(',').isdigit()]
+        for i in pos[len(pos) // 3:len(pos) // 3 + 6]:           # estraga por dentro 6 quadros, sem tocar no som
+            q[i + 12:i + 60] = b'\xa5' * 48
+        imagem.write_bytes(q)
+        self.assertGreater(float(af.medir(imagem)['input_i']), -60)
         mudo, sem = self.t / 'mudo.mp4', self.t / 'sem.mp4'
         video(mudo, 'anullsrc=r=48000:cl=stereo')
         ff('-i', ok, '-an', '-c', 'copy', sem)
-        for arq in (ruim, mudo, sem):
+        for arq in (ruim, mudo, sem, so_som, imagem):
             with self.subTest(arq.name):
                 r = portao(arq)
                 self.assertEqual(r.returncode, 3, r.stdout)
