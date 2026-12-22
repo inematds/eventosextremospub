@@ -105,6 +105,7 @@ def main(argv):
     try:
         for pico in (PICO, PICO - 1.0):  # o AAC pode passar um pouco do pico pedido: a segunda vez pede mais folga
             corrigir(arq, antes, pico, novo)
+            conferir_video(novo)
             depois = medir(novo)
             if dentro(depois):
                 os.replace(novo, arq)
