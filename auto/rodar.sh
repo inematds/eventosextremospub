@@ -280,11 +280,10 @@ Em anexo a versão só com mapa. Para publicar assim ou refazer com o avatar, me
     fim falhou --motivo "sem avatar, não publicado: $(printf %s "${MOTIVO:-não registrado}" | cut -c1-180)"
     echo "=== fim sem avatar $(date '+%F %T')"; exit 5
   fi
-  # o montar.sh deixa a versão mapa em ~-17 LUFS: sobe para -14 (padrão do YouTube) antes de publicar
-  I0=$(ffmpeg -nostats -i "$ED/video.mp4" -af ebur128 -f null - 2>&1 | grep -A1 Integrated | grep -o -- '-[0-9.]*' | tail -1)
-  [ -n "$I0" ] && ffmpeg -v error -y -i "$ED/video.mp4" -c:v copy -af "volume=$(python3 -c "print(round(-14-($I0),2))")dB,alimiter=limit=0.89" \
-      -c:a aac -b:a 192k "$ED/video-14.mp4" && V="$ED/video-14.mp4"
 fi
+# portão de áudio (22/12/2026): mede o arquivo que VAI AO AR, depois de toda recodificação; corrige o que dá e para se não ficar no padrão
+AUD=$(python3 "$RAIZ/motor/audio_final.py" "$V" 2>&1) || avisar "áudio reprovado no arquivo final, não publicado: $(printf %s "$AUD" | tail -1 | cut -c1-300)"
+echo "$AUD"
 LUFS=$(ffmpeg -nostats -i "$V" -af ebur128 -f null - 2>&1 | grep -A1 "Integrated" | grep -o -- '-\?[0-9.]* LUFS' | tail -1)
 DUR=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$V" | cut -d. -f1)
 echo "vídeo: $V · ${DUR}s · $LUFS"

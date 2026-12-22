@@ -46,7 +46,7 @@ trap 'rm -rf "$TMP"' EXIT
 # Preservar o master; cópia leve para a ingestão do Metricool.
 "$HOME/projetos/wifi/scripts/fila-vaga" render clima-social -- ffmpeg -v error -y -i "$V" \
   -vf "scale='min(720,iw)':-2" -c:v libx264 -preset veryfast -crf 26 -maxrate 1200k -bufsize 2400k \
-  -pix_fmt yuv420p -c:a aac -b:a 96k -movflags +faststart "$TMP/$NOME" || exit 1
+  -pix_fmt yuv420p -c:a copy -movflags +faststart "$TMP/$NOME" || exit 1
 gh release upload social "$TMP/$NOME" -R inematds/eventosextremospub --clobber || { echo "Falhou: upload na release"; rm -rf "$TMP"; exit 1; }
 rm -rf "$TMP"
 MEDIA=$(python3 "$RAIZ/auto/resolver_midia.py" "https://github.com/inematds/eventosextremospub/releases/download/social/$NOME") || exit 1
