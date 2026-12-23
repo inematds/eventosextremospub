@@ -1,0 +1,52 @@
+[
+  {
+    "id": "f1",
+    "fala": "Atenção, oeste gaúcho: até cento e noventa e três vírgula seis milímetros de chuva até quarta que vem. É o alerta da semana, vinte e três de dezembro.",
+    "legenda": "Atenção, oeste gaúcho: até 193,6 milímetros de chuva até quarta que vem. É o alerta da semana, 23 de dezembro."
+  },
+  {
+    "id": "f2",
+    "fala": "O Open Meteo soma a chuva de amanhã até quarta nesse ponto. O INMET emitiu aviso laranja de tempestade amanhã e de chuva acumulada no Natal, em áreas gaúchas.",
+    "legenda": "O Open-Meteo soma a chuva de amanhã até quarta nesse ponto. O INMET emitiu aviso laranja de tempestade amanhã e de chuva acumulada no Natal, em áreas gaúchas."
+  },
+  {
+    "id": "f3",
+    "fala": "O INMET também mantém aviso vermelho de onda de calor até segunda em partes do país. Em Cuiabá, o Open Meteo prevê quarenta vírgula um graus no Natal.",
+    "legenda": "O INMET também mantém aviso vermelho de onda de calor até segunda em partes do país. Em Cuiabá, o Open-Meteo prevê 40,1 graus no Natal."
+  },
+  {
+    "id": "f4",
+    "fala": "Em Florianópolis, o modelo prevê até quarenta e um vírgula oito graus no sábado. Se você sair, leve água e procure sombra.",
+    "legenda": "Em Florianópolis, o modelo prevê até 41,8 graus no sábado. Se você sair, leve água e procure sombra."
+  },
+  {
+    "id": "f5",
+    "fala": "No Norte, Manaus pode ter vinte e três vírgula cinco milímetros de chuva no sábado, segundo o modelo.",
+    "legenda": "No Norte, Manaus pode ter 23,5 milímetros de chuva no sábado, segundo o modelo."
+  },
+  {
+    "id": "f6",
+    "fala": "No interior fluminense, o modelo prevê rajadas de sessenta e nove vírgula oito quilômetros por hora em um ponto na quarta.",
+    "legenda": "No interior fluminense, o modelo prevê rajadas de 69,8 quilômetros por hora em um ponto na quarta."
+  },
+  {
+    "id": "f7",
+    "fala": "No sul gaúcho, a mínima prevista para quarta chega a treze vírgula seis graus em um ponto.",
+    "legenda": "No sul gaúcho, a mínima prevista para quarta chega a 13,6 graus em um ponto."
+  },
+  {
+    "id": "f8",
+    "fala": "Vai pegar estrada? Confira os avisos antes de sair. Nunca atravesse uma via alagada.",
+    "legenda": "Vai pegar estrada? Confira os avisos antes de sair. Nunca atravesse uma via alagada."
+  },
+  {
+    "id": "f9",
+    "fala": "Como está o clima na sua cidade? Comenta aqui.",
+    "legenda": "Como está o clima na sua cidade? Comenta aqui."
+  },
+  {
+    "id": "f10",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]
