@@ -1,0 +1,52 @@
+[
+  {
+    "id": "f1",
+    "fala": "O Sul pode beirar quarenta graus até sábado. É a previsão desta quarta, vinte e três de dezembro.",
+    "legenda": "O Sul pode beirar 40 °C até sábado. É a previsão desta quarta, 23 de dezembro."
+  },
+  {
+    "id": "f2",
+    "fala": "Uma massa de ar quente deve sustentar o calor. Umidade da Amazônia pode alimentar nuvens carregadas no extremo sul gaúcho.",
+    "legenda": "Uma massa de ar quente deve sustentar o calor. Umidade da Amazônia pode alimentar nuvens carregadas no extremo sul gaúcho."
+  },
+  {
+    "id": "f3",
+    "fala": "Hoje, o oeste gaúcho e pontos do leste do Sul podem beirar quarenta graus.",
+    "legenda": "Hoje, o oeste gaúcho e pontos do leste do Sul podem beirar 40 °C."
+  },
+  {
+    "id": "f4",
+    "fala": "Do centro ao extremo sul gaúcho, há risco de granizo e ventania. Temporais também podem atingir a Grande Porto Alegre.",
+    "legenda": "Do centro ao extremo sul gaúcho, há risco de granizo e ventania. Temporais também podem atingir a Grande Porto Alegre."
+  },
+  {
+    "id": "f5",
+    "fala": "O INMET tem aviso laranja de tempestade hoje para quatrocentos e cinco municípios no Rio Grande do Sul, em Santa Catarina e no Paraná.",
+    "legenda": "O INMET tem aviso laranja de tempestade hoje para 405 municípios no Rio Grande do Sul, em Santa Catarina e no Paraná."
+  },
+  {
+    "id": "f6",
+    "fala": "Na véspera de Natal, o calor deve continuar. Pancadas isoladas podem atingir o centro e o oeste catarinense na madrugada.",
+    "legenda": "Na véspera de Natal, o calor deve continuar. Pancadas isoladas podem atingir o centro e o oeste catarinense na madrugada."
+  },
+  {
+    "id": "f7",
+    "fala": "No Natal, a Campanha Gaúcha ainda pode ter temporais. Até sábado, a maioria das cidades do Sul deve registrar de trinta e cinco a trinta e oito graus.",
+    "legenda": "No Natal, a Campanha Gaúcha ainda pode ter temporais. Até sábado, a maioria das cidades do Sul deve registrar de 35 a 38 °C."
+  },
+  {
+    "id": "f8",
+    "fala": "No fim de semana, uma frente fria deve levar o risco de temporais ao norte gaúcho, a Santa Catarina e ao Paraná.",
+    "legenda": "No fim de semana, uma frente fria deve levar o risco de temporais ao norte gaúcho, a Santa Catarina e ao Paraná."
+  },
+  {
+    "id": "f9",
+    "fala": "Como está o clima na sua cidade? Comenta aqui.",
+    "legenda": "Como está o clima na sua cidade? Comenta aqui."
+  },
+  {
+    "id": "f10",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]
