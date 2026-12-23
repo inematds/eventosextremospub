@@ -1,0 +1,57 @@
+[
+  {
+    "id": "f1",
+    "fala": "Quarta-feira, vinte e três de dezembro de dois mil e vinte e seis. O Triângulo Mineiro pode chegar a quarenta graus hoje.",
+    "legenda": "Quarta-feira, 23 de dezembro de 2026. O Triângulo Mineiro pode chegar a 40 graus hoje."
+  },
+  {
+    "id": "f2",
+    "fala": "Grande parte do Brasil passa pelo veranico, uma pausa nas chuvas de verão. O calor se espalha e as pancadas ficam localizadas.",
+    "legenda": "Grande parte do Brasil passa pelo veranico, uma pausa nas chuvas de verão. O calor se espalha e as pancadas ficam localizadas."
+  },
+  {
+    "id": "f3",
+    "fala": "Na Campanha Gaúcha, a chuva com trovoadas avançou desde a madrugada. Quaraí já registrou vinte milímetros.",
+    "legenda": "Na Campanha Gaúcha, a chuva com trovoadas avançou desde a madrugada. Quaraí já registrou 20 milímetros."
+  },
+  {
+    "id": "f4",
+    "fala": "Entre Mato Grosso e Mato Grosso do Sul, também pode fazer quarenta graus. Em São Paulo, há chance de pancada forte localizada.",
+    "legenda": "Entre Mato Grosso e Mato Grosso do Sul, também pode fazer 40 graus. Em São Paulo, há chance de pancada forte localizada."
+  },
+  {
+    "id": "f5",
+    "fala": "Pontos do Piauí podem chegar a quarenta graus. Houve trovoadas na divisa com Bahia e Tocantins no começo do dia.",
+    "legenda": "Pontos do Piauí podem chegar a 40 graus. Houve trovoadas na divisa com Bahia e Tocantins no começo do dia."
+  },
+  {
+    "id": "f6",
+    "fala": "No Norte, pancadas entre Amazonas e Acre. No Pará, a chuva fica irregular.",
+    "legenda": "No Norte, pancadas entre Amazonas e Acre. No Pará, a chuva fica irregular."
+  },
+  {
+    "id": "f7",
+    "fala": "Na quinta e no Natal, pode chover forte na Campanha Gaúcha. O vento pode ganhar força durante as trovoadas.",
+    "legenda": "Na quinta e no Natal, pode chover forte na Campanha Gaúcha. O vento pode ganhar força durante as trovoadas."
+  },
+  {
+    "id": "f8",
+    "fala": "No Natal, Cuiabá pode chegar a quarenta e um graus. No sábado, a região de Joinville pode atingir quarenta e dois graus.",
+    "legenda": "No Natal, Cuiabá pode chegar a 41 graus. No sábado, a região de Joinville pode atingir 42 graus."
+  },
+  {
+    "id": "f9",
+    "fala": "O Sul deve refrescar a partir de domingo. Na segunda, a Serra Catarinense pode amanhecer abaixo de dez graus.",
+    "legenda": "O Sul deve refrescar a partir de domingo. Na segunda, a Serra Catarinense pode amanhecer abaixo de 10 graus."
+  },
+  {
+    "id": "f10",
+    "fala": "Como está o clima na sua cidade? Comenta aqui.",
+    "legenda": "Como está o clima na sua cidade? Comenta aqui."
+  },
+  {
+    "id": "f11",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]
