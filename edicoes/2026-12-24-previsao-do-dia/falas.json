@@ -1,0 +1,62 @@
+[
+  {
+    "id": "f1",
+    "fala": "Duas mil duzentas e cinquenta e sete cidades estão em aviso vermelho de onda de calor até segunda. É a previsão desta quinta, vinte e quatro de dezembro.",
+    "legenda": "2.257 cidades estão em aviso vermelho de onda de calor até segunda. É a previsão desta quinta, 24 de dezembro."
+  },
+  {
+    "id": "f2",
+    "fala": "Uma massa de ar quente cobre quase todo o Brasil. O aviso do INMET vale para dezesseis estados e o Distrito Federal.",
+    "legenda": "Uma massa de ar quente cobre quase todo o Brasil. O aviso do INMET vale para 16 estados e o Distrito Federal."
+  },
+  {
+    "id": "f3",
+    "fala": "Hoje, a previsão é de trinta e oito a quarenta graus em Mato Grosso, Mato Grosso do Sul, Goiás, São Paulo e Minas.",
+    "legenda": "Hoje, a previsão é de 38 a 40 °C em Mato Grosso, Mato Grosso do Sul, Goiás, São Paulo e Minas."
+  },
+  {
+    "id": "f4",
+    "fala": "No Sul, o litoral e o extremo oeste de Santa Catarina podem bater quarenta graus.",
+    "legenda": "No Sul, o litoral e o extremo oeste de Santa Catarina podem bater 40 °C."
+  },
+  {
+    "id": "f5",
+    "fala": "Atenção: do centro ao extremo sul gaúcho, o risco hoje é de temporais.",
+    "legenda": "Atenção: do centro ao extremo sul gaúcho, o risco hoje é de temporais."
+  },
+  {
+    "id": "f6",
+    "fala": "No Natal e no sábado, o calor deve ficar ainda mais forte.",
+    "legenda": "No Natal e no sábado, o calor deve ficar ainda mais forte."
+  },
+  {
+    "id": "f7",
+    "fala": "No sábado, a maioria das cidades do Sul pode ter de quarenta a quarenta e dois graus. Em áreas do Sudeste e do Centro-Oeste, a previsão chega a quarenta e cinco graus.",
+    "legenda": "No sábado, a maioria das cidades do Sul pode ter de 40 a 42 °C. Em áreas do Sudeste e do Centro-Oeste, a previsão chega a 45 °C."
+  },
+  {
+    "id": "f8",
+    "fala": "A sensação térmica pode passar de sessenta graus. Beba bastante água e evite o sol forte.",
+    "legenda": "A sensação térmica pode passar de 60 °C. Beba bastante água e evite o sol forte."
+  },
+  {
+    "id": "f9",
+    "fala": "Também no sábado, uma frente fria deve trazer temporais com ventania ao centro e ao extremo sul gaúcho.",
+    "legenda": "Também no sábado, uma frente fria deve trazer temporais com ventania ao centro e ao extremo sul gaúcho."
+  },
+  {
+    "id": "f10",
+    "fala": "No domingo, o calor continua. Na próxima semana, as pancadas de chuva com trovoadas devem ficar mais frequentes.",
+    "legenda": "No domingo, o calor continua. Na próxima semana, as pancadas de chuva com trovoadas devem ficar mais frequentes."
+  },
+  {
+    "id": "f11",
+    "fala": "Como está o clima na sua cidade? Comenta aqui.",
+    "legenda": "Como está o clima na sua cidade? Comenta aqui."
+  },
+  {
+    "id": "f12",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]
