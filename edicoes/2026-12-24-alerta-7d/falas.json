@@ -1,0 +1,52 @@
+[
+  {
+    "id": "f1",
+    "fala": "Atenção: duas mil duzentas e sessenta e seis cidades em alerta de tempestade no domingo, do Rio Grande do Sul a Minas Gerais. É o alerta da semana, vinte e quatro de dezembro.",
+    "legenda": "Atenção: 2.266 cidades em alerta de tempestade no domingo, do Rio Grande do Sul a Minas Gerais. É o alerta da semana, 24 de dezembro."
+  },
+  {
+    "id": "f2",
+    "fala": "O aviso do INMET cobre áreas de nove estados. Pode ter até cinquenta milímetros de chuva no dia, vento de até sessenta quilômetros por hora e granizo.",
+    "legenda": "O aviso do INMET cobre áreas de 9 estados. Pode ter até 50 milímetros de chuva no dia, vento de até 60 quilômetros por hora e granizo."
+  },
+  {
+    "id": "f3",
+    "fala": "Amanhã, no Natal, oitenta cidades gaúchas ficam em aviso laranja de tempestade, com vento de até cem quilômetros por hora.",
+    "legenda": "Amanhã, no Natal, 80 cidades gaúchas ficam em aviso laranja de tempestade, com vento de até 100 quilômetros por hora."
+  },
+  {
+    "id": "f4",
+    "fala": "No oeste gaúcho, o Open Meteo soma até cento e noventa e quatro vírgula sete milímetros de chuva até quinta, dia trinta e um de dezembro.",
+    "legenda": "No oeste gaúcho, o Open-Meteo soma até 194,7 milímetros de chuva até quinta, dia 31 de dezembro."
+  },
+  {
+    "id": "f5",
+    "fala": "E o calor continua: aviso vermelho do INMET de onda de calor até segunda, em duas mil duzentas e cinquenta e sete cidades.",
+    "legenda": "E o calor continua: aviso vermelho do INMET de onda de calor até segunda, em 2.257 cidades."
+  },
+  {
+    "id": "f6",
+    "fala": "Em Cuiabá, o modelo prevê quarenta vírgula sete graus no sábado. No interior paulista, a máxima prevista dispara para quarenta e um vírgula quatro graus na quinta.",
+    "legenda": "Em Cuiabá, o modelo prevê 40,7 graus no sábado. No interior paulista, a máxima prevista dispara para 41,4 graus na quinta."
+  },
+  {
+    "id": "f7",
+    "fala": "No estado do Rio, rajadas de setenta e três vírgula oito quilômetros por hora previstas em um ponto, na quinta.",
+    "legenda": "No estado do Rio, rajadas de 73,8 quilômetros por hora previstas em um ponto, na quinta."
+  },
+  {
+    "id": "f8",
+    "fala": "Se prepare: guarde o que o vento pode levar e nunca atravesse uma via alagada. No calor, beba água.",
+    "legenda": "Se prepare: guarde o que o vento pode levar e nunca atravesse uma via alagada. No calor, beba água."
+  },
+  {
+    "id": "f9",
+    "fala": "Como está o clima na sua cidade? Comenta aqui.",
+    "legenda": "Como está o clima na sua cidade? Comenta aqui."
+  },
+  {
+    "id": "f10",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]
