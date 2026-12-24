@@ -1,0 +1,8 @@
+Clima 24 h | Onda de calor em alerta vermelho e enchentes em MS (24/12)
+INMET: alerta vermelho de onda de calor em 2.257 municípios de 17 UFs, válido até segunda, 28/12, às 18h (aviso 56826).
+Oeiras (PI) teve a maior temperatura do país na quarta, 23/12: 42,9 °C (INMET, levantamento da Climatempo). O Rio entrou pela primeira vez no nível 5 de calor (g1); o aeroporto de Jacarepaguá marcou 41 °C às 12h (METAR).
+Mato Grosso do Sul: enchentes em 65 cidades, quase mil pessoas fora de casa e duas vítimas no balanço até quarta (g1 MS).
+CEMADEN em 24 horas: 88 mm em Atalaia do Norte (AM) e 75,8 mm em Sant'Ana do Livramento (RS).
+INMET hoje: alerta laranja de tempestade em 70 municípios do RS até o meio-dia, com risco de granizo. No Natal, alerta laranja de acumulado de chuva em 200 municípios gaúchos.
+Open-Meteo: domingo, 27/12, tem o maior volume diário somado previsto nas capitais; Cuiabá pode chegar a 41,3 °C na sexta.
+Soma dos pluviômetros do CEMADEN: 4.361,87 mm·estação em 24 h. Nas 27 capitais, previsão de 541 mm somados em 7 dias (Open-Meteo).
