@@ -1,0 +1,62 @@
+[
+  {
+    "id": "f1",
+    "fala": "Aviso vermelho: o sul do Rio Grande do Sul pode ter mais de cem milímetros de chuva hoje. É a previsão desta sexta, vinte e cinco de dezembro.",
+    "legenda": "Aviso vermelho: o sul do Rio Grande do Sul pode ter mais de 100 mm de chuva hoje. É a previsão desta sexta, 25 de dezembro."
+  },
+  {
+    "id": "f2",
+    "fala": "O aviso do INMET vale para vinte cidades, como Bagé, Santana do Livramento e Canguçu, até o fim da noite.",
+    "legenda": "O aviso do INMET vale para 20 cidades, como Bagé, Santana do Livramento e Canguçu, até o fim da noite."
+  },
+  {
+    "id": "f3",
+    "fala": "Atenção: o risco é de grandes alagamentos e de rios transbordando.",
+    "legenda": "Atenção: o risco é de grandes alagamentos e de rios transbordando."
+  },
+  {
+    "id": "f4",
+    "fala": "Uma área de baixa pressão mantém as pancadas com trovoadas do centro ao extremo sul gaúcho.",
+    "legenda": "Uma área de baixa pressão mantém as pancadas com trovoadas do centro ao extremo sul gaúcho."
+  },
+  {
+    "id": "f5",
+    "fala": "No resto do país, a onda de calor continua. Hoje, o litoral de Santa Catarina, do Paraná e de São Paulo pode ter de trinta e oito a quarenta graus.",
+    "legenda": "No resto do país, a onda de calor continua. Hoje, o litoral de Santa Catarina, do Paraná e de São Paulo pode ter de 38 a 40 °C."
+  },
+  {
+    "id": "f6",
+    "fala": "O oeste da região Sul também pode passar de quarenta graus. De Mato Grosso à Bahia, a previsão chega a quarenta e cinco graus.",
+    "legenda": "O oeste da região Sul também pode passar de 40 °C. De Mato Grosso à Bahia, a previsão chega a 45 °C."
+  },
+  {
+    "id": "f7",
+    "fala": "Amanhã, sábado, o calor dispara: a faixa litorânea do Sul pode passar de quarenta e três graus.",
+    "legenda": "Amanhã, sábado, o calor dispara: a faixa litorânea do Sul pode passar de 43 °C."
+  },
+  {
+    "id": "f8",
+    "fala": "Também amanhã, uma frente fria se forma e o risco de tempestades aumenta em toda a região Sul.",
+    "legenda": "Também amanhã, uma frente fria se forma e o risco de tempestades aumenta em toda a região Sul."
+  },
+  {
+    "id": "f9",
+    "fala": "No domingo, o calor diminui um pouco e há previsão de chuva.",
+    "legenda": "No domingo, o calor diminui um pouco e há previsão de chuva."
+  },
+  {
+    "id": "f10",
+    "fala": "Na próxima semana, voltam as pancadas de verão, e uma nova frente fria deve chegar perto do dia trinta e um de dezembro.",
+    "legenda": "Na próxima semana, voltam as pancadas de verão, e uma nova frente fria deve chegar perto do dia 31 de dezembro."
+  },
+  {
+    "id": "f11",
+    "fala": "Como está o clima na sua cidade? Comenta aqui.",
+    "legenda": "Como está o clima na sua cidade? Comenta aqui."
+  },
+  {
+    "id": "f12",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]
