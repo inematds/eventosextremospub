@@ -1,0 +1,52 @@
+[
+  {
+    "id": "f1",
+    "fala": "Atenção, Rio Grande do Sul: mais de duzentos e setenta milímetros de chuva previstos até quinta em um ponto do oeste gaúcho. É o alerta da semana, vinte e cinco de dezembro.",
+    "legenda": "Atenção, Rio Grande do Sul: mais de 270 milímetros de chuva previstos até quinta em um ponto do oeste gaúcho. É o alerta da semana, 25 de dezembro."
+  },
+  {
+    "id": "f2",
+    "fala": "Já choveu muito: em Rosário do Sul, o Cemaden mediu cento e cinquenta e oito vírgula seis milímetros em vinte e quatro horas.",
+    "legenda": "Já choveu muito: em Rosário do Sul, o Cemaden mediu 158,6 milímetros em 24 horas."
+  },
+  {
+    "id": "f3",
+    "fala": "O pior chega na segunda: oitenta e dois vírgula oito milímetros previstos só nesse dia. A chuva forte segue na terça e na quarta.",
+    "legenda": "O pior chega na segunda: 82,8 milímetros previstos só nesse dia. A chuva forte segue na terça e na quarta."
+  },
+  {
+    "id": "f4",
+    "fala": "No domingo, o INMET tem aviso de tempestade para duas mil seiscentas e oitenta e uma cidades de catorze estados, com vento e granizo.",
+    "legenda": "No domingo, o INMET tem aviso de tempestade para 2.681 cidades de 14 estados, com vento e granizo."
+  },
+  {
+    "id": "f5",
+    "fala": "O aviso vermelho de onda de calor continua até segunda, em duas mil duzentas e cinquenta e sete cidades.",
+    "legenda": "O aviso vermelho de onda de calor continua até segunda, em 2.257 cidades."
+  },
+  {
+    "id": "f6",
+    "fala": "Na quinta, Cuiabá pode chegar a quarenta e um vírgula dois graus. Na sexta, primeiro dia do ano, a máxima prevista dispara para quarenta e dois vírgula nove graus no interior paulista.",
+    "legenda": "Na quinta, Cuiabá pode chegar a 41,2 graus. Na sexta, primeiro dia do ano, a máxima prevista dispara para 42,9 graus no interior paulista."
+  },
+  {
+    "id": "f7",
+    "fala": "Em Mato Grosso, rajadas de setenta e um vírgula três quilômetros por hora previstas na segunda.",
+    "legenda": "Em Mato Grosso, rajadas de 71,3 quilômetros por hora previstas na segunda."
+  },
+  {
+    "id": "f8",
+    "fala": "Se prepare: tire o carro de áreas que alagam e nunca atravesse via alagada. No calor, beba água.",
+    "legenda": "Se prepare: tire o carro de áreas que alagam e nunca atravesse via alagada. No calor, beba água."
+  },
+  {
+    "id": "f9",
+    "fala": "Como está o clima na sua cidade? Comenta aqui.",
+    "legenda": "Como está o clima na sua cidade? Comenta aqui."
+  },
+  {
+    "id": "f10",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]
