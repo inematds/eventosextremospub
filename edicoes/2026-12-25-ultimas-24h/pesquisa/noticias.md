@@ -1,0 +1,25 @@
+# Notícias e previsões consultadas · 25/12/2026
+
+Janela editorial de 24/12 às 05h30 a 25/12 às 05h30, horário de Brasília. Horários em BRT. Os itens marcados "no ar" foram relidos na página antes de entrar no roteiro.
+
+| Fato | Número e recorte | Fonte | Data/hora |
+|---|---|---|---|
+| **Vendaval no RS na véspera de Natal** (no ar) | "Estações meteorológicas registraram até às 13h desta quinta-feira rajadas de vento de 111 km/h em Rolante, 105 km/h em Picada Café, 101 km/h em São Jerônimo, 100 km/h em Palmares do Sul". Estragos em Dom Pedrito, Dom Feliciano, Camaquã, Osório, Salvador do Sul. | [MetSul](https://metsul.com/2026-12-24-temporais-vendavais-alerta/) | 24/12 às 18h26 |
+| **Falta de luz no RS** (no ar) | "No meio da tarde desta quinta, o painel da empresa informava mais de 151 mil clientes sem energia" (área da CEEE Equatorial: Porto Alegre, Viamão, Alvorada, Osório, Rio Grande, Tramandaí, Santo Antônio da Patrulha e Canguçu). É o pico da tarde de 24/12, dito no passado. | [MetSul](https://metsul.com/2026-12-24-temporais-vendavais-alerta/) | 24/12 às 18h26 |
+| **São Paulo, recorde de calor do ano** (no ar) | CNN Brasil: "as temperaturas atingiram 36,9ºC na região de Interlagos, Zona Sul da capital", às 15h de quinta, 24/12 (INMET); "a marca ultrapassou os 36°C que a mesma região registrou na quarta-feira (23)", quando a cidade já batia o recorde "pelo segundo dia seguido". Agência Brasil (título): "Cidade de São Paulo registra a maior temperatura do ano: 36,9ᵒC" (Defesa Civil estadual). Climatempo: Interlagos e Mirante de Santana "superaram as marcas do dia anterior"; terceiro recorde consecutivo. O endereço da CNN traz "366c", mas o título e o texto dizem 36,9 °C. Mirante de Santana: 35,8 °C às 15h na CNN e 36 °C na Agência Brasil; por divergir, o Mirante não vai ao ar. | [CNN Brasil](https://www.cnnbrasil.com.br/nacional/sudeste/sp/novo-recorde-de-calor-sao-paulo-registra-366c-na-estacao-de-interlagos-na-vespera-de-natal/), [Agência Brasil](https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/cidade-de-sao-paulo-registra-maior-temperatura-do-ano-369c) e [Climatempo](https://www.climatempo.com.br/noticia/sudeste/sao-paulo-registra-novo-recorde-de-calor-do-ano-na-vespera-de-natal) | 24/12, 15h54 a 17h57 |
+| **Previsão de hoje** (no ar) | Teresina: 25 °C a 41 °C. "Sexta-feira de Natal terá chuva e temporais no Sul e em parte do Norte; calor intenso e ar seco também marcam o dia em boa parte do país." Dito como previsão ("pode chegar"), com a Climatempo na tela. Outras previsões para Teresina hoje são mais baixas: 38,9 °C no Open-Meteo do bruto e 39 °C na Agência Brasil. | [Climatempo](https://www.climatempo.com.br/noticia/verao/previsao-brasil-25-12-natal-com-calor-de-ate-41c-e-temporais-em-areas-do-pais) | 24/12 às 11h53 |
+| Correntina (BA) | 41,7 °C em 24/12, recorde da estação do INMET e maior máxima do país no dia. Fora do ar: a única fonte é um portal regional fora da lista de veículos, e a API de estações do INMET não respondeu para conferir. | [Agência Sertão](https://agenciasertao.com/2026/12/24/correntina-recorde-temperatura-41-7-graus) | 24/12 |
+| RS, balanço da Defesa Civil | 8.149 pessoas afetadas desde domingo, 20/12; 13 ocorrências em 11 municípios; cerca de 7,9 mil em Manoel Viana e Alegrete. Fora do ar: é acumulado de cinco dias, anterior ao temporal da tarde de 24/12, e a página é de veículo fora da lista. | [Agenda do Poder](https://agendadopoder.com.br/temporais-atingem-mais-de-8-mil-pessoas-no-rio-grande-do-sul-e-defesa-civil-alerta-para-novos-estragos/) | 24/12 às 17h02 |
+| Capão da Canoa (RS) | 15 imóveis destelhados, sem feridos (Defesa Civil municipal). Fora do ar: veículo fora da lista e página sem data conferida. | [abc+](https://abcmais.com/brasil/rio-grande-do-sul/tempestade-arranca-telhado-de-condominio-em-capao-da-canoa-forte-vento-destelhou-15-imoveis) | 24/12 |
+| Mato Grosso do Sul | 976 pessoas fora de casa (300 em abrigos ou aluguel social, 676 com parentes), 43 cidades com decreto, R$ 161,9 milhões em danos. Fora do ar: é o mesmo balanço "até quarta" que abriu a edição de ontem, sem boletim novo de 24/12, e o texto veio de veículo fora da lista. | [Jornal de Brasília](https://jornaldebrasilia.com.br/noticias/brasil/mato-grosso-do-sul-contabiliza-976-pessoas-fora-de-casa-apos-chuvas/) | 24/12 |
+| São Paulo, previsão | INMET prevê 39 °C na capital em 25 e 26/12; Climatempo indica 36 °C. Fora do ar por divergência. | [Jornal de Brasília](https://jornaldebrasilia.com.br/noticias/brasil/calor-atinge-358c-em-sao-paulo-e-bate-recorde-do-ano-pelo-terceiro-dia-consecutivo/) | 24/12 |
+
+## Descartes
+
+- "Temporais deixam estragos em mais de 120 cidades gaúchas" (MetSul): é de 05/11/2026, outro episódio.
+- Vendaval de Dom Pedrito com hipótese de tornado (MetSul): não confirmado.
+- scc10.com.br (148 mil clientes sem luz): a página devolveu HTTP 403; o número da MetSul (mais de 151 mil) é o usado.
+
+## Avisos do INMET (bruto, `pesquisa/bruto/inmet_avisos_ativos.json`)
+
+Ver `dados.md`. Os avisos são lidos do arquivo, não de notícia.
