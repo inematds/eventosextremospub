@@ -1,0 +1,52 @@
+[
+  {
+    "id": "f1",
+    "fala": "Atenção, Paraná e Santa Catarina: alerta laranja de tempestade amanhã. São quinhentas e cinquenta e três cidades em cinco estados, quase todas aí. É o alerta da semana, vinte e seis de dezembro.",
+    "legenda": "Atenção, Paraná e Santa Catarina: alerta laranja de tempestade amanhã. São 553 cidades em 5 estados, quase todas aí. É o alerta da semana, 26 de dezembro."
+  },
+  {
+    "id": "f2",
+    "fala": "A partir das onze da manhã, o INMET alerta para vento de até cem quilômetros por hora e granizo. Curitiba, Cascavel, Joinville e Blumenau estão na área.",
+    "legenda": "A partir das 11 da manhã, o INMET alerta para vento de até 100 quilômetros por hora e granizo. Curitiba, Cascavel, Joinville e Blumenau estão na área."
+  },
+  {
+    "id": "f3",
+    "fala": "No oeste gaúcho, a chuva volta na segunda e pode somar duzentos vírgula oito milímetros até quarta.",
+    "legenda": "No oeste gaúcho, a chuva volta na segunda e pode somar 200,8 milímetros até quarta."
+  },
+  {
+    "id": "f4",
+    "fala": "Na segunda, o aviso de tempestade atinge mil quinhentas e vinte e seis cidades, do Rio Grande do Sul a São Paulo.",
+    "legenda": "Na segunda, o aviso de tempestade atinge 1.526 cidades, do Rio Grande do Sul a São Paulo."
+  },
+  {
+    "id": "f5",
+    "fala": "O aviso vermelho de onda de calor vale até segunda, em duas mil duzentas e cinquenta e sete cidades.",
+    "legenda": "O aviso vermelho de onda de calor vale até segunda, em 2.257 cidades."
+  },
+  {
+    "id": "f6",
+    "fala": "Mas o calor ainda dispara: na quinta, último dia do ano, a máxima prevista chega a quarenta e dois vírgula oito graus no interior paulista.",
+    "legenda": "Mas o calor ainda dispara: na quinta, último dia do ano, a máxima prevista chega a 42,8 graus no interior paulista."
+  },
+  {
+    "id": "f7",
+    "fala": "No extremo oeste do Acre, a previsão soma cento e sessenta e oito vírgula cinco milímetros até sábado.",
+    "legenda": "No extremo oeste do Acre, a previsão soma 168,5 milímetros até sábado."
+  },
+  {
+    "id": "f8",
+    "fala": "Se prepare: recolha o que o vento pode levar, não pare o carro embaixo de árvore e nunca atravesse rua alagada.",
+    "legenda": "Se prepare: recolha o que o vento pode levar, não pare o carro embaixo de árvore e nunca atravesse rua alagada."
+  },
+  {
+    "id": "f9",
+    "fala": "Como está o clima na sua cidade? Comenta aqui.",
+    "legenda": "Como está o clima na sua cidade? Comenta aqui."
+  },
+  {
+    "id": "f10",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]
