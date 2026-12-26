@@ -1,0 +1,62 @@
+[
+  {
+    "id": "f1",
+    "fala": "Duas mil cento e vinte e oito cidades estão em aviso de tempestade hoje, do Rio Grande do Sul a Minas Gerais. É a previsão deste sábado, vinte e seis de dezembro.",
+    "legenda": "2.128 cidades estão em aviso de tempestade hoje, do Rio Grande do Sul a Minas Gerais. É a previsão deste sábado, 26 de dezembro."
+  },
+  {
+    "id": "f2",
+    "fala": "Atenção para a tarde e a noite: os temporais podem vir com trovoadas, granizo e ventania.",
+    "legenda": "Atenção para a tarde e a noite: os temporais podem vir com trovoadas, granizo e ventania."
+  },
+  {
+    "id": "f3",
+    "fala": "O motivo: uma frente fria avança pelo Sul e encontra ar muito quente e úmido.",
+    "legenda": "O motivo: uma frente fria avança pelo Sul e encontra ar muito quente e úmido."
+  },
+  {
+    "id": "f4",
+    "fala": "O risco maior está do centro ao extremo sul gaúcho. Bagé, Alegrete, São Gabriel, Pelotas e Livramento podem ter tempo severo.",
+    "legenda": "O risco maior está do centro ao extremo sul gaúcho. Bagé, Alegrete, São Gabriel, Pelotas e Livramento podem ter tempo severo."
+  },
+  {
+    "id": "f5",
+    "fala": "Antes da chuva, o calor dispara. Na faixa leste do Sul, pode passar de quarenta graus hoje.",
+    "legenda": "Antes da chuva, o calor dispara. Na faixa leste do Sul, pode passar de 40 °C hoje."
+  },
+  {
+    "id": "f6",
+    "fala": "Às oito e meia da manhã, na região de Rolante, no Rio Grande do Sul, uma estação já marcava quarenta graus.",
+    "legenda": "Às 8h30 da manhã, na região de Rolante, no Rio Grande do Sul, uma estação já marcava 40 °C."
+  },
+  {
+    "id": "f7",
+    "fala": "Em Santa Catarina, Paraná e norte gaúcho, não se engane com o sol: a pancada pode chegar à tarde ou à noite.",
+    "legenda": "Em Santa Catarina, Paraná e norte gaúcho, não se engane com o sol: a pancada pode chegar à tarde ou à noite."
+  },
+  {
+    "id": "f8",
+    "fala": "Amanhã, domingo, a frente fria perde força, mas segue abafado: perto ou acima de trinta graus, com novas pancadas e trovoadas.",
+    "legenda": "Amanhã, domingo, a frente fria perde força, mas segue abafado: perto ou acima de 30 °C, com novas pancadas e trovoadas."
+  },
+  {
+    "id": "f9",
+    "fala": "De segunda a quarta, quase todo dia pode ter pancada, principalmente do centro ao extremo sul gaúcho.",
+    "legenda": "De segunda a quarta, quase todo dia pode ter pancada, principalmente do centro ao extremo sul gaúcho."
+  },
+  {
+    "id": "f10",
+    "fala": "E atenção: por volta do dia trinta e um de dezembro, outra frente fria deve trazer novas tempestades.",
+    "legenda": "E atenção: por volta do dia 31 de dezembro, outra frente fria deve trazer novas tempestades."
+  },
+  {
+    "id": "f11",
+    "fala": "Como está o clima na sua cidade? Comenta aqui.",
+    "legenda": "Como está o clima na sua cidade? Comenta aqui."
+  },
+  {
+    "id": "f12",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]
