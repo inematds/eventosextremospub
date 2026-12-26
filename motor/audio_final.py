@@ -83,10 +83,10 @@ def texto(m):
     return f"{float(m['input_i']):.1f} LUFS, pico {float(m['input_tp']):.1f} dBTP"
 
 
-def corrigir(arq, m, pico, saida):
-    """loudnorm em duas passadas com a medição do próprio arquivo; o vídeo passa intacto."""
-    af = (f"loudnorm=I={ALVO}:TP={pico}:LRA=11:measured_I={m['input_i']}:measured_TP={m['input_tp']}"
-          f":measured_LRA={m['input_lra']}:measured_thresh={m['input_thresh']}:offset={m['target_offset']}:linear=true,aresample=48000")
+def corrigir(arq, ganho, pico, saida):
+    """Sobe ou desce tudo por igual (dB) e segura só os picos; o vídeo passa intacto. Limita em 192 kHz para enxergar o pico
+    verdadeiro. O loudnorm não serve aqui: sem folga de pico ele muda de modo e para em ~-16 LUFS (22 e 23/12/2026)."""
+    af = f"aresample=192000,volume={ganho:.2f}dB,alimiter=limit={10 ** (pico / 20):.4f}:attack=5:release=50:level=false:latency=true,aresample=48000"
     rodar(['ffmpeg', '-v', 'error', '-y', '-xerror', '-i', str(arq), '-map', '0:v?', '-map', '0:a:0', '-c:v', 'copy', '-af', af,
            '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', str(saida)])
 
@@ -103,14 +103,18 @@ def main(argv):
         raise Reprovado(f'fora do padrão: {texto(antes)}')
     novo = arq.with_name(f'.{arq.stem}.audio{arq.suffix}')
     try:
-        for pico in (PICO, PICO - 1.0):  # o AAC pode passar um pouco do pico pedido: a segunda vez pede mais folga
-            corrigir(arq, antes, pico, novo)
-            conferir_video(novo)
+        ganho, pico = ALVO - float(antes['input_i']), PICO
+        for _ in range(4):  # segurar o pico tira um pouco de volume e o AAC passa um pouco do pico: cada volta compensa o que faltou
+            corrigir(arq, ganho, pico, novo)
             depois = medir(novo)
             if dentro(depois):
+                conferir_video(novo)
                 os.replace(novo, arq)
                 print(f'áudio corrigido: {texto(depois)} (estava em {texto(antes)})')
                 return 0
+            ganho += ALVO - float(depois['input_i'])
+            if float(depois['input_tp']) > PICO_MAX:
+                pico -= 0.5
         raise Reprovado(f'corrigido e ainda fora do padrão: {texto(depois)} (estava em {texto(antes)})')
     finally:
         novo.unlink(missing_ok=True)

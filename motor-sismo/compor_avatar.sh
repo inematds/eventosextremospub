@@ -26,7 +26,7 @@ if [ "$LAYOUT" = largo ]; then VID="[1:v]crop=640:1080:820:0,setsar=1,fps=30[av]
 ffmpeg -v error -y -i "$E/build/mapa-avatar.mp4" -i "$A" -stream_loop -1 -i "$MUSICA" -filter_complex \
   "$VID
    [1:a]aresample=48000,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000,asplit=2[voz][sc];[2:a]volume=0.2,aresample=48000[m];[m][sc]sidechaincompress=threshold=0.03:ratio=8:attack=20:release=300,afade=t=out:st=$FADE:d=1.4[md];
-   [voz][md]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.89[a]" \
+   [voz][md]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.89:level=false:latency=true[a]" \
   -map "[v]" -map "[a]" -c:v libx264 -crf 23 -preset slow -maxrate 4M -bufsize 8M -c:a aac -b:a 192k -movflags +faststart -shortest "$SAIDA"
 python3 "$AQUI/../motor/audio_final.py" "$SAIDA"   # volume e pico no arquivo pronto; fora do padrão = sai 3 (22/12/2026)
 echo "ok $SAIDA ($(du -h "$SAIDA" | cut -f1))"
