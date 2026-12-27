@@ -1,0 +1,62 @@
+[
+  {
+    "id": "f1",
+    "fala": "Terremoto grande. Um abalo de magnitude cinco sacudiu a costa norte do Chile e foi sentido em duas regiões.",
+    "legenda": "Terremoto grande. Um abalo de magnitude 5,0 sacudiu a costa norte do Chile e foi sentido em 2 regiões."
+  },
+  {
+    "id": "f2",
+    "fala": "Foi no sábado, vinte e seis de dezembro, às onze e cinquenta e sete da manhã, no Chile e em Brasília. O epicentro ficou a dezenove quilômetros de Chañaral, na região do Atacama.",
+    "legenda": "Foi no sábado, 26/12, às 11h57 da manhã, no Chile e em Brasília. O epicentro ficou a 19 quilômetros de Chañaral, na região do Atacama."
+  },
+  {
+    "id": "f3",
+    "fala": "Veja no corte onde o abalo começou. O serviço americano calculou trinta e cinco quilômetros de profundidade. A rede chilena calculou quarenta e quatro quilômetros. Nessa costa, a placa de Nazca mergulha debaixo da América do Sul.",
+    "legenda": "Veja no corte onde o abalo começou. O serviço americano calculou 35 quilômetros de profundidade. A rede chilena calculou 44 quilômetros. Nessa costa, a placa de Nazca mergulha debaixo da América do Sul."
+  },
+  {
+    "id": "f4",
+    "fala": "Magnitude mede o tamanho do terremoto. Intensidade mede quanto o chão tremeu em cada lugar. Em Chañaral, Caldera e Copiapó, a defesa civil registrou intensidade cinco. Em Taltal, mais ao norte, foi três na mesma escala.",
+    "legenda": "Magnitude mede o tamanho do terremoto. Intensidade mede quanto o chão tremeu em cada lugar. Em Chañaral, Caldera e Copiapó, a defesa civil registrou intensidade V. Em Taltal, mais ao norte, foi III na mesma escala."
+  },
+  {
+    "id": "f5",
+    "fala": "A Marinha do Chile informou que o terremoto não reunia as condições para gerar um tsunami. A defesa civil ainda avaliava possíveis danos, e as fontes consultadas não confirmavam vítimas até o fechamento.",
+    "legenda": "A Marinha do Chile informou que o terremoto não reunia as condições para gerar um tsunami. A defesa civil ainda avaliava possíveis danos, e as fontes consultadas não confirmavam vítimas até o fechamento."
+  },
+  {
+    "id": "f6",
+    "fala": "Três dias antes, a rede chilena já tinha registrado outro abalo de magnitude cinco, ao sul de Copiapó. E o Atacama tem histórico: em mil novecentos e dezoito, um terremoto de magnitude oito atingiu a região.",
+    "legenda": "Três dias antes, a rede chilena já tinha registrado outro abalo de magnitude 5,0, ao sul de Copiapó. E o Atacama tem histórico: em 1918, um terremoto de magnitude 8,0 atingiu a região."
+  },
+  {
+    "id": "f7",
+    "fala": "Na China, também no dia vinte e seis, um abalo em Sichuan fez a ferrovia segurar trens para inspeção. A rede chinesa mediu magnitude quatro vírgula cinco. O serviço americano mediu cinco vírgula um de magnitude.",
+    "legenda": "Na China, também no dia 26, um abalo em Sichuan fez a ferrovia segurar trens para inspeção. A rede chinesa mediu magnitude 4,5. O serviço americano mediu 5,1 de magnitude."
+  },
+  {
+    "id": "f8",
+    "fala": "Até as quatro da manhã de vinte e sete de dezembro, o catálogo americano somou duzentos terremotos em vinte e quatro horas. O mais forte foi de cinco vírgula cinco, na Indonésia, a seiscentos e trinta e nove quilômetros de profundidade.",
+    "legenda": "Até as 04h da manhã de 27/12, o catálogo americano somou 200 terremotos em 24 horas. O mais forte foi de 5,5, na Indonésia, a 639 quilômetros de profundidade."
+  },
+  {
+    "id": "f9",
+    "fala": "Outro, de cinco vírgula quatro, perto de Ambon, começou a só dez quilômetros. Quanto mais raso, mais o chão costuma tremer. Aqui você vê a intensidade estimada em cada lugar.",
+    "legenda": "Outro, de 5,4, perto de Ambon, começou a só 10 quilômetros. Quanto mais raso, mais o chão costuma tremer. Aqui você vê a intensidade estimada em cada lugar."
+  },
+  {
+    "id": "f10",
+    "fala": "De vinte a vinte e sete de dezembro, foram oitenta e cinco terremotos de magnitude quatro vírgula cinco ou mais pelo mundo.",
+    "legenda": "De 20 a 27/12, foram 85 terremotos de magnitude 4,5 ou mais pelo mundo."
+  },
+  {
+    "id": "f11",
+    "fala": "Como está o clima na sua cidade?",
+    "legenda": "Como está o clima na sua cidade?"
+  },
+  {
+    "id": "f12",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]

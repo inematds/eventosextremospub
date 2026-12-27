@@ -1,0 +1,17 @@
+Terremoto grande: M5,0 na costa norte do Chile | 27/12/2026
+
+Em 26/12/2026, às 11h57 no Chile e em Brasília, um terremoto de magnitude 5,0 foi sentido nas regiões de Atacama e Antofagasta. O epicentro ficou a 19 km de Chañaral. O USGS calculou 35 km de profundidade e a rede chilena, 44 km. A intensidade chegou a V em Chañaral, Caldera e Copiapó. A Marinha do Chile informou que o abalo não reunia as condições para gerar um tsunami. Até o fechamento, as fontes consultadas não confirmavam danos ou vítimas.
+
+Na China, um abalo em Sichuan em 26/12 fez a ferrovia segurar trens para inspeção (4,5 na rede chinesa, 5,1 no USGS). O USGS somou 200 terremotos em 24 horas, até as 04h de 27/12, e 85 de magnitude 4,5 ou mais de 20 a 27/12.
+
+USGS Chile · https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8nl
+CSN Chile · https://www.sismologia.cl/sismicidad/catalogo/2026/12/20261226.html
+Intensidades (Senapred, via G5) · https://g5noticias.cl/2026/12/26/sismo-grado-5-sacudio-las-regiones-de-atacama-y-antofagasta/
+Tsunami (SHOA, via BioBioChile) · https://www.biobiochile.cl/noticias/nacional/region-de-atacama/2026/12/26/sismo-de-mediana-intensidad-se-registra-frente-a-las-costas-de-chanaral.shtml
+China · https://www.thepaper.cn/newsDetail_forward_34794895
+USGS Indonésia · https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8pf
+USGS Ambon · https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8rs
+USGS 24 h · https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson
+USGS 7 dias · https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_week.geojson
+
+Aprenda de graça sobre inteligência artificial em https://inema.club.
