@@ -1,0 +1,175 @@
+{
+ "dias": [
+  "2026-12-27",
+  "2026-12-28",
+  "2026-12-29",
+  "2026-12-30",
+  "2026-12-31",
+  "2027-01-01",
+  "2027-01-02"
+ ],
+ "por_dia": [
+  {
+   "dia": "2026-12-27",
+   "soma_chuva_mm": 98.0,
+   "por_regiao_mm": {
+    "N": 33.2,
+    "NE": 21.1,
+    "CO": 15.1,
+    "SE": 8.2,
+    "S": 20.4
+   },
+   "capitais_ge_30mm": [],
+   "tmax_media": 32.5,
+   "tmax_pico": [
+    37.3,
+    "Teresina"
+   ]
+  },
+  {
+   "dia": "2026-12-28",
+   "soma_chuva_mm": 95.1,
+   "por_regiao_mm": {
+    "N": 27.1,
+    "NE": 15.3,
+    "CO": 8.5,
+    "SE": 7.6,
+    "S": 36.6
+   },
+   "capitais_ge_30mm": [],
+   "tmax_media": 32.2,
+   "tmax_pico": [
+    38.8,
+    "Teresina"
+   ]
+  },
+  {
+   "dia": "2026-12-29",
+   "soma_chuva_mm": 83.5,
+   "por_regiao_mm": {
+    "N": 26.4,
+    "NE": 21.9,
+    "CO": 1.0,
+    "SE": 5.0,
+    "S": 29.2
+   },
+   "capitais_ge_30mm": [],
+   "tmax_media": 32.9,
+   "tmax_pico": [
+    39.3,
+    "Cuiabá"
+   ]
+  },
+  {
+   "dia": "2026-12-30",
+   "soma_chuva_mm": 85.4,
+   "por_regiao_mm": {
+    "N": 40.9,
+    "NE": 24.1,
+    "CO": 0.9,
+    "SE": 0.1,
+    "S": 19.4
+   },
+   "capitais_ge_30mm": [],
+   "tmax_media": 33.0,
+   "tmax_pico": [
+    40.8,
+    "Cuiabá"
+   ]
+  },
+  {
+   "dia": "2026-12-31",
+   "soma_chuva_mm": 127.7,
+   "por_regiao_mm": {
+    "N": 52.8,
+    "NE": 33.4,
+    "CO": 13.4,
+    "SE": 0.9,
+    "S": 27.2
+   },
+   "capitais_ge_30mm": [],
+   "tmax_media": 32.5,
+   "tmax_pico": [
+    40.8,
+    "Cuiabá"
+   ]
+  },
+  {
+   "dia": "2027-01-01",
+   "soma_chuva_mm": 138.0,
+   "por_regiao_mm": {
+    "N": 74.4,
+    "NE": 26.3,
+    "CO": 11.7,
+    "SE": 0.5,
+    "S": 25.1
+   },
+   "capitais_ge_30mm": [],
+   "tmax_media": 31.7,
+   "tmax_pico": [
+    37.4,
+    "Cuiabá"
+   ]
+  },
+  {
+   "dia": "2027-01-02",
+   "soma_chuva_mm": 123.0,
+   "por_regiao_mm": {
+    "N": 48.0,
+    "NE": 18.8,
+    "CO": 11.0,
+    "SE": 14.6,
+    "S": 30.6
+   },
+   "capitais_ge_30mm": [],
+   "tmax_media": 31.2,
+   "tmax_pico": [
+    36.7,
+    "Teresina"
+   ]
+  }
+ ],
+ "soma_7d_mm": 750.7,
+ "soma_7d_por_regiao_mm": {
+  "N": 302.8,
+  "NE": 160.9,
+  "CO": 61.6,
+  "SE": 36.9,
+  "S": 188.5
+ },
+ "acumulado_7d_top": [
+  [
+   "Curitiba",
+   88.6
+  ],
+  [
+   "Manaus",
+   78.1
+  ],
+  [
+   "Porto Velho",
+   77.2
+  ],
+  [
+   "Porto Alegre",
+   76.1
+  ],
+  [
+   "Rio Branco",
+   69.8
+  ],
+  [
+   "Recife",
+   34.8
+  ],
+  [
+   "São Paulo",
+   33.3
+  ],
+  [
+   "Belém",
+   29.1
+  ]
+ ],
+ "rotulo": "soma da chuva prevista nas 27 capitais (mm somados), Open-Meteo best_match; não é lâmina média do país"
+}
