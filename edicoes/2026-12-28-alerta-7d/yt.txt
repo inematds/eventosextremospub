@@ -1,0 +1,9 @@
+2.387 cidades em alerta vermelho de calor na quarta · Alerta da semana 28/12
+INMET: aviso vermelho (grande perigo) de onda de calor na quarta, 30/12, em 2.387 cidades de 15 estados e no Distrito Federal. Até terça, 29/12, são 1.940.
+Open-Meteo: máxima prevista de 41,2 °C em um ponto do oeste da Bahia na quarta (30/12).
+Open-Meteo: em um ponto do leste de Mato Grosso do Sul, máximas previstas de 41,0 °C na quarta, 40,6 °C na quinta e 40,2 °C na sexta (01/01).
+INMET: alerta laranja de tempestade com granizo na terça, 29/12, em 501 cidades, 440 delas no Rio Grande do Sul; na quarta, em 275 cidades gaúchas.
+Open-Meteo: rajada prevista de 90,7 km/h em um ponto do sul gaúcho na quarta (30/12).
+Cemtec/MS: frente fria com chuva forte e tempestade em Mato Grosso do Sul na quinta (31/12).
+Open-Meteo: 147,7 mm de chuva somados até 04/01 em um ponto do sudoeste do Amazonas.
+Previsão e avisos lidos em 28/12/2026. Fontes: https://open-meteo.com/ , https://alertas2.inmet.gov.br/ e Cemtec/MS via https://acritica.net/

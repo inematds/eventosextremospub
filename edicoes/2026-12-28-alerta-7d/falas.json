@@ -1,0 +1,57 @@
+[
+  {
+    "id": "f1",
+    "fala": "Atenção: duas mil trezentas e oitenta e sete cidades em alerta vermelho de calor na quarta. A sua está na lista? É o alerta da semana, vinte e oito de dezembro.",
+    "legenda": "Atenção: 2.387 cidades em alerta vermelho de calor na quarta. A sua está na lista? É o alerta da semana, 28 de dezembro."
+  },
+  {
+    "id": "f2",
+    "fala": "Até amanhã, são mil novecentas e quarenta. Na quarta, o alerta chega a Cuiabá e segue em São Paulo, Rio de Janeiro, Belo Horizonte e Brasília.",
+    "legenda": "Até amanhã, são 1.940. Na quarta, o alerta chega a Cuiabá e segue em São Paulo, Rio de Janeiro, Belo Horizonte e Brasília."
+  },
+  {
+    "id": "f3",
+    "fala": "O pico previsto é no oeste da Bahia: quarenta e um vírgula dois graus na quarta.",
+    "legenda": "O pico previsto é no oeste da Bahia: 41,2 graus na quarta."
+  },
+  {
+    "id": "f4",
+    "fala": "No leste de Mato Grosso do Sul, a máxima prevista passa de quarenta graus de quarta a sexta, primeiro dia do ano.",
+    "legenda": "No leste de Mato Grosso do Sul, a máxima prevista passa de 40 graus de quarta a sexta, primeiro dia do ano."
+  },
+  {
+    "id": "f5",
+    "fala": "No Sul, a ameaça é o temporal: amanhã, alerta laranja com granizo em quinhentas e uma cidades, quase todas gaúchas.",
+    "legenda": "No Sul, a ameaça é o temporal: amanhã, alerta laranja com granizo em 501 cidades, quase todas gaúchas."
+  },
+  {
+    "id": "f6",
+    "fala": "Na quarta, o alerta laranja segue e a rajada pode chegar a noventa vírgula sete quilômetros por hora no sul gaúcho.",
+    "legenda": "Na quarta, o alerta laranja segue e a rajada pode chegar a 90,7 quilômetros por hora no sul gaúcho."
+  },
+  {
+    "id": "f7",
+    "fala": "Na quinta, véspera de Ano-Novo, frente fria leva tempestade a Mato Grosso do Sul.",
+    "legenda": "Na quinta, véspera de Ano-Novo, frente fria leva tempestade a Mato Grosso do Sul."
+  },
+  {
+    "id": "f8",
+    "fala": "No sudoeste do Amazonas, a chuva pode somar cento e quarenta e sete vírgula sete milímetros em sete dias.",
+    "legenda": "No sudoeste do Amazonas, a chuva pode somar 147,7 milímetros em 7 dias."
+  },
+  {
+    "id": "f9",
+    "fala": "Se prepare: beba água, evite o sol das dez às dezesseis horas e não pare o carro embaixo de árvore.",
+    "legenda": "Se prepare: beba água, evite o sol das 10 às 16 horas e não pare o carro embaixo de árvore."
+  },
+  {
+    "id": "f10",
+    "fala": "Como está o clima na sua cidade? Comenta aqui.",
+    "legenda": "Como está o clima na sua cidade? Comenta aqui."
+  },
+  {
+    "id": "f11",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]
