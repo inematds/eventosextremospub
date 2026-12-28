@@ -1,0 +1,62 @@
+[
+  {
+    "id": "f1",
+    "fala": "Segunda-feira, vinte e oito de dezembro de dois mil e vinte e seis. O calor deve passar de quarenta graus em São Paulo e em Mato Grosso do Sul na quarta-feira.",
+    "legenda": "Segunda-feira, 28 de dezembro de 2026. O calor deve passar de 40 graus em São Paulo e em Mato Grosso do Sul na quarta-feira."
+  },
+  {
+    "id": "f2",
+    "fala": "Hoje, o centro-norte paulista já deve ter até trinta e nove graus. O calor é forte no norte de Minas e no Nordeste.",
+    "legenda": "Hoje, o centro-norte paulista já deve ter até 39 graus. O calor é forte no norte de Minas e no Nordeste."
+  },
+  {
+    "id": "f3",
+    "fala": "O Sul chegou a quarenta e dois graus no sábado. Hoje, o Morro da Igreja, na serra catarinense, teve nove vírgula oito graus.",
+    "legenda": "O Sul chegou a 42 graus no sábado. Hoje, o Morro da Igreja, na serra catarinense, teve 9,8 graus."
+  },
+  {
+    "id": "f4",
+    "fala": "No Rio Grande do Sul, tem trovoada principalmente à tarde e à noite. Pode ter granizo e vento.",
+    "legenda": "No Rio Grande do Sul, tem trovoada principalmente à tarde e à noite. Pode ter granizo e vento."
+  },
+  {
+    "id": "f5",
+    "fala": "Em Santa Catarina, uma bomba d'água causou prejuízo ontem na região de Ituporanga. Hoje, pode ocorrer algo parecido.",
+    "legenda": "Em Santa Catarina, uma bomba d'água causou prejuízo ontem na região de Ituporanga. Hoje, pode ocorrer algo parecido."
+  },
+  {
+    "id": "f6",
+    "fala": "No Paraná, a chuva se concentra no sul e oeste, mas pode cair forte no norte.",
+    "legenda": "No Paraná, a chuva se concentra no sul e oeste, mas pode cair forte no norte."
+  },
+  {
+    "id": "f7",
+    "fala": "Amanhã, o Rio pode chegar a trinta e oito graus, e o leste de Mato Grosso do Sul, a quarenta graus.",
+    "legenda": "Amanhã, o Rio pode chegar a 38 graus, e o leste de Mato Grosso do Sul, a 40 graus."
+  },
+  {
+    "id": "f8",
+    "fala": "Na quinta, uma frente fria deve derrubar a temperatura no Sul, mas o centro do país continua quente.",
+    "legenda": "Na quinta, uma frente fria deve derrubar a temperatura no Sul, mas o centro do país continua quente."
+  },
+  {
+    "id": "f9",
+    "fala": "Até domingo, a chuva mais significativa deve ficar no Sul, no Amazonas, no Acre e em Rondônia.",
+    "legenda": "Até domingo, a chuva mais significativa deve ficar no Sul, no Amazonas, no Acre e em Rondônia."
+  },
+  {
+    "id": "f10",
+    "fala": "No Nordeste, a chuva deve aumentar a partir de cinco ou seis de janeiro.",
+    "legenda": "No Nordeste, a chuva deve aumentar a partir de 5 ou 6 de janeiro."
+  },
+  {
+    "id": "f11",
+    "fala": "Como está o clima na sua cidade? Comenta aqui.",
+    "legenda": "Como está o clima na sua cidade? Comenta aqui."
+  },
+  {
+    "id": "f12",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]
