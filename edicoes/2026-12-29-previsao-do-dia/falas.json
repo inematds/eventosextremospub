@@ -1,0 +1,62 @@
+[
+  {
+    "id": "f1",
+    "fala": "Rajadas acima de cem quilômetros por hora podem atingir o Rio Grande do Sul amanhã. É a previsão desta terça, vinte e nove de dezembro.",
+    "legenda": "Rajadas acima de 100 km/h podem atingir o Rio Grande do Sul amanhã. É a previsão desta terça, 29 de dezembro."
+  },
+  {
+    "id": "f2",
+    "fala": "Vai montar tenda para um evento? Atenção: a chance de vendaval nesta quarta-feira é bem alta.",
+    "legenda": "Vai montar tenda para um evento? Atenção: a chance de vendaval nesta quarta-feira é bem alta."
+  },
+  {
+    "id": "f3",
+    "fala": "Hoje, uma baixa pressão já espalha chuva e temporais isolados. Pode chover a qualquer momento no Rio Grande do Sul e em Santa Catarina.",
+    "legenda": "Hoje, uma baixa pressão já espalha chuva e temporais isolados. Pode chover a qualquer momento no Rio Grande do Sul e em Santa Catarina."
+  },
+  {
+    "id": "f4",
+    "fala": "O risco cresce à tarde e à noite. O aviso laranja de tempestade atinge quatrocentas e onze cidades, quase todas gaúchas.",
+    "legenda": "O risco cresce à tarde e à noite. O aviso laranja de tempestade atinge 411 cidades, quase todas gaúchas."
+  },
+  {
+    "id": "f5",
+    "fala": "Mais ao norte, o calor dispara: quarenta graus hoje entre São Paulo, Minas, Goiás e Mato Grosso.",
+    "legenda": "Mais ao norte, o calor dispara: 40 °C hoje entre São Paulo, Minas, Goiás e Mato Grosso."
+  },
+  {
+    "id": "f6",
+    "fala": "Amanhã, uma frente fria atinge o extremo sul gaúcho. Ali, deve chover o dia todo, com trovoadas.",
+    "legenda": "Amanhã, uma frente fria atinge o extremo sul gaúcho. Ali, deve chover o dia todo, com trovoadas."
+  },
+  {
+    "id": "f7",
+    "fala": "Já na Grande Porto Alegre e no Vale do Itajaí, a previsão é de quarenta graus na quarta.",
+    "legenda": "Já na Grande Porto Alegre e no Vale do Itajaí, a previsão é de 40 °C na quarta."
+  },
+  {
+    "id": "f8",
+    "fala": "Em São Paulo e Mato Grosso do Sul, o calor pode chegar a quarenta e quatro graus.",
+    "legenda": "Em São Paulo e Mato Grosso do Sul, o calor pode chegar a 44 °C."
+  },
+  {
+    "id": "f9",
+    "fala": "E aí mora o perigo: até a noite de quarta, as tempestades avançam sobre as áreas superaquecidas, com risco de vendaval.",
+    "legenda": "E aí mora o perigo: até a noite de quarta, as tempestades avançam sobre as áreas superaquecidas, com risco de vendaval."
+  },
+  {
+    "id": "f10",
+    "fala": "Na quinta, a chuva deve seguir pela manhã, e novas pancadas podem cair até a noite da virada, principalmente no centro-leste.",
+    "legenda": "Na quinta, a chuva deve seguir pela manhã, e novas pancadas podem cair até a noite da virada, principalmente no centro-leste."
+  },
+  {
+    "id": "f11",
+    "fala": "Como está o clima na sua cidade? Comenta aqui.",
+    "legenda": "Como está o clima na sua cidade? Comenta aqui."
+  },
+  {
+    "id": "f12",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]
