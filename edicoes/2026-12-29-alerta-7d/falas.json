@@ -1,0 +1,57 @@
+[
+  {
+    "id": "f1",
+    "fala": "Atenção: as quatrocentas e noventa e sete cidades do Rio Grande do Sul estão em alerta de temporal amanhã. O estado inteiro! É o alerta da semana, vinte e nove de dezembro.",
+    "legenda": "Atenção: as 497 cidades do Rio Grande do Sul estão em alerta de temporal amanhã. O estado inteiro! É o alerta da semana, 29 de dezembro."
+  },
+  {
+    "id": "f2",
+    "fala": "Em duzentas e setenta e cinco, o alerta é laranja, com granizo, incluindo Porto Alegre, Pelotas e Santa Maria.",
+    "legenda": "Em 275, o alerta é laranja, com granizo, incluindo Porto Alegre, Pelotas e Santa Maria."
+  },
+  {
+    "id": "f3",
+    "fala": "O vento assusta: segundo a MetSul, pode chegar a cento e trinta quilômetros por hora em alguns pontos.",
+    "legenda": "O vento assusta: segundo a MetSul, pode chegar a 130 quilômetros por hora em alguns pontos."
+  },
+  {
+    "id": "f4",
+    "fala": "Algumas cidades podem ter até cem milímetros de chuva em menos de três horas. Em Quaraí, a enchente já tirou cerca de mil moradores de casa.",
+    "legenda": "Algumas cidades podem ter até 100 milímetros de chuva em menos de 3 horas. Em Quaraí, a enchente já tirou cerca de mil moradores de casa."
+  },
+  {
+    "id": "f5",
+    "fala": "Na quinta, véspera de Ano-Novo, o alerta de tempestade atinge quinhentas e cinquenta e duas cidades do Sul.",
+    "legenda": "Na quinta, véspera de Ano-Novo, o alerta de tempestade atinge 552 cidades do Sul."
+  },
+  {
+    "id": "f6",
+    "fala": "O calor segue em alerta vermelho até amanhã em mil novecentas e quarenta cidades. Na quinta, a capital paulista pode chegar a trinta e oito vírgula quatro graus.",
+    "legenda": "O calor segue em alerta vermelho até amanhã em 1.940 cidades. Na quinta, a capital paulista pode chegar a 38,4 graus."
+  },
+  {
+    "id": "f7",
+    "fala": "No Norte, vinte e quatro cidades entram em alerta vermelho de calor amanhã, até segunda, quatro de janeiro.",
+    "legenda": "No Norte, 24 cidades entram em alerta vermelho de calor amanhã, até segunda, 4 de janeiro."
+  },
+  {
+    "id": "f8",
+    "fala": "No oeste do Amazonas, a chuva pode somar cento e oitenta e sete vírgula nove milímetros em sete dias.",
+    "legenda": "No oeste do Amazonas, a chuva pode somar 187,9 milímetros em 7 dias."
+  },
+  {
+    "id": "f9",
+    "fala": "Se prepare: tire o carro de baixo de árvore, carregue o celular e nunca atravesse rua alagada.",
+    "legenda": "Se prepare: tire o carro de baixo de árvore, carregue o celular e nunca atravesse rua alagada."
+  },
+  {
+    "id": "f10",
+    "fala": "Como está o clima na sua cidade? Comenta aqui.",
+    "legenda": "Como está o clima na sua cidade? Comenta aqui."
+  },
+  {
+    "id": "f11",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]
