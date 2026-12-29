@@ -1,0 +1,62 @@
+[
+ {
+  "id": "f1",
+  "fala": "Terça-feira, vinte e nove de dezembro de dois mil e vinte e seis. O calor põe mil novecentas e quarenta cidades em alerta vermelho. O tempo só deve virar entre quatro e seis de janeiro.",
+  "legenda": "Terça-feira, 29 de dezembro de 2026. O calor põe 1.940 cidades em alerta vermelho. O tempo só deve virar entre 4 e 6 de janeiro."
+ },
+ {
+  "id": "f2",
+  "fala": "No Pacífico, perto do Peru, a água está quatro vírgula oito graus acima do normal.",
+  "legenda": "No Pacífico, perto do Peru, a água está 4,8 graus acima do normal."
+ },
+ {
+  "id": "f3",
+  "fala": "É o El Niño, que começa a perder força, mas deve seguir muito forte até março.",
+  "legenda": "É o El Niño, que começa a perder força, mas deve seguir muito forte até março."
+ },
+ {
+  "id": "f4",
+  "fala": "Até cinco de janeiro, a chuva ainda não ganha corpo no Sudeste e em parte do Nordeste.",
+  "legenda": "Até 5 de janeiro, a chuva ainda não ganha corpo no Sudeste e em parte do Nordeste."
+ },
+ {
+  "id": "f5",
+  "fala": "No Sul, hoje, quatrocentas e onze cidades têm alerta laranja de tempestade. E o Rio Grande do Sul deve ter excesso de chuva em janeiro.",
+  "legenda": "No Sul, hoje, 411 cidades têm alerta laranja de tempestade. E o Rio Grande do Sul deve ter excesso de chuva em janeiro."
+ },
+ {
+  "id": "f6",
+  "fala": "No Norte, deve chover bem no Acre, em Rondônia e no Amazonas. Manaus pode somar noventa e sete milímetros em sete dias.",
+  "legenda": "No Norte, deve chover bem no Acre, em Rondônia e no Amazonas. Manaus pode somar 97 milímetros em 7 dias."
+ },
+ {
+  "id": "f7",
+  "fala": "No Brasil Central, o calor deve predominar até sete de janeiro. O Sul começa a esfriar antes.",
+  "legenda": "No Brasil Central, o calor deve predominar até 7 de janeiro. O Sul começa a esfriar antes."
+ },
+ {
+  "id": "f8",
+  "fala": "Aí o padrão muda: a chuva deve aumentar no Centro-Oeste e no Sudeste, e o calorão perde força.",
+  "legenda": "Aí o padrão muda: a chuva deve aumentar no Centro-Oeste e no Sudeste, e o calorão perde força."
+ },
+ {
+  "id": "f9",
+  "fala": "Na Bahia, a chuva deve aumentar depois do dia cinco, inclusive na região de Irecê.",
+  "legenda": "Na Bahia, a chuva deve aumentar depois do dia 5, inclusive na região de Irecê."
+ },
+ {
+  "id": "f10",
+  "fala": "Preocupa a falta de chuva no Pará, no Tocantins, no Maranhão e em partes do Piauí.",
+  "legenda": "Preocupa a falta de chuva no Pará, no Tocantins, no Maranhão e em partes do Piauí."
+ },
+ {
+  "id": "f11",
+  "fala": "Como está o clima na sua cidade? Comenta aqui.",
+  "legenda": "Como está o clima na sua cidade? Comenta aqui."
+ },
+ {
+  "id": "f12",
+  "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+  "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+ }
+]

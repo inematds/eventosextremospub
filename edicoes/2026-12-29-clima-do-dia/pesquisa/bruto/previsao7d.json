@@ -1,0 +1,179 @@
+{
+ "dias": [
+  "2026-12-29",
+  "2026-12-30",
+  "2026-12-31",
+  "2027-01-01",
+  "2027-01-02",
+  "2027-01-03",
+  "2027-01-04"
+ ],
+ "por_dia": [
+  {
+   "dia": "2026-12-29",
+   "soma_chuva_mm": 65.1,
+   "por_regiao_mm": {
+    "N": 28.2,
+    "NE": 7.7,
+    "CO": 0.0,
+    "SE": 1.2,
+    "S": 28.0
+   },
+   "capitais_ge_30mm": [],
+   "tmax_media": 32.6,
+   "tmax_pico": [
+    37.8,
+    "Teresina"
+   ]
+  },
+  {
+   "dia": "2026-12-30",
+   "soma_chuva_mm": 89.9,
+   "por_regiao_mm": {
+    "N": 32.3,
+    "NE": 33.9,
+    "CO": 1.9,
+    "SE": 0.3,
+    "S": 21.5
+   },
+   "capitais_ge_30mm": [],
+   "tmax_media": 33.0,
+   "tmax_pico": [
+    40.1,
+    "Teresina"
+   ]
+  },
+  {
+   "dia": "2026-12-31",
+   "soma_chuva_mm": 89.8,
+   "por_regiao_mm": {
+    "N": 35.3,
+    "NE": 32.5,
+    "CO": 15.5,
+    "SE": 0.1,
+    "S": 6.4
+   },
+   "capitais_ge_30mm": [],
+   "tmax_media": 32.3,
+   "tmax_pico": [
+    39.1,
+    "Cuiabá"
+   ]
+  },
+  {
+   "dia": "2027-01-01",
+   "soma_chuva_mm": 138.9,
+   "por_regiao_mm": {
+    "N": 96.2,
+    "NE": 17.4,
+    "CO": 6.4,
+    "SE": 1.8,
+    "S": 17.1
+   },
+   "capitais_ge_30mm": [
+    "Manaus"
+   ],
+   "tmax_media": 31.9,
+   "tmax_pico": [
+    38.1,
+    "Teresina"
+   ]
+  },
+  {
+   "dia": "2027-01-02",
+   "soma_chuva_mm": 142.1,
+   "por_regiao_mm": {
+    "N": 35.0,
+    "NE": 28.7,
+    "CO": 22.6,
+    "SE": 9.6,
+    "S": 46.2
+   },
+   "capitais_ge_30mm": [],
+   "tmax_media": 31.7,
+   "tmax_pico": [
+    38.2,
+    "Teresina"
+   ]
+  },
+  {
+   "dia": "2027-01-03",
+   "soma_chuva_mm": 128.2,
+   "por_regiao_mm": {
+    "N": 53.6,
+    "NE": 29.7,
+    "CO": 11.6,
+    "SE": 26.5,
+    "S": 6.8
+   },
+   "capitais_ge_30mm": [],
+   "tmax_media": 30.9,
+   "tmax_pico": [
+    34.8,
+    "Goiânia"
+   ]
+  },
+  {
+   "dia": "2027-01-04",
+   "soma_chuva_mm": 164.8,
+   "por_regiao_mm": {
+    "N": 48.9,
+    "NE": 36.8,
+    "CO": 16.8,
+    "SE": 13.7,
+    "S": 48.6
+   },
+   "capitais_ge_30mm": [
+    "Florianópolis"
+   ],
+   "tmax_media": 30.8,
+   "tmax_pico": [
+    37.4,
+    "Teresina"
+   ]
+  }
+ ],
+ "soma_7d_mm": 818.8,
+ "soma_7d_por_regiao_mm": {
+  "N": 329.5,
+  "NE": 186.7,
+  "CO": 74.8,
+  "SE": 53.2,
+  "S": 174.6
+ },
+ "acumulado_7d_top": [
+  [
+   "Manaus",
+   97.0
+  ],
+  [
+   "Florianópolis",
+   62.1
+  ],
+  [
+   "Rio Branco",
+   58.1
+  ],
+  [
+   "Curitiba",
+   57.2
+  ],
+  [
+   "Porto Alegre",
+   55.3
+  ],
+  [
+   "Porto Velho",
+   50.9
+  ],
+  [
+   "Palmas",
+   50.2
+  ],
+  [
+   "Campo Grande",
+   39.3
+  ]
+ ],
+ "rotulo": "soma da chuva prevista nas 27 capitais (mm somados), Open-Meteo best_match; não é lâmina média do país"
+}
