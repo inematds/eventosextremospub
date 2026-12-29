@@ -7,6 +7,8 @@
 # Sem vídeo de hoje no YouTube, vale o reel de HOJE da página do Facebook do mesmo meteorologista (auto/fb_reels.py; Nei, 16/10/2026).
 # FONTE_ID=<id> (ou fb:<id> para reel do Facebook) força um vídeo; SO_ESCOLHER=1 só mostra o escolhido (teste, não baixa nem marca).
 set -uo pipefail
+# Download pelo Python do inemavox: o do sistema tem yt-dlp antigo e o YouTube recusa ("Requested format is not available", 29/12/2026).
+PYVOX="$HOME/projetos/inemavox/venv/bin/python"; [ -x "$PYVOX" ] || { echo "AVISO: sem o Python do inemavox; usando o do sistema (yt-dlp pode ser antigo)" >&2; PYVOX=python3; }
 AUTO="$(cd "$(dirname "$0")" && pwd)"
 ED="$1"; DIA="$2"; F="$ED/fonte"; mkdir -p "$F"
 RAIZ="$(cd "$(dirname "$0")/.." && pwd)"; USADOS="$RAIZ/auto/previsao-usados.txt"; touch "$USADOS"
@@ -55,7 +57,7 @@ robo(){ grep -q "not a bot" "$F/baixar.log" 2>/dev/null; }
 baixa(){  # $1 = URL → M = mp4 baixado (vazio se falhou); outras falhas: 3 tentativas de 2 em 2 min
   local k=0; M=""
   while :; do
-    k=$((k+1)); rm -rf "$F/dl"; timeout 1800 python3 baixar_v1.py --url "$1" --outdir "$F/dl" --quality 720p > "$F/baixar.log" 2>&1
+    k=$((k+1)); rm -rf "$F/dl"; timeout 1800 "$PYVOX" baixar_v1.py --url "$1" --outdir "$F/dl" --quality 720p > "$F/baixar.log" 2>&1
     cp "$F/baixar.log" "$F/baixar-$k.log"
     M=$(ls -S "$F"/dl/*.mp4 2>/dev/null | head -1); [ -n "$M" ] && return 0
     if robo; then

@@ -4,6 +4,8 @@
 # uso: auto/boletim.sh <pasta da edição> <AAAA-MM-DD>   → 0 = fonte/transcript.txt pronto; 3 = não saiu boletim até o limite
 # LIMITE=HH:MM (padrão 17:00) = até quando procurar, de 10 em 10 min.
 set -uo pipefail
+# Download pelo Python do inemavox: o do sistema tem yt-dlp antigo e o YouTube recusa ("Requested format is not available", 29/12/2026).
+PYVOX="$HOME/projetos/inemavox/venv/bin/python"; [ -x "$PYVOX" ] || { echo "AVISO: sem o Python do inemavox; usando o do sistema (yt-dlp pode ser antigo)" >&2; PYVOX=python3; }
 AUTO="$(cd "$(dirname "$0")" && pwd)"
 ED="$1"; DIA="$2"; F="$ED/fonte"; mkdir -p "$F"
 CANAL="https://www.youtube.com/channel/UCGXu6BQZDlJhj99-wFroUEA/videos"
@@ -30,7 +32,7 @@ if python3 "$AUTO/legenda_yt.py" "$ID" "$F"; then echo "transcrito: $(wc -w < "$
 echo "sem legenda do YouTube: Whisper"
 cd "$HOME/projetos/inemavox" || exit 1
 for k in 1 2 3; do
-  rm -rf "$F/dl"; timeout 1800 python3 baixar_v1.py --url "https://www.youtube.com/watch?v=$ID" --outdir "$F/dl" --quality 720p > "$F/baixar.log" 2>&1
+  rm -rf "$F/dl"; timeout 1800 "$PYVOX" baixar_v1.py --url "https://www.youtube.com/watch?v=$ID" --outdir "$F/dl" --quality 720p > "$F/baixar.log" 2>&1
   M=$(ls -S "$F"/dl/*.mp4 2>/dev/null | head -1); [ -n "$M" ] && break; sleep 120
 done
 [ -n "${M:-}" ] || { echo "download falhou: $(tail -1 "$F/baixar.log")"; exit 1; }

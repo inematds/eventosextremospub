@@ -6,6 +6,8 @@
 # uso: auto/fonte-sul.sh <pasta da edição> <AAAA-MM-DD>   → 0 = fonte pronta; 3 = nenhum vídeo no dia
 # PERFIL=<handle> troca o perfil; SO_ESCOLHER=1 só lista os vídeos do dia (teste, não baixa).
 set -uo pipefail
+# Download pelo Python do inemavox: o do sistema tem yt-dlp antigo e o YouTube recusa ("Requested format is not available", 29/12/2026).
+PYVOX="$HOME/projetos/inemavox/venv/bin/python"; [ -x "$PYVOX" ] || { echo "AVISO: sem o Python do inemavox; usando o do sistema (yt-dlp pode ser antigo)" >&2; PYVOX=python3; }
 AUTO="$(cd "$(dirname "$0")" && pwd)"
 ED="$(mkdir -p "$1" && cd "$1" && pwd)"; DIA="$2"; F="$ED/fonte"; mkdir -p "$F"  # absoluto: o inemavox roda com cd na pasta dele
 PERFIL="${PERFIL:-temponosul}"
@@ -26,7 +28,7 @@ echo "vídeos de $DIA: $(echo "$DOS" | wc -l)"; echo "$DOS"
 while IFS='|' read -r ID HORA URL <&3; do  # fd 3: ffmpeg/python lá dentro comiam o stdin e o laço parava no 1º vídeo
   n=$((n+1)); M=""; V="$F/v$n"; mkdir -p "$V"; echo "$ID" > "$V/video_id.txt"
   for k in 1 2 3; do
-    ( cd "$HOME/projetos/inemavox" && rm -rf "$V/dl" && timeout 900 python3 baixar_v1.py --url "$URL" --outdir "$V/dl" --quality 720p ) > "$V/baixar.log" 2>&1
+    ( cd "$HOME/projetos/inemavox" && rm -rf "$V/dl" && timeout 900 "$PYVOX" baixar_v1.py --url "$URL" --outdir "$V/dl" --quality 720p ) > "$V/baixar.log" 2>&1
     M=$(ls -S "$V"/dl/*.mp4 2>/dev/null | head -1); [ -n "$M" ] && break; sleep 60
   done
   [ -n "${M:-}" ] || { echo "v$n ($ID): download falhou: $(tail -1 "$V/baixar.log")"; continue; }
