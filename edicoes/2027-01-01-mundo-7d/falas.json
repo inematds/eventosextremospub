@@ -1,0 +1,57 @@
+[
+  {
+    "id": "f1",
+    "fala": "Primeiro de janeiro de dois mil e vinte e sete. No Rio Grande do Sul, temporais atingiram mais de oitocentas e oitenta mil pessoas. Na França, uma tempestade deixou quinhentas e cinquenta mil casas sem luz.",
+    "legenda": "1º de janeiro de 2027. No Rio Grande do Sul, temporais atingiram mais de 880 mil pessoas. Na França, uma tempestade deixou 550 mil casas sem luz."
+  },
+  {
+    "id": "f2",
+    "fala": "O temporal gaúcho deixou mais de um milhão e duzentos mil imóveis sem energia na quarta. Porto Alegre decretou emergência.",
+    "legenda": "O temporal gaúcho deixou mais de 1,2 milhão de imóveis sem energia na quarta. Porto Alegre decretou emergência."
+  },
+  {
+    "id": "f3",
+    "fala": "Na França, a tempestade Éric teve rajadas acima de cento e quarenta quilômetros por hora. O sudoeste entrou em alerta vermelho para enchente.",
+    "legenda": "Na França, a tempestade Éric teve rajadas acima de 140 quilômetros por hora. O sudoeste entrou em alerta vermelho para enchente."
+  },
+  {
+    "id": "f4",
+    "fala": "Em Kinshasa, no Congo, as chuvas da semana do Natal somam cento e vinte e três vítimas. Oito pessoas continuam desaparecidas.",
+    "legenda": "Em Kinshasa, no Congo, as chuvas da semana do Natal somam 123 vítimas. Oito pessoas continuam desaparecidas."
+  },
+  {
+    "id": "f5",
+    "fala": "No Equador, são cento e quatorze vítimas desde agosto. Mais de quatrocentas e três mil pessoas foram atingidas.",
+    "legenda": "No Equador, são 114 vítimas desde agosto. Mais de 403 mil pessoas foram atingidas."
+  },
+  {
+    "id": "f6",
+    "fala": "Em Assunção, o rio Paraguai bateu outro recorde: nove metros e quarenta e um centímetros. A marca de mil novecentos e oitenta e três foi superada em quarenta centímetros.",
+    "legenda": "Em Assunção, o rio Paraguai bateu outro recorde: 9,41 metros. A marca de 1983 foi superada em 40 centímetros."
+  },
+  {
+    "id": "f7",
+    "fala": "A cheia atinge mais de cinquenta e uma mil famílias.",
+    "legenda": "A cheia atinge mais de 51 mil famílias."
+  },
+  {
+    "id": "f8",
+    "fala": "São Paulo teve trinta e sete vírgula quatro graus na quarta, recorde para dezembro. A marca anterior era de trinta e sete vírgula dois graus.",
+    "legenda": "São Paulo teve 37,4 graus na quarta, recorde para dezembro. A marca anterior era de 37,2 graus."
+  },
+  {
+    "id": "f9",
+    "fala": "E agora? Na Califórnia, o risco de enchente é o mais alto da escala oficial até sábado.",
+    "legenda": "E agora? Na Califórnia, o risco de enchente é o mais alto da escala oficial até sábado."
+  },
+  {
+    "id": "f10",
+    "fala": "Como está o clima na sua cidade? Comenta aqui.",
+    "legenda": "Como está o clima na sua cidade? Comenta aqui."
+  },
+  {
+    "id": "f11",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]
