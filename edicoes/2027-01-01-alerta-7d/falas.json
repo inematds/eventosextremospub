@@ -1,0 +1,57 @@
+[
+  {
+    "id": "f1",
+    "fala": "Atenção: duas mil trezentas e setenta e seis cidades entram em alerta de temporal amanhã. É o alerta da semana, sexta, primeiro de janeiro.",
+    "legenda": "Atenção: 2.376 cidades entram em alerta de temporal amanhã. É o alerta da semana, sexta, 1º de janeiro."
+  },
+  {
+    "id": "f2",
+    "fala": "A sua está no caminho? São vinte e quatro estados, com risco de granizo e vento de até sessenta quilômetros por hora.",
+    "legenda": "A sua está no caminho? São 24 estados, com risco de granizo e vento de até 60 quilômetros por hora."
+  },
+  {
+    "id": "f3",
+    "fala": "O perigo maior amanhã é no leste catarinense: Florianópolis, Joinville e Blumenau em alerta laranja, com até cem milímetros num só dia e risco de deslizamento.",
+    "legenda": "O perigo maior amanhã é no leste catarinense: Florianópolis, Joinville e Blumenau em alerta laranja, com até 100 milímetros num só dia e risco de deslizamento."
+  },
+  {
+    "id": "f4",
+    "fala": "No domingo, o temporal ameaça mil quatrocentas e uma cidades, com Goiás inteiro e quase todo o estado de São Paulo.",
+    "legenda": "No domingo, o temporal ameaça 1.401 cidades, com Goiás inteiro e quase todo o estado de São Paulo."
+  },
+  {
+    "id": "f5",
+    "fala": "A chuva insiste até sexta, dia oito. A capital paulista pode somar noventa vírgula nove milímetros, e Teresina, cento e onze vírgula quatro milímetros.",
+    "legenda": "A chuva insiste até sexta, dia 8. A capital paulista pode somar 90,9 milímetros, e Teresina, 111,4 milímetros."
+  },
+  {
+    "id": "f6",
+    "fala": "Na quarta, o vento dispara: rajadas de até sessenta e nove vírgula oito quilômetros por hora no interior do Rio de Janeiro.",
+    "legenda": "Na quarta, o vento dispara: rajadas de até 69,8 quilômetros por hora no interior do Rio de Janeiro."
+  },
+  {
+    "id": "f7",
+    "fala": "O calor castiga o oeste da Bahia: amanhã, a máxima pode chegar a trinta e nove vírgula sete graus.",
+    "legenda": "O calor castiga o oeste da Bahia: amanhã, a máxima pode chegar a 39,7 graus."
+  },
+  {
+    "id": "f8",
+    "fala": "No Norte, vinte e quatro cidades seguem em alerta vermelho de calor até terça, dia cinco.",
+    "legenda": "No Norte, 24 cidades seguem em alerta vermelho de calor até terça, dia 5."
+  },
+  {
+    "id": "f9",
+    "fala": "Se prepare: fique longe de encostas, carregue o celular e nunca atravesse rua alagada.",
+    "legenda": "Se prepare: fique longe de encostas, carregue o celular e nunca atravesse rua alagada."
+  },
+  {
+    "id": "f10",
+    "fala": "Como está o clima na sua cidade? Comenta aqui.",
+    "legenda": "Como está o clima na sua cidade? Comenta aqui."
+  },
+  {
+    "id": "f11",
+    "fala": "No inema ponto club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet.",
+    "legenda": "No inema.club você pode aprender de graça sobre inteligência artificial e se preparar para o futuro. É direto na internet."
+  }
+]

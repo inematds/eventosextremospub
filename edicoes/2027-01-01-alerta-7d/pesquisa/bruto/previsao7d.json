@@ -1,0 +1,179 @@
+{
+ "dias": [
+  "2027-01-01",
+  "2027-01-02",
+  "2027-01-03",
+  "2027-01-04",
+  "2027-01-05",
+  "2027-01-06",
+  "2027-01-07"
+ ],
+ "por_dia": [
+  {
+   "dia": "2027-01-01",
+   "soma_chuva_mm": 120.2,
+   "por_regiao_mm": {
+    "N": 50.1,
+    "NE": 15.0,
+    "CO": 23.9,
+    "SE": 5.7,
+    "S": 25.5
+   },
+   "capitais_ge_30mm": [],
+   "tmax_media": 31.4,
+   "tmax_pico": [
+    38.3,
+    "Teresina"
+   ]
+  },
+  {
+   "dia": "2027-01-02",
+   "soma_chuva_mm": 158.0,
+   "por_regiao_mm": {
+    "N": 47.1,
+    "NE": 47.8,
+    "CO": 8.1,
+    "SE": 12.9,
+    "S": 42.1
+   },
+   "capitais_ge_30mm": [
+    "Florianópolis"
+   ],
+   "tmax_media": 31.0,
+   "tmax_pico": [
+    36.7,
+    "Teresina"
+   ]
+  },
+  {
+   "dia": "2027-01-03",
+   "soma_chuva_mm": 196.6,
+   "por_regiao_mm": {
+    "N": 70.3,
+    "NE": 60.9,
+    "CO": 15.5,
+    "SE": 22.8,
+    "S": 27.1
+   },
+   "capitais_ge_30mm": [
+    "Palmas"
+   ],
+   "tmax_media": 31.0,
+   "tmax_pico": [
+    35.4,
+    "Cuiabá"
+   ]
+  },
+  {
+   "dia": "2027-01-04",
+   "soma_chuva_mm": 171.2,
+   "por_regiao_mm": {
+    "N": 44.5,
+    "NE": 41.1,
+    "CO": 43.2,
+    "SE": 33.6,
+    "S": 8.8
+   },
+   "capitais_ge_30mm": [],
+   "tmax_media": 31.2,
+   "tmax_pico": [
+    35.9,
+    "Boa Vista"
+   ]
+  },
+  {
+   "dia": "2027-01-05",
+   "soma_chuva_mm": 278.9,
+   "por_regiao_mm": {
+    "N": 54.3,
+    "NE": 72.9,
+    "CO": 41.8,
+    "SE": 40.3,
+    "S": 69.6
+   },
+   "capitais_ge_30mm": [],
+   "tmax_media": 30.5,
+   "tmax_pico": [
+    34.4,
+    "Belém"
+   ]
+  },
+  {
+   "dia": "2027-01-06",
+   "soma_chuva_mm": 270.8,
+   "por_regiao_mm": {
+    "N": 66.6,
+    "NE": 61.9,
+    "CO": 55.6,
+    "SE": 63.8,
+    "S": 22.9
+   },
+   "capitais_ge_30mm": [],
+   "tmax_media": 30.4,
+   "tmax_pico": [
+    35.3,
+    "Boa Vista"
+   ]
+  },
+  {
+   "dia": "2027-01-07",
+   "soma_chuva_mm": 194.8,
+   "por_regiao_mm": {
+    "N": 86.4,
+    "NE": 49.5,
+    "CO": 17.5,
+    "SE": 33.2,
+    "S": 8.2
+   },
+   "capitais_ge_30mm": [],
+   "tmax_media": 30.5,
+   "tmax_pico": [
+    33.6,
+    "Boa Vista"
+   ]
+  }
+ ],
+ "soma_7d_mm": 1390.5,
+ "soma_7d_por_regiao_mm": {
+  "N": 419.3,
+  "NE": 349.1,
+  "CO": 205.6,
+  "SE": 212.3,
+  "S": 204.2
+ },
+ "acumulado_7d_top": [
+  [
+   "Florianópolis",
+   103.9
+  ],
+  [
+   "Rio Branco",
+   100.7
+  ],
+  [
+   "São Paulo",
+   93.0
+  ],
+  [
+   "Palmas",
+   92.3
+  ],
+  [
+   "Teresina",
+   91.0
+  ],
+  [
+   "Porto Velho",
+   87.5
+  ],
+  [
+   "Manaus",
+   71.8
+  ],
+  [
+   "Campo Grande",
+   70.3
+  ]
+ ],
+ "rotulo": "soma da chuva prevista nas 27 capitais (mm somados), Open-Meteo best_match; não é lâmina média do país"
+}

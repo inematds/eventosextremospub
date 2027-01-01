@@ -1,0 +1,8 @@
+2.376 cidades em alerta de temporal amanhã · Alerta da semana 01/01
+INMET: no sábado, 02/01, alerta amarelo de tempestade em 2.376 cidades de 24 estados, com risco de granizo e vento de até 60 km/h.
+INMET: alerta laranja de chuva no leste de Santa Catarina no sábado, incluindo Florianópolis, Joinville e Blumenau, com até 100 mm num só dia e risco de deslizamento.
+INMET: no domingo, 03/01, alerta amarelo de tempestade em 1.401 cidades, com Goiás inteiro e quase todo o estado de São Paulo.
+Open-Meteo: soma prevista de chuva de 02 a 08/01 de 90,9 mm na capital paulista e de 111,4 mm em Teresina.
+Open-Meteo: rajada prevista de até 69,8 km/h no interior do Rio de Janeiro na quarta, 06/01, e máxima de 39,7 °C no oeste da Bahia no sábado, 02/01.
+INMET: alerta vermelho de onda de calor até terça, 05/01, em 24 cidades de PA, RR, AM e AP.
+Previsão e avisos lidos em 01/01/2027. Fontes: https://alertas2.inmet.gov.br/ e https://open-meteo.com/
